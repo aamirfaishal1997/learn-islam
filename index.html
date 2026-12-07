@@ -1199,7 +1199,7 @@ $("#sform").addEventListener("submit", e => { e.preventDefault(); $("#q").blur()
 
 /* ---------- Duas ---------- */
 let DU = null;
-const DU_ICON = {health:"🤲", rizq:"🌾", barakah:"✨", hidayah:"🧭"};
+const DU_ICON = {health:"🤲", rizq:"🌾", barakah:"✨", hidayah:"🧭", travel:"🧳"};
 function duSrc(s){
   if (s.t === "q") return `<a data-go="quran-${s.s}" data-verse="${s.a}">${T(`Quran · ${esc(s.name)} ${s.s}:${s.a}${s.b>s.a?"-"+s.b:""}`, `قرآن · سورۃ ${s.nar} <span dir="ltr">${s.s}:${s.a}${s.b>s.a?"-"+s.b:""}</span>`)}</a>`;
   return `<a data-go="hn-${s.b}-${s.n}">${UR() ? SH_UR[s.b] : SHORT[s.b]} ${s.n}</a> <span class="g g-${s.g}">${UR() ? GL_UR[s.g] : GL[s.g]}</span>`;
