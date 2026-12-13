@@ -11,7 +11,7 @@ async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(); pg = await b.new_page(viewport={"width":390,"height":844}, is_mobile=True)
         await pg.goto("http://localhost:8765/index.html#home"); await pg.wait_for_timeout(2500)
-        await pg.click('#langsw [data-lang="ar"]'); await pg.wait_for_timeout(500)
+        await pg.click('#menubtn'); await pg.click('#langsw [data-lang="ar"]'); await pg.wait_for_timeout(500)
         for r in ROUTES:
             await pg.evaluate(f"location.hash='{r}'"); await pg.wait_for_timeout(1800 if r.startswith(('hadith-','hn-')) else 400)
             allS |= set(await pg.evaluate(JS))

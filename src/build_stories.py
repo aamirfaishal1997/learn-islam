@@ -1,6 +1,7 @@
 import json, sys, glob, importlib
 sys.path.insert(0, '/home/claude/app')
 from stories3 import P
+import stories_wonders
 from timeline import T
 DEEP = {}
 for f in sorted(glob.glob('/home/claude/app/deep*.py')):
@@ -40,6 +41,9 @@ for e in P:
         if n not in H[bk]: print('BAD H', e['id'], bk, n); bad += 1
 assert not bad
 CATS = json.load(open('/home/claude/app/data/stories.json'))['cats']
+if CATS[0][0] != 'wonders': CATS.insert(0, ['wonders', "Stories you won't believe are true", 'True stories from sahih hadith, with a twist'])
+from stories_wonders import WONDER_ORDER
+P.sort(key=lambda e: (WONDER_ORDER.index(e['id']) if e['id'] in WONDER_ORDER else 999))
 REMOVED = {'delhi'}  # removed on request (Dec 6)
 P = [e for e in P if e['id'] not in REMOVED]
 for e in P: e['see'] = [s for s in (e.get('see') or []) if s not in REMOVED]

@@ -85,7 +85,7 @@ h2.pt{font-size:22px;color:var(--main);margin:6px 0 10px;line-height:1.2}
 .muted{color:var(--muted);font-size:14px}
 </style>
 <header><div class="hrow">
-  <div class="hbar"><button id="homebtn" type="button" data-go="home" aria-label="Home"><svg viewBox="10 10 80 72" aria-hidden="true"><g fill="currentColor"><path d="M50 14 a5.2 5.2 0 1 0 4.2 8.2 a4.2 4.2 0 1 1 -4.2 -8.2z"/><rect x="49" y="24" width="2" height="6"/><path d="M30 58 Q30 32 50 30 Q70 32 70 58 Z"/><rect x="27" y="58" width="46" height="16" rx="1"/><rect x="17" y="40" width="6" height="34" rx="1"/><path d="M16 40 L20 30 L24 40 Z"/><rect x="77" y="40" width="6" height="34" rx="1"/><path d="M76 40 L80 30 L84 40 Z"/><rect x="14" y="74" width="72" height="4" rx="1"/></g><path d="M45 74 V65 a5 5 0 0 1 10 0 V74 Z" fill="#0a0d2a"/></svg></button><div class="htitle"><h1>Learn Islam <small>Quran · Hadith · in simple English</small></h1><span id="readers" hidden></span></div><button id="instbtn" type="button" data-install="1" aria-label="Install" hidden>📲</button><button id="menubtn" type="button" aria-haspopup="true" aria-expanded="false"><span id="menulbl">EN</span> ▾</button></div>
+  <div class="hbar"><button id="homebtn" type="button" data-go="home" aria-label="Home"><svg viewBox="10 10 80 72" aria-hidden="true"><g fill="currentColor"><path d="M50 14 a5.2 5.2 0 1 0 4.2 8.2 a4.2 4.2 0 1 1 -4.2 -8.2z"/><rect x="49" y="24" width="2" height="6"/><path d="M30 58 Q30 32 50 30 Q70 32 70 58 Z"/><rect x="27" y="58" width="46" height="16" rx="1"/><rect x="17" y="40" width="6" height="34" rx="1"/><path d="M16 40 L20 30 L24 40 Z"/><rect x="77" y="40" width="6" height="34" rx="1"/><path d="M76 40 L80 30 L84 40 Z"/><rect x="14" y="74" width="72" height="4" rx="1"/></g><path d="M45 74 V65 a5 5 0 0 1 10 0 V74 Z" fill="#0a0d2a"/></svg></button><div class="htitle"><h1>Learn Islam <small>Quran · Hadith · in your language</small></h1><span id="readers" hidden></span></div><button id="instbtn" type="button" data-install="1" aria-label="Install" hidden>📲</button><button id="menubtn" type="button" aria-haspopup="true" aria-expanded="false"><span id="menulbl">EN</span> ▾</button></div>
   <div id="langsw" role="menu" hidden><div class="mlbl">Language · زبان · اللغة</div><div class="mlangs"><button data-lang="en">English</button><button data-lang="ur">اردو</button><button data-lang="ar">العربية</button></div><div class="mrow"><button type="button" class="minst" data-install="1">📲 <span class="mi-t">Install the app</span></button><button id="refbtn" type="button" aria-label="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M20 3.5v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="mr-t">Refresh</span></button></div><button id="backbtn" type="button" hidden>&#8249; Back</button></div>
   <form id="sform" role="search"><input id="q" type="search" placeholder="Looking for something? Start typing..." autocomplete="off" enterkeyhint="search" aria-label="Search everything"><button type="submit">Search</button></form>
   <nav id="tabs"><button data-t="quran">Quran</button><button data-t="hadith">Hadith</button><button data-t="stories">Stories</button><button data-t="duas">Duas</button><button data-t="umrah">Umrah</button><button data-t="places">Places</button><button data-t="timeline">Timeline</button><button data-t="words">Words</button><button data-t="about">About</button></nav>
@@ -512,6 +512,24 @@ header{position:relative;overflow:visible;z-index:30}
 header #langsw .mlangs button[data-lang="ur"],header #langsw .mlangs button[data-lang="ar"]{font-family:Amiri,serif;font-size:16px}
 header #langsw .mlangs button.on{background:var(--main);color:#0a1026;border-color:var(--main);font-weight:700}
 header #langsw .mrow #refbtn{color:#e9c97c;border:1px solid #c9a227}
+.streak{margin:12px auto 0;max-width:640px;text-align:center;font-weight:700;color:var(--accent)}.streak small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.dyk,.nextst{display:block;width:100%;max-width:640px;margin:14px auto 0;text-align:start;border:1px solid var(--accent);background:linear-gradient(135deg,rgba(233,201,124,.16),rgba(233,201,124,.04));border-radius:14px;padding:14px 16px;color:inherit;font:inherit;cursor:pointer}
+.dyk .dl,.nextst .dl,.aod .dl{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--accent);margin-bottom:6px}
+.dyk b,.nextst b{display:block;font-size:19px;line-height:1.4}.dyk .dr,.nextst small{display:block;margin-top:8px;font-size:13px;color:var(--muted)}
+.aod{max-width:640px;margin:14px auto 0;border:1px solid var(--line);border-radius:14px;padding:14px 16px}.aod .ar{font-size:26px;line-height:2;text-align:center}
+.aod p{margin:8px 0 0;line-height:1.6}.aod p.ur{font-family:Amiri,serif;direction:rtl;text-align:right;font-size:19px}.aod .ref{font-size:13px;color:var(--accent);margin-top:6px;text-align:center}
+.wrow{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px;max-width:100%;-webkit-overflow-scrolling:touch}
+.wc{flex:0 0 72%;max-width:260px;scroll-snap-align:start;text-align:start;border:1px solid var(--line);border-radius:14px;padding:14px;background:rgba(255,255,255,.04);color:inherit;font:inherit;cursor:pointer;min-height:118px}
+.wc b{display:block;font-size:16px;line-height:1.4}.wc small{display:block;margin-top:8px;color:var(--accent);font-size:12px}.wc.rd{opacity:.7}
+.shapp{display:block;margin:16px auto 0;max-width:640px;width:100%;padding:12px;border-radius:12px;border:1px dashed var(--accent);background:none;color:var(--accent);font:inherit;font-weight:700;cursor:pointer}
+.endsh{margin-top:16px}
+#shm{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:14px}
+.shbox{position:relative;background:#121733;border:1px solid var(--accent);border-radius:16px;padding:16px;width:100%;max-width:420px;max-height:94vh;overflow:auto;color:#f2ecdc}
+.shx{position:absolute;top:8px;inset-inline-end:8px;background:none;border:0;color:#f2ecdc;font-size:20px;cursor:pointer;padding:6px}
+.shprev{height:46vh;max-height:460px;display:flex;align-items:center;justify-content:center;margin:20px 0 12px}.shprev img{height:100%;width:auto;max-width:100%;object-fit:contain;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+.shbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px}.shbtns button{padding:11px 8px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.shbtns button[data-a=pic]{grid-column:1/-1;background:var(--accent);color:#11163a;font-weight:700;border:0}
+.shbox .muted{font-size:12px;margin:10px 0 0}
 </style>
 <script>
 const TOPICS_AND_WORDS = true;
@@ -565,7 +583,7 @@ const AR = () => lang === "ar", UR = () => lang === "ur" || lang === "ar", T = (
 const BK_UR = {bukhari:"صحیح بخاری", muslim:"صحیح مسلم", abudawud:"سنن ابو داؤد", tirmidhi:"جامع ترمذی", nasai:"سنن نسائی", ibnmajah:"سنن ابن ماجہ", malik:"مؤطا امام مالک", nawawi:"اربعین نووی", qudsi:"چالیس احادیثِ قدسیہ", dehlawi:"اربعین شاہ ولی اللہ دہلوی"};
 const SH_UR = {bukhari:"بخاری", muslim:"مسلم", abudawud:"ابو داؤد", tirmidhi:"ترمذی", nasai:"نسائی", ibnmajah:"ابن ماجہ", malik:"مؤطا مالک", nawawi:"نووی", qudsi:"قدسی", dehlawi:"دہلوی"};
 const bn = b => UR() ? (BK_UR[b.id] || b.name) : b.name;
-const CAT_UR = {prophets:["انبیائے کرام","حضرت آدم علیہ السلام سے حضرت محمد ﷺ تک"], quran:["قرآن کے قصے","مریم، خضر، ذوالقرنین، اصحابِ کہف، لقمان"], khulafa:["خلفائے راشدین","ابو بکر، عمر، عثمان، علی رضی اللہ عنہم"], people:["صحابہ اور عظیم شخصیات","امہات المومنین، صحابہ، علماء، حکمران اور سپہ سالار"], events:["واقعات اور غزوات","ہجرت، بدر، احد، خندق، فتح مکہ، کربلا اور مزید"], empires:["خلافتیں اور سلطنتیں","اموی، اندلس، عباسی، صلیبی جنگیں، عثمانی، مغل"], unseen:["غیب کی دنیا","فرشتے، جن، شیطان، قبر، حساب، جنت اور جہنم"], endtimes:["آخری زمانہ","قیامت کی نشانیاں، مہدی، دجال، عیسیٰ علیہ السلام کی واپسی، یاجوج ماجوج"], places:["مقامات","جہاں واقعات پیش آئے، نقشے کے ساتھ"]};
+const CAT_UR = {wonders:["ایسی سچی کہانیاں جن پر یقین نہ آئے","صحیح احادیث کے حیرت انگیز سچے واقعات"], prophets:["انبیائے کرام","حضرت آدم علیہ السلام سے حضرت محمد ﷺ تک"], quran:["قرآن کے قصے","مریم، خضر، ذوالقرنین، اصحابِ کہف، لقمان"], khulafa:["خلفائے راشدین","ابو بکر، عمر، عثمان، علی رضی اللہ عنہم"], people:["صحابہ اور عظیم شخصیات","امہات المومنین، صحابہ، علماء، حکمران اور سپہ سالار"], events:["واقعات اور غزوات","ہجرت، بدر، احد، خندق، فتح مکہ، کربلا اور مزید"], empires:["خلافتیں اور سلطنتیں","اموی، اندلس، عباسی، صلیبی جنگیں، عثمانی، مغل"], unseen:["غیب کی دنیا","فرشتے، جن، شیطان، قبر، حساب، جنت اور جہنم"], endtimes:["آخری زمانہ","قیامت کی نشانیاں، مہدی، دجال، عیسیٰ علیہ السلام کی واپسی، یاجوج ماجوج"], places:["مقامات","جہاں واقعات پیش آئے، نقشے کے ساتھ"]};
 const catName = c => UR() ? CAT_UR[c[0]][0] : c[1], catSub = c => UR() ? CAT_UR[c[0]][1] : c[2];
 const LAB_UR = {Q:"قرآن سے", H:"صحیح حدیث سے", HH:"حدیث سے (درجہ دیکھیں)", HIS:"تاریخ کی کتابوں سے", DIFF:"علماء کا اختلاف ہے", NC:"تصدیق شدہ نہیں"};
 const GL_UR = {sahih:"صحیح", hasan:"حسن", differ:"محدثین کا اختلاف ہے", daif:"ضعیف", none:"درجہ نہیں دیا گیا"};
@@ -577,9 +595,9 @@ function yrUr(y){
        .replace(/^Beginning$/,"ابتدا").replace(/^Ancient times$/,"قدیم زمانہ").replace(/^Early times$/,"ابتدائی زمانہ").replace(/^End of time$/,"آخری زمانہ").replace(/^Date uncertain$/,"تاریخ معلوم نہیں");
   return /[A-Za-z]/.test(y) ? "" : y;
 }
-const HDR = {en:{h1:'Learn Islam <small>Quran · Hadith · in simple English</small>', ph:"Looking for something? Start typing...", btn:"Search", tabs:{quran:"Quran",hadith:"Hadith",stories:"Stories",duas:"Duas",umrah:"Umrah",places:"Places",timeline:"Timeline",words:"Words",about:"About"}},
-             ar:{h1:'تعلّم الإسلام <small>القرآن · الحديث · الأدعية</small>', ph:"ابحث هنا...", btn:"بحث", tabs:{quran:"القرآن",hadith:"الحديث",stories:"القصص",duas:"الأدعية",umrah:"العمرة",places:"الأماكن",timeline:"التسلسل الزمني",words:"المصطلحات",about:"عن التطبيق"}},
-             ur:{h1:'اسلام سیکھیں <small>قرآن · حدیث · آسان اردو میں</small>', ph:"کچھ تلاش کر رہے ہیں؟ یہاں لکھیں...", btn:"تلاش", tabs:{quran:"قرآن",hadith:"حدیث",stories:"کہانیاں",duas:"دعائیں",umrah:"عمرہ",places:"مقامات",timeline:"تاریخ وار",words:"الفاظ",about:"تعارف"}}};
+const HDR = {en:{h1:'Learn Islam <small>Quran · Hadith · in your language</small>', ph:"Looking for something? Start typing...", btn:"Search", tabs:{quran:"Quran",hadith:"Hadith",stories:"Stories",duas:"Duas",umrah:"Umrah",places:"Places",timeline:"Timeline",words:"Words",about:"About"}},
+             ar:{h1:'تعلّم الإسلام <small>القرآن · الحديث · بلغتك</small>', ph:"ابحث هنا...", btn:"بحث", tabs:{quran:"القرآن",hadith:"الحديث",stories:"القصص",duas:"الأدعية",umrah:"العمرة",places:"الأماكن",timeline:"التسلسل الزمني",words:"المصطلحات",about:"عن التطبيق"}},
+             ur:{h1:'اسلام سیکھیں <small>قرآن · حدیث · آپ کی زبان میں</small>', ph:"کچھ تلاش کر رہے ہیں؟ یہاں لکھیں...", btn:"تلاش", tabs:{quran:"قرآن",hadith:"حدیث",stories:"کہانیاں",duas:"دعائیں",umrah:"عمرہ",places:"مقامات",timeline:"تاریخ وار",words:"الفاظ",about:"تعارف"}}};
 function swapST(){ if (!ST) return; ST.items.forEach(e => { if (!("_ur" in e)) e._ur = e.ur || null; e.ur = AR() ? (e.arb || null) : e._ur; }); }
 /* readers counter: each browser counted once, on GitHub Pages and anywhere the service is reachable; hidden if it fails */
 let READERS = null;
@@ -726,12 +744,12 @@ function hadithCard(book, row, ar, rx, ur){
   if (UR()){
     const gdu = whole ? `<span class="gd">اس کتاب کی تمام احادیث کو علماء صحیح مانتے ہیں۔</span>` : "";
     return `<div class="hc"><div class="hh"><b>${bn(book)} ${num}</b> · باب ${sec}${bmBtn(`hn-${book.id}-${num}`, 0, `${book.name} ${num}`, `${BK_UR[book.id]||book.name} ${num}`)}</div>${ar?`<div class="har arx">${arTxt}</div>`:""}
-    ${ur ? `<div class="hur" dir="rtl" lang="ur">${esc(ur)}</div><div class="lis"><button data-say="ur">▶ اردو سنیں</button></div>` : `<div class="hur muted">اس حدیث کا اردو ترجمہ موجود نہیں۔ اوپر عربی متن دیکھیں۔</div>`}
+    ${ur ? `<div class="hur" dir="rtl" lang="ur">${esc(ur)}</div><div class="lis"><button data-say="ur">▶ اردو سنیں</button>${shareBtnH(book, num, en, ar, ur)}</div>` : `<div class="lis">${shareBtnH(book, num, en, ar, ur)}</div><div class="hur muted">اس حدیث کا اردو ترجمہ موجود نہیں۔ اوپر عربی متن دیکھیں۔</div>`}
     <div class="gr"><span class="g g-${cat}">${GL_UR[cat]}</span>${gdu}</div></div>`;
   }
   return `<div class="hc"><div class="hh"><b>${esc(book.name)} ${num}</b>${secName?` · ${esc(secName)}`:""}${bmBtn(`hn-${book.id}-${num}`, 0, `${book.name} ${num}`, `${BK_UR[book.id]||book.name} ${num}`)}</div>
     <div class="htx">${txt}</div>${ar?`<div class="har arx">${arTxt}</div>`:""}${ur?`<div class="hur" dir="rtl" lang="ur">${esc(ur)}</div>`:""}
-    <div class="lis"><button data-say="en">▶ Listen</button>${ur?'<button data-say="ur">▶ اردو سنیں</button>':''}</div>
+    <div class="lis"><button data-say="en">▶ Listen</button>${ur?'<button data-say="ur">▶ اردو سنیں</button>':''}${shareBtnH(book, num, en, ar, ur)}</div>
     <div class="gr"><span class="g g-${cat}">${GL[cat]}</span>${gd}</div></div>`;
 }
 function renderHadithHome(){
@@ -792,13 +810,13 @@ function renderStoriesHome(){
   if (UR()){
     let h = `<div class="crumb">کہانیاں</div><h2 class="pt">کہانیاں اور تاریخ</h2>
       <p class="muted">صرف سچے واقعات: قرآن، صحیح احادیث اور تاریخ کی کتابوں سے۔ ہر حصے پر لکھا ہے کہ وہ کہاں سے لیا گیا ہے۔</p><div class="cards">`;
-    ST.cats.forEach(c => { const n = ST.items.filter(x=>x.cat===c[0] && x.ur).length;
+    ST.cats.filter(c => c[0] !== "places").forEach(c => { const n = ST.items.filter(x=>x.cat===c[0] && x.ur).length;
       h += `<button class="card" data-go="${c[0]==="places"?"places":"stories-"+c[0]}"><span class="n">${n}</span><b>${esc(catName(c))}</b><small>${esc(catSub(c))}</small></button>`; });
     view.innerHTML = h + `</div>${ST.items.some(x=>!x.ur) ? `<p class="muted">${AR() ? "بقية القصص تُترجم إلى العربية تباعًا إن شاء الله." : "باقی کہانیوں کا اردو ترجمہ تیار ہو رہا ہے۔"}</p>` : ""}`; scrollTo(0,0); return;
   }
   let h = `<div class="crumb">Stories</div><h2 class="pt">Stories and history</h2>
     <p class="muted">True stories only: from the Quran, authentic hadith and history books. Every part is labelled with where it comes from, and every story lists its sources.</p><div class="cards">`;
-  ST.cats.forEach(([id,name,sub]) => { const n = ST.items.filter(x=>x.cat===id).length;
+  ST.cats.filter(c => c[0] !== "places").forEach(([id,name,sub]) => { const n = ST.items.filter(x=>x.cat===id).length;
     h += `<button class="card" data-go="${id==="places"?"places":"stories-"+id}"><span class="n">${n}</span><b>${esc(name)}</b><small>${esc(sub)}</small></button>`; });
   view.innerHTML = h + `</div>`; scrollTo(0,0);
 }
@@ -836,7 +854,7 @@ function renderEntry(id){
   const placesHere = ST.items.filter(x => x.cat==="places" && (x.see||[]).includes(e.id));
   const rel = see.concat(placesHere);
   if (rel.length) h += `<div class="src"><h4>See also</h4>${rel.map(x=>`<a data-go="s-${x.id}">${esc(x.title)}</a>`).join("")}</div>`;
-  h += `<p class="muted">For rulings or deeper tafsir, ask a qualified scholar.</p></div>`;
+  h += storeEnd(e) + `<p class="muted">For rulings or deeper tafsir, ask a qualified scholar.</p></div>`;
   view.innerHTML = h; applyView(); scrollTo(0,0);
 }
 function renderEntryUr(e, c){
@@ -854,7 +872,7 @@ function renderEntryUr(e, c){
     <div class="muted" style="margin-top:4px">"تاریخ کی کتابوں سے" والے حصے ابن ہشام کی سیرت، طبری، ابن کثیر کی البدایہ والنہایہ اور جدید مؤرخین کی کتابوں پر مبنی ہیں۔</div></div>`;
   const rel = (e.see||[]).map(s => item(s)).concat(ST.items.filter(x => x.cat==="places" && (x.see||[]).includes(e.id))).filter(x => x && x.ur);
   if (rel.length) h += `<div class="src"><h4>یہ بھی پڑھیں</h4>${rel.map(x=>`<a data-go="s-${x.id}">${esc(x.ur.title)}</a>`).join("")}</div>`;
-  h += `<p class="muted">مسائل یا تفصیلی تفسیر کے لیے کسی مستند عالم سے رجوع کریں۔</p></div>`;
+  h += storeEnd(e) + `<p class="muted">مسائل یا تفصیلی تفسیر کے لیے کسی مستند عالم سے رجوع کریں۔</p></div>`;
   view.innerHTML = h; applyView(); scrollTo(0,0);
 }
 function renderPlaces(){
@@ -1194,7 +1212,7 @@ function renderAbout(){
   <div class="mk-l"><a href="mailto:aamir.faishal@outlook.in">✉️ aamir.faishal@outlook.in</a><a href="https://www.linkedin.com/in/aamirfaishal" target="_blank" rel="noopener">in LinkedIn</a></div>
   <p><b>All sources follow Ahl al-Sunnah wal-Jama'ah:</b> the Quran (Uthmani text), Tafsir al-Muyassar, the Sunni hadith books (Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah, Muwatta Malik) and Sunni scholars and historians.</p>
   <p class="muted">Privacy: no ads, no sign up, no tracking. Your bookmarks and reading place are saved only on your own phone.</p></div>
-  <p>This app is for anyone who wants to understand Islam from its sources, in simple English. It has the Quran, the hadith, true stories (prophets, khulafa, companions, the unseen world, the end times, caliphates and empires, events), places and a timeline, all connected by one search.</p>
+  <p>This app is for anyone who wants to understand Islam from its sources, in simple words, in your language: English, Urdu or Arabic. It has the Quran, the hadith, true stories (prophets, khulafa, companions, the unseen world, the end times, caliphates and empires, events), places and a timeline, all connected by one search.</p>
   <h3>Stories</h3>
   <ul><li>Only real events: what the Quran, authentic hadith and history books report. Every part is labelled: <b>From the Quran</b>, <b>From sahih hadith</b>, <b>From hadith (see grade)</b>, <b>From history books</b>, <b>Scholars differ</b>, or <b>Not confirmed</b> (Isra'iliyyat or folklore).</li>
   <li>Every Quran and hadith reference in the stories was checked against the actual text in this app. Tap a reference to open it.</li>
@@ -1348,6 +1366,7 @@ function renderHome(){
     <div class="dots">${SLIDES.map((_, i) => `<span class="${i?"":"on"}"></span>`).join("")}</div></div>
     <div class="bism">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
     <p class="hsub">${T("Learn Islam from the Quran, the Sunnah and true history, in simple words.","قرآن، سنت اور سچی تاریخ سے اسلام سیکھیں، آسان الفاظ میں۔")}</p>`;
+  h += hookHome();
   h += installCard();
   const cont = [];
   if (q){ const su = Q.surahs[q.n-1]; cont.push(`<a class="cont" href="#" data-go="quran-${q.n}" data-verse="${q.v}"><span>📖</span><div><b>${T("Continue the Quran","قرآن جاری رکھیں")}</b><small>${UR() ? `سورۃ ${su.ar} · آیت ${q.v}` : `${esc(su.name)} · verse ${q.v}`}</small></div></a>`); }
@@ -1380,6 +1399,136 @@ function renderHome(){
 }
 document.getElementById("refbtn").addEventListener("click", e => { e.currentTarget.classList.add("spin"); setTimeout(() => location.reload(), 250); });
 
+/* ---------- Hooks: did you know, wonders, ayah of the day, streak, sharing ---------- */
+const APP_URL = "https://aamirfaishal1997.github.io/learn-islam/";
+const AOD = ["2:152","2:153","2:186","2:216","3:139","3:159","3:173","8:46","9:40","12:87","13:28","16:128","20:25","25:63","29:69","31:17","33:41","39:53","40:60","49:13","50:16","57:4","64:11","65:3","93:5","94:5","94:6","2:45","3:26","14:7"];
+const wonders = () => ST ? ST.items.filter(x => x.cat === "wonders" && (!UR() || x.ur)) : [];
+const hook = e => UR() ? e.ur.tag : e.tag, ttl = e => UR() ? e.ur.title : e.title;
+const readSet = () => new Set(store.get("li_read", []));
+let DYK_I = null;
+function dayKey(d){ d = d || new Date(); return d.getFullYear() + "-" + (d.getMonth()+1) + "-" + d.getDate(); }
+function updStreak(){
+  const s = store.get("li_streak", null), today = dayKey(), y = dayKey(new Date(Date.now() - 864e5));
+  if (s && s.d === today) return s.n;
+  const n = s && s.d === y ? s.n + 1 : 1; store.set("li_streak", {d: today, n, best: Math.max(n, (s && s.best) || 0)}); return n;
+}
+function hookHome(){
+  let h = "";
+  const n = updStreak();
+  h += `<div class="streak">🔥 ${L3(`Day ${n} in a row`, `مسلسل ${n} دن`, `${n} يوم متتالٍ`)}<small>${L3("Open the app every day to keep it going", "روز ایپ کھولیں تاکہ سلسلہ جاری رہے", "افتح التطبيق كل يوم ليستمر")}</small></div>`;
+  const W = wonders();
+  if (W.length){
+    if (DYK_I == null){ DYK_I = (store.get("li_dyk", -1) + 1) % W.length; store.set("li_dyk", DYK_I); }
+    const e = W[DYK_I % W.length];
+    h += `<button class="dyk" data-go="s-${e.id}"><span class="dl">💡 ${L3("Did you know?", "کیا آپ جانتے ہیں؟", "هل تعلم؟")}</span><b>${esc(hook(e))}</b><span class="dr">${esc(ttl(e))} · ${L3("Read the true story", "سچی کہانی پڑھیں", "اقرأ القصة الحقيقية")} ›</span></button>`;
+  }
+  const d = new Date(), idx = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5) % AOD.length;
+  const [sn, vn] = AOD[idx].split(":").map(Number), s = Q.surahs[sn-1];
+  const tr = AR() ? "" : UR() ? s.u[vn-1] : s.p[vn-1];
+  h += `<div class="aod"><div class="dl">📖 ${L3("Ayah of the day", "آج کی آیت", "آية اليوم")}</div><div class="ar">${s.v[vn-1]}</div>${tr ? `<p class="${UR() ? "ur" : ""}">${esc(tr)}</p>` : ""}
+    <div class="ref">${L3(`${s.name} ${sn}:${vn}`, `سورۃ ${s.ar} ${sn}:${vn}`, `سورة ${s.ar} ${sn}:${vn}`)}</div>
+    <div class="lis"><button data-go="quran-${sn}" data-verse="${vn}">${L3("Read", "پڑھیں", "اقرأ")}</button><button data-sh="a" data-n="${sn}" data-v="${vn}">📤 ${L3("Share / Status", "شیئر / اسٹیٹس", "مشاركة / حالة")}</button></div></div>`;
+  if (W.length){
+    const rd = readSet();
+    h += `<h3 class="hh3">😮 ${L3("Stories you won't believe are true", "ایسی سچی کہانیاں جن پر یقین نہ آئے", "قصص حقيقية لن تصدّقها")}</h3>
+      <div class="wrow">${W.map(e => `<button class="wc${rd.has(e.id) ? " rd" : ""}" data-go="s-${e.id}"><b>${esc(hook(e))}</b><small>${esc(ttl(e))}${rd.has(e.id) ? " ✓" : ""}</small></button>`).join("")}</div>`;
+  }
+  h += `<button class="shapp" data-sh="app">📤 ${L3("Share this free app with family and friends", "یہ مفت ایپ گھر والوں اور دوستوں کو بھیجیں", "شارك هذا التطبيق المجاني مع أهلك وأصدقائك")}</button>`;
+  return h;
+}
+function storeEnd(e){
+  const rd = store.get("li_read", []); if (!rd.includes(e.id)){ rd.push(e.id); store.set("li_read", rd.slice(-500)); }
+  let list = e.cat === "wonders" ? wonders() : ST.items.filter(x => x.cat === e.cat && (!UR() || x.ur));
+  const i = list.findIndex(x => x.id === e.id), nx = i >= 0 && list.length > 1 ? list[(i + 1) % list.length] : null;
+  let h = `<div class="lis endsh"><button data-sh="s" data-id="${e.id}">📤 ${L3("Share this story", "یہ کہانی شیئر کریں", "شارك هذه القصة")}</button></div>`;
+  if (nx) h += `<button class="nextst" data-go="s-${nx.id}"><span class="dl">${L3("Next true story", "اگلی سچی کہانی", "القصة التالية")} ›</span><b>${esc(hook(nx))}</b><small>${esc(ttl(nx))}</small></button>`;
+  return h;
+}
+const SHARE_H = {};
+const BK_AR = {bukhari:"صحيح البخاري", muslim:"صحيح مسلم", abudawud:"سنن أبي داود", tirmidhi:"جامع الترمذي", nasai:"سنن النسائي", ibnmajah:"سنن ابن ماجه", malik:"موطأ الإمام مالك", nawawi:"الأربعون النووية", qudsi:"الأحاديث القدسية", dehlawi:"أربعين الدهلوي"};
+function matn(a){ if (!a) return ""; const i = a.search(/["«“]/); return i > 20 && i < a.length * .75 ? a.slice(i).replace(/^["«“]\s*/, "").replace(/\s*["»”]\s*\.?\s*$/, "") : a; }
+function shareBtnH(book, num, en, ar, ur){ SHARE_H[book.id + "-" + num] = {en, ar: matn(ar), ur, na: BK_AR[book.id] || book.name, name: book.name, nu: (typeof BK_UR !== "undefined" && BK_UR[book.id]) || book.name};
+  return `<button data-sh="h" data-k="${book.id}-${num}">📤 ${L3("Share", "شیئر", "مشاركة")}</button>`; }
+const cut = (t, n) => !t ? "" : t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + " …" : t;
+function wrapLines(ctx, text, maxW){
+  const out = []; String(text).split(/\n/).forEach(par => { let line = "";
+    par.split(/\s+/).forEach(w => { const t = line ? line + " " + w : w; if (ctx.measureText(t).width > maxW && line){ out.push(line); line = w; } else line = t; });
+    if (line) out.push(line); }); return out;
+}
+async function makeCard(o){
+  try { await document.fonts.load("60px Amiri"); } catch(e){}
+  const W = 1080, H = 1920, c = document.createElement("canvas"); c.width = W; c.height = H; const x = c.getContext("2d");
+  const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, "#0b1230"); g.addColorStop(.55, "#17183a"); g.addColorStop(1, "#2a1f0e"); x.fillStyle = g; x.fillRect(0, 0, W, H);
+  const rg = x.createRadialGradient(W/2, 640, 50, W/2, 640, 900); rg.addColorStop(0, "rgba(233,201,124,.16)"); rg.addColorStop(1, "rgba(233,201,124,0)"); x.fillStyle = rg; x.fillRect(0, 0, W, H);
+  x.strokeStyle = "#e9c97c"; x.lineWidth = 4; x.beginPath(); x.roundRect(50, 50, W-100, H-100, 40); x.stroke();
+  x.lineWidth = 1.5; x.globalAlpha = .5; x.beginPath(); x.roundRect(70, 70, W-140, H-140, 30); x.stroke(); x.globalAlpha = 1;
+  x.textAlign = "center"; x.fillStyle = "#e9c97c"; x.font = "600 40px system-ui, sans-serif"; x.fillText(o.top || "Learn Islam", W/2, 170);
+  x.beginPath(); x.arc(W/2, 222, 16, 0, Math.PI*2); x.fill(); x.fillStyle = "#11163a"; x.beginPath(); x.arc(W/2 + 8, 216, 14, 0, Math.PI*2); x.fill();
+  const maxW = W - 220, blocks = [];
+  if (o.ar) blocks.push({t: o.ar, f: "Amiri, serif", s: 66, c: "#fff6dc", rtl: true, lh: 1.75});
+  if (o.title) blocks.push({t: o.title, f: o.rtl ? "Amiri, serif" : "700 * system-ui, sans-serif", s: 58, c: "#e9c97c", rtl: o.rtl, lh: 1.4});
+  if (o.tr) blocks.push({t: o.tr, f: o.rtl ? "Amiri, serif" : "* Georgia, serif", s: o.rtl ? 50 : 46, c: "#f2ecdc", rtl: o.rtl, lh: o.rtl ? 1.8 : 1.45});
+  const fnt = (b, s) => b.f.includes("*") ? b.f.replace("*", s + "px") : s + "px " + b.f;
+  let k = 1, lay;
+  for (k = o.title ? 1.7 : 1.35; k > .38; k -= .04){
+    lay = blocks.map(b => { const s = Math.round(b.s * k); x.font = fnt(b, s); return {b, s, lines: wrapLines(x, b.t, maxW)}; });
+    const tot = lay.reduce((a, l) => a + l.lines.length * l.s * l.b.lh, 0) + (lay.length - 1) * 60;
+    if (tot < 1180) break;
+  }
+  let tot = lay.reduce((a, l) => a + l.lines.length * l.s * l.b.lh, 0) + (lay.length - 1) * 60, y = 330 + (1200 - tot) / 2;
+  lay.forEach((l, i) => { x.font = fnt(l.b, l.s); x.fillStyle = l.b.c; x.direction = l.b.rtl ? "rtl" : "ltr";
+    l.lines.forEach(t => { y += l.s * l.b.lh; x.fillText(t, W/2, y - l.s * (l.b.lh - 1) / 2); });
+    if (i < lay.length - 1){ x.fillStyle = "#e9c97c"; x.globalAlpha = .6; x.fillRect(W/2 - 60, y + 22, 120, 3); x.globalAlpha = 1; y += 60; } });
+  x.direction = o.rtl ? "rtl" : "ltr";
+  if (o.ref){ x.font = (o.rtl ? "44px Amiri, serif" : "600 36px system-ui, sans-serif"); x.fillStyle = "#e9c97c"; x.fillText(o.ref, W/2, 1610); }
+  x.direction = "ltr"; x.fillStyle = "rgba(255,255,255,.75)"; x.font = "30px system-ui, sans-serif"; x.fillText(o.foot || "Free app: Quran · Hadith · True stories", W/2, 1715);
+  x.fillStyle = "#e9c97c"; x.font = "600 32px system-ui, sans-serif"; x.fillText(APP_URL.replace("https://", "").replace(/\/$/, ""), W/2, 1765);
+  return new Promise(r => c.toBlob(r, "image/png"));
+}
+function shareData(el){
+  const t = el.dataset.sh, foot = L3("Free app: Quran · Hadith · True stories", "مفت ایپ: قرآن · حدیث · سچی کہانیاں", "تطبيق مجاني: القرآن · الحديث · قصص حقيقية");
+  const top = L3("Learn Islam", "اسلام سیکھیں · Learn Islam", "تعلّم الإسلام · Learn Islam");
+  if (t === "a"){ const n = +el.dataset.n, v = +el.dataset.v, s = Q.surahs[n-1];
+    const tr = AR() ? "" : UR() ? s.u[v-1] : s.p[v-1], ref = L3(`Quran · ${s.name} ${n}:${v}`, `قرآن · سورۃ ${s.ar} ${n}:${v}`, `القرآن · سورة ${s.ar} ${n}:${v}`);
+    return {card: {top, foot, ar: s.v[v-1], tr: cut(tr, 420), rtl: UR(), ref}, name: `ayah-${n}-${v}`, url: APP_URL + "#quran-" + n,
+      text: `${s.v[v-1]}\n\n${tr ? tr + "\n\n" : ""}${ref}` }; }
+  if (t === "h"){ const d = SHARE_H[el.dataset.k] || {}, num = el.dataset.k.split("-")[1];
+    const ar = d.ar && d.ar.length < 380 ? d.ar : "", tr = AR() ? (ar ? "" : cut(d.ar, 600)) : UR() ? (d.ur || "") : (d.en || "");
+    const ref = L3(`${d.name} ${num}`, `${d.nu} ${num}`, `${d.na} ${num}`);
+    return {card: {top, foot, ar, tr: cut(tr, ar ? 380 : 620), rtl: UR(), ref}, name: `hadith-${el.dataset.k}`, url: APP_URL + "#hn-" + el.dataset.k,
+      text: `${AR() ? cut(d.ar, 900) : cut(tr, 900)}\n\n${ref}` }; }
+  if (t === "s"){ const e = item(el.dataset.id);
+    return {card: {top, foot, title: ttl(e), tr: hook(e) + "\n\n" + L3("A true story from authentic sources. Read it free in the app.", "صحیح ماخذ سے ایک سچی کہانی۔ ایپ میں مفت پڑھیں۔", "قصة حقيقية من مصادر صحيحة. اقرأها مجانًا في التطبيق."), rtl: UR()},
+      name: `story-${e.id}`, url: APP_URL + "#s-" + e.id, text: `${ttl(e)}\n${hook(e)}` }; }
+  return {card: {top, foot, title: L3("Learn Islam", "اسلام سیکھیں", "تعلّم الإسلام"), tr: L3("The whole Quran with simple meaning, 7 hadith books, duas, an Umrah guide and true stories. Free, no sign-up, in English, Urdu and Arabic.", "پورا قرآن آسان ترجمے کے ساتھ، حدیث کی کتابیں، دعائیں، عمرہ گائیڈ اور سچی کہانیاں۔ مفت، بغیر اکاؤنٹ کے، اردو، عربی اور انگریزی میں۔", "القرآن كاملًا بمعنى ميسّر، وكتب الحديث، والأدعية، ودليل العمرة، وقصص حقيقية. مجاني وبلا تسجيل، بالعربية والأردية والإنجليزية."), rtl: UR()},
+    name: "learn-islam", url: APP_URL, text: L3("A free app to learn Islam: Quran, hadith, duas and true stories.", "اسلام سیکھنے کی مفت ایپ: قرآن، حدیث، دعائیں اور سچی کہانیاں۔", "تطبيق مجاني لتعلّم الإسلام: القرآن والحديث والأدعية وقصص حقيقية.") };
+}
+async function openShare(el){
+  const d = shareData(el), full = d.text + "\n\n" + d.url;
+  const m = document.createElement("div"); m.id = "shm"; m.innerHTML = `<div class="shbox" dir="${UR() ? "rtl" : "ltr"}"><button class="shx" aria-label="Close">✕</button>
+    <div class="shprev"><span>${L3("Making picture…", "تصویر بن رہی ہے…", "جارٍ إنشاء الصورة…")}</span></div>
+    <div class="shbtns"><button data-a="pic">📤 ${L3("Share picture (Status / Story)", "تصویر شیئر کریں (اسٹیٹس / اسٹوری)", "مشاركة الصورة (حالة / ستوري)")}</button>
+    <button data-a="wa">💬 WhatsApp</button><button data-a="save">⬇ ${L3("Save picture", "تصویر محفوظ کریں", "حفظ الصورة")}</button><button data-a="copy">📋 ${L3("Copy text", "متن کاپی کریں", "نسخ النص")}</button></div>
+    <p class="muted">${L3("Tip: share the picture to WhatsApp Status, Instagram or Facebook Story. The app link is on it.", "مشورہ: تصویر واٹس ایپ اسٹیٹس، انسٹاگرام یا فیس بک اسٹوری پر لگائیں۔ ایپ کا لنک اس پر موجود ہے۔", "نصيحة: انشر الصورة في حالة واتساب أو ستوري إنستغرام أو فيسبوك. رابط التطبيق عليها.")}</p></div>`;
+  document.body.appendChild(m);
+  const close = () => { m.remove(); if (m._u) URL.revokeObjectURL(m._u); };
+  m.onclick = ev => { if (ev.target === m || ev.target.closest(".shx")) close(); };
+  const blob = await makeCard(d.card), file = blob && new File([blob], d.name + ".png", {type: "image/png"});
+  if (blob){ m._u = URL.createObjectURL(blob); m.querySelector(".shprev").innerHTML = `<img src="${m._u}" alt="">`; }
+  const save = () => { const a = document.createElement("a"); a.href = m._u; a.download = d.name + ".png"; document.body.appendChild(a); a.click(); a.remove();
+    toast(L3("Picture saved", "تصویر محفوظ ہو گئی", "تم حفظ الصورة")); };
+  m.querySelector(".shbtns").onclick = async ev => { const b = ev.target.closest("button"); if (!b) return; const a = b.dataset.a;
+    if (a === "pic"){
+      if (file && navigator.canShare && navigator.canShare({files: [file]})){ try { await navigator.share({files: [file], text: full}); } catch(e){} }
+      else if (navigator.share){ try { await navigator.share({text: d.text, url: d.url}); } catch(e){} toast(L3("To post the picture, use Save picture", "تصویر لگانے کے لیے 'تصویر محفوظ کریں' دبائیں", "لنشر الصورة اضغط حفظ الصورة")); }
+      else save();
+    } else if (a === "wa") window.open("https://wa.me/?text=" + encodeURIComponent(full), "_blank", "noopener");
+    else if (a === "save") save();
+    else if (a === "copy"){ try { await navigator.clipboard.writeText(full); toast(L3("Copied", "کاپی ہو گیا", "تم النسخ")); } catch(e){ toast(L3("Could not copy", "کاپی نہیں ہو سکا", "تعذّر النسخ")); } }
+  };
+}
+document.addEventListener("click", e => { const b = e.target.closest("[data-sh]"); if (!b) return; e.preventDefault(); e.stopPropagation(); if (window.closeAyahPop) closeAyahPop(); openShare(b); });
+
 /* ---------- Save an exact ayah ---------- */
 function markAyahs(n){
   const set = new Set(bms().filter(b => b.h === "quran-" + n && b.ay).map(b => b.v));
@@ -1394,7 +1543,7 @@ document.addEventListener("click", e => {
   closeAyahPop(); vs.classList.add("sel");
   const saved = bms().some(b => b.h === "quran-" + n && b.ay && b.v === v);
   const p = document.createElement("div"); p.id = "ayahpop";
-  p.innerHTML = `<button data-ay="save">${saved ? T(`✓ Ayah ${v} saved · remove`, `✓ آیت ${v} محفوظ ہے · ہٹائیں`) : T(`🔖 Save ayah ${v}`, `🔖 آیت ${v} محفوظ کریں`)}</button><button data-ay="close" aria-label="Close">✕</button>`;
+  p.innerHTML = `<button data-ay="save">${saved ? T(`✓ Ayah ${v} saved · remove`, `✓ آیت ${v} محفوظ ہے · ہٹائیں`) : T(`🔖 Save ayah ${v}`, `🔖 آیت ${v} محفوظ کریں`)}</button><button data-sh="a" data-n="${n}" data-v="${v}">📤 ${L3("Share","شیئر","مشاركة")}</button><button data-ay="close" aria-label="Close">✕</button>`;
   document.body.appendChild(p);
   const r = vs.getBoundingClientRect(); const top = r.bottom + 8 > innerHeight - 60 ? r.top - 52 : r.bottom + 8;
   p.style.top = Math.max(8, top) + "px";
@@ -1560,7 +1709,7 @@ document.addEventListener("change", e => { if (e.target.id !== "pasr") return; s
 setInterval(updPrayer, 30000);
 /* ---------- Arabic mode: replaces the Urdu interface text with Arabic ---------- */
 const AR_FULL = {
- "دعائیں":"الأدعية","قرآن و سنت کی دعائیں":"أدعية من القرآن والسنة",
+ "ایسی سچی کہانیاں جن پر یقین نہ آئے":"قصص حقيقية لن تصدّقها","صحیح احادیث کے حیرت انگیز سچے واقعات":"وقائع حقيقية مدهشة من الأحاديث الصحيحة","دعائیں":"الأدعية","قرآن و سنت کی دعائیں":"أدعية من القرآن والسنة",
  "یہاں ہر دعا قرآن یا حدیث سے لفظ بہ لفظ لی گئی ہے، ماخذ اور درجے کے ساتھ۔ پوری حدیث پڑھنے کے لیے ماخذ پر ٹیپ کریں۔":"كل دعاء هنا منقول بنصّه من القرآن أو الحديث، مع المصدر ودرجة الحديث. اضغط على المصدر لقراءة الحديث كاملًا.",
  "دعا کسی بھی زبان میں کی جا سکتی ہے؛ یہ وہ الفاظ ہیں جو قرآن اور نبی ﷺ نے سکھائے۔":"يجوز الدعاء بأي لغة؛ وهذه الألفاظ التي علّمها القرآن والنبي ﷺ.",
  "صحت اور شفا":"الصحة والشفاء","رزق اور قرض":"الرزق والدَّين","برکت":"البركة","ہدایت":"الهداية","سفر اور حفاظت":"السفر والحفظ","عمرہ کی دعائیں اور نیت":"أدعية العمرة والنية",

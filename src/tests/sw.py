@@ -7,7 +7,7 @@ async def main():
       pg = await b.new_page(viewport={'width':w,'height':h})
       for lg in ['ar','ur']:
         await pg.goto('http://localhost:8765/index.html#home'); await pg.wait_for_timeout(1500)
-        await pg.click(f'#langsw [data-lang="{lg}"]'); await pg.wait_for_timeout(300)
+        await pg.click('#menubtn'); await pg.click(f'#langsw [data-lang="{lg}"]'); await pg.wait_for_timeout(300)
         for r in ['home','s-muhammad','s-andalus','s-egypt','stories','timeline','places','words','umrah','duas-travel','about','quran-2','hadith-bukhari']:
           await pg.goto(f'http://localhost:8765/index.html#{r}'); await pg.wait_for_timeout(900)
           sw = await pg.evaluate('document.documentElement.scrollWidth')
