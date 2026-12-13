@@ -85,8 +85,8 @@ h2.pt{font-size:22px;color:var(--main);margin:6px 0 10px;line-height:1.2}
 .muted{color:var(--muted);font-size:14px}
 </style>
 <header><div class="hrow">
-  <div id="langsw" role="group" aria-label="Language"><button id="backbtn" type="button" hidden>&#8249; Back</button><button id="homebtn" type="button" data-go="home" aria-label="Home"><svg viewBox="10 10 80 72" aria-hidden="true"><g fill="currentColor"><path d="M50 14 a5.2 5.2 0 1 0 4.2 8.2 a4.2 4.2 0 1 1 -4.2 -8.2z"/><rect x="49" y="24" width="2" height="6"/><path d="M30 58 Q30 32 50 30 Q70 32 70 58 Z"/><rect x="27" y="58" width="46" height="16" rx="1"/><rect x="17" y="40" width="6" height="34" rx="1"/><path d="M16 40 L20 30 L24 40 Z"/><rect x="77" y="40" width="6" height="34" rx="1"/><path d="M76 40 L80 30 L84 40 Z"/><rect x="14" y="74" width="72" height="4" rx="1"/></g><path d="M45 74 V65 a5 5 0 0 1 10 0 V74 Z" fill="#0a0d2a"/></svg></button><button id="refbtn" type="button" aria-label="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M20 3.5v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="sp"></span><span class="lsl">Language<br>زبان · اللغة</span><button data-lang="en">English</button><button data-lang="ur">اردو</button><button data-lang="ar">العربية</button></div>
-  <div class="toprow"><h1>Learn Islam <small>Quran · Hadith · in simple English</small></h1><span class="topr"><button id="instbtn" type="button" data-install="1" hidden>📲 Install</button><span id="readers" hidden></span></span></div>
+  <div class="hbar"><button id="homebtn" type="button" data-go="home" aria-label="Home"><svg viewBox="10 10 80 72" aria-hidden="true"><g fill="currentColor"><path d="M50 14 a5.2 5.2 0 1 0 4.2 8.2 a4.2 4.2 0 1 1 -4.2 -8.2z"/><rect x="49" y="24" width="2" height="6"/><path d="M30 58 Q30 32 50 30 Q70 32 70 58 Z"/><rect x="27" y="58" width="46" height="16" rx="1"/><rect x="17" y="40" width="6" height="34" rx="1"/><path d="M16 40 L20 30 L24 40 Z"/><rect x="77" y="40" width="6" height="34" rx="1"/><path d="M76 40 L80 30 L84 40 Z"/><rect x="14" y="74" width="72" height="4" rx="1"/></g><path d="M45 74 V65 a5 5 0 0 1 10 0 V74 Z" fill="#0a0d2a"/></svg></button><div class="htitle"><h1>Learn Islam <small>Quran · Hadith · in simple English</small></h1><span id="readers" hidden></span></div><button id="instbtn" type="button" data-install="1" aria-label="Install" hidden>📲</button><button id="menubtn" type="button" aria-haspopup="true" aria-expanded="false"><span id="menulbl">EN</span> ▾</button></div>
+  <div id="langsw" role="menu" hidden><div class="mlbl">Language · زبان · اللغة</div><div class="mlangs"><button data-lang="en">English</button><button data-lang="ur">اردو</button><button data-lang="ar">العربية</button></div><div class="mrow"><button type="button" class="minst" data-install="1">📲 <span class="mi-t">Install the app</span></button><button id="refbtn" type="button" aria-label="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M20 3.5v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="mr-t">Refresh</span></button></div><button id="backbtn" type="button" hidden>&#8249; Back</button></div>
   <form id="sform" role="search"><input id="q" type="search" placeholder="Looking for something? Start typing..." autocomplete="off" enterkeyhint="search" aria-label="Search everything"><button type="submit">Search</button></form>
   <nav id="tabs"><button data-t="quran">Quran</button><button data-t="hadith">Hadith</button><button data-t="stories">Stories</button><button data-t="duas">Duas</button><button data-t="umrah">Umrah</button><button data-t="places">Places</button><button data-t="timeline">Timeline</button><button data-t="words">Words</button><button data-t="about">About</button></nav>
   <div id="pbar" hidden><button id="pnext" type="button"></button><div id="ppanel" hidden></div></div>
@@ -485,6 +485,33 @@ html[dir=rtl] #fback{left:auto;right:14px}
 .armode .tfl{font-size:13px}
 .armode,.armode main,.armode header h1,.armode #tabs button,.armode #sform,.armode #saybar{font-family:Amiri,serif}
 #langsw button[data-lang="ar"]{font-family:Amiri,serif;font-size:14px;padding:2px 9px}
+
+/* ---- clean top bar (2026-12-14) ---- */
+header .hbar{display:flex;align-items:center;gap:8px;margin:0 0 8px}
+header .htitle{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
+header .htitle h1{margin:0;font-size:20px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header .htitle h1 small{font-size:12px}
+header #homebtn{width:44px;height:40px;min-height:40px;border-radius:20px;flex:none}
+header #homebtn svg{width:32px;height:32px}
+header #readers{align-self:flex-start;margin-top:3px;font-size:11px;padding:1px 8px}
+header #instbtn,header #menubtn{flex:none;height:36px;min-height:36px;border-radius:18px;border:1px solid #c9a227;background:rgba(201,162,39,.12);color:#e9c97c;font-weight:700;cursor:pointer}
+header #instbtn{width:40px;padding:0;font-size:18px}
+header #menubtn{padding:0 12px;font-size:14px;font-family:inherit}
+header #langsw{position:absolute;top:58px;inset-inline-end:12px;z-index:60;display:block;width:min(290px,calc(100vw - 24px));background:#101634;border:1px solid rgba(212,175,55,.55);border-radius:14px;padding:12px;box-shadow:0 10px 30px rgba(0,0,0,.55);white-space:normal;margin:0}
+header #langsw[hidden]{display:none}
+header #langsw .mlbl{font-size:12px;color:var(--muted);margin:0 0 8px;font-family:inherit}
+header #langsw .mlangs{display:flex;gap:6px}
+header #langsw .mlangs button{flex:1;min-height:38px;font-size:14px;padding:4px 6px;border-radius:10px}
+header #langsw .mrow{display:flex;gap:6px;margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+header #langsw .mrow button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:38px;font-size:13px;border-radius:10px;padding:4px 8px;width:auto;height:auto;box-shadow:none}
+header #langsw .mrow button[hidden]{display:none}
+header #refbtn svg{width:18px;height:18px}
+header #langsw #backbtn{display:none}
+header{position:relative;overflow:visible;z-index:30}
+@media (max-width:420px){ header .htitle h1 small{display:none} }
+header #langsw .mlangs button[data-lang="ur"],header #langsw .mlangs button[data-lang="ar"]{font-family:Amiri,serif;font-size:16px}
+header #langsw .mlangs button.on{background:var(--main);color:#0a1026;border-color:var(--main);font-weight:700}
+header #langsw .mrow #refbtn{color:#e9c97c;border:1px solid #c9a227}
 </style>
 <script>
 // Topic index: a search for any word in a group also searches every other word in that group.
@@ -1544,8 +1571,16 @@ let installEvt = null;
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; });
 addEventListener("appinstalled", () => { installEvt = null; const c = document.querySelector(".instcard"); if (c) c.remove(); showInstBtn(); });
 if (CAN_INSTALL_HERE && "serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+document.addEventListener("click", e => {
+  const m = document.getElementById("langsw"), mb = document.getElementById("menubtn"); if (!m || !mb) return;
+  if (e.target.closest("#menubtn")) { m.hidden = !m.hidden; mb.setAttribute("aria-expanded", String(!m.hidden)); return; }
+  if (!m.hidden && (!e.target.closest("#langsw") || e.target.closest("[data-lang],[data-install]"))) { m.hidden = true; mb.setAttribute("aria-expanded", "false"); }
+});
 function showInstBtn(){ const b = document.getElementById("instbtn"); if (!b) return;
-  b.hidden = !CAN_INSTALL_HERE || IS_STANDALONE(); b.textContent = "📲 " + L3("Install", "انسٹال", "تثبيت"); }
+  b.hidden = !CAN_INSTALL_HERE || IS_STANDALONE(); b.title = L3("Install the app", "ایپ انسٹال کریں", "ثبّت التطبيق");
+  document.querySelectorAll(".minst").forEach(m => { m.hidden = b.hidden; const s = m.querySelector(".mi-t"); if (s) s.textContent = b.title; });
+  const r = document.querySelector("#refbtn .mr-t"); if (r) r.textContent = L3("Refresh", "ریفریش", "تحديث");
+  const ml = document.getElementById("menulbl"); if (ml) ml.textContent = AR() ? "ع" : UR() ? "اردو" : "EN"; }
 function installCard(){
   if (!CAN_INSTALL_HERE || IS_STANDALONE()) return "";
   return `<button class="cont instcard" type="button" data-install="1"><span>📲</span><div><b>${L3("Install the app","ایپ انسٹال کریں","ثبّت التطبيق")}</b><small>${L3("Free. Opens like a normal app and works offline. Android and iPhone.","مفت۔ عام ایپ کی طرح کھلتی ہے اور انٹرنیٹ کے بغیر بھی چلتی ہے۔ اینڈرائیڈ اور آئی فون۔","مجاني. يفتح كتطبيق عادي ويعمل دون إنترنت. أندرويد وآيفون.")}</small></div></button>`;
@@ -1667,7 +1702,7 @@ addEventListener("hashchange", () => {
 function updFback(){
   const fb = document.getElementById("fback"), bb = document.getElementById("backbtn");
   const hdr = document.querySelector("header").getBoundingClientRect().bottom;
-  fb.hidden = bb.hidden || hdr > 0;
+  fb.hidden = bb.hidden;
 }
 addEventListener("scroll", updFback, {passive: true});
 addEventListener("hashchange", () => setTimeout(updFback, 50));
