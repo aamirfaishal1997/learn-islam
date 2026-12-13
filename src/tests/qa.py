@@ -3,12 +3,12 @@ from playwright.async_api import async_playwright
 ST = json.load(open('/home/claude/app/data/stories.json')); BK = json.load(open('/home/claude/app/data/books.json'))
 ids = {x['id'] for x in ST['items']}; cats = [c[0] for c in ST['cats']]; books = {b['id']: b for b in BK}
 D = json.load(open('/home/claude/app/data/duas.json'))
-routes = ["home"] + [f"quran-{n}" for n in range(1,115)] + ["hadith"] + [f"hadith-{b}" for b in books] + [f"hadith-{b}-{books[b]['secs'][0][0]}" for b in books] + \
+routes = ["home","hajj"] + [f"quran-{n}" for n in range(1,115)] + ["hadith"] + [f"hadith-{b}" for b in books] + [f"hadith-{b}-{books[b]['secs'][0][0]}" for b in books] + \
   [f"hn-{b}-1" for b in books] + ["stories"] + [f"stories-{c}" for c in cats if c!="places"] + [f"s-{i}" for i in ids] + ["places","timeline","words","about","duas","umrah"] + [f"duas-{c['id']}" for c in D['cats']]
 BAD = re.compile(r"\bundefined\b|\bNaN\b|\[object Object\]|\$\{|\bnull\b")
 def valid_go(g):
     p = g.split("-")
-    if g in ("home","hadith","stories","places","timeline","words","about","duas","umrah","search"): return True
+    if g in ("home","hadith","stories","places","timeline","words","about","duas","umrah","hajj","search"): return True
     if p[0]=="quran": return len(p)==1 or (p[1].isdigit() and 1<=int(p[1])<=114)
     if p[0]=="hadith": return p[1] in books
     if p[0]=="hn": return p[1] in books

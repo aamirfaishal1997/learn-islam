@@ -1,7 +1,7 @@
 /* Learn Islam offline support. Page: network first (updates arrive at once). Data and icons: served from cache, refreshed in the background. */
-const CACHE = "learn-islam-v5";
+const CACHE = "learn-islam-v6";
 const CORE = ["./", "index.html", "manifest.webmanifest", "pwa/icon-192.png", "pwa/icon-512.png", "pwa/apple-touch-icon.png",
-  "data/books.json", "data/duas.json", "data/slides.json", "data/stories.json", "data/quran.json"];
+  "data/books.json", "data/duas.json", "data/hajj.json", "data/slides.json", "data/stories.json", "data/quran.json"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {

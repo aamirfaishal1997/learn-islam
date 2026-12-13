@@ -1,6 +1,6 @@
 import asyncio, json, re
 from playwright.async_api import async_playwright
-ROUTES = ["umrah","timeline","home","quran-1","quran-2","quran-114","hadith","hadith-bukhari","hadith-bukhari-1","hadith-nawawi","hadith-nawawi-1","hn-muslim-7009","duas","duas-health","duas-rizq","duas-barakah","duas-hidayah","duas-travel","duas-umrahdua","stories","places","about","s-makkah","s-egypt","s-damascus","stories-events","stories-prophets","s-adam","s-muhammad","stories-unseen","stories-empires","stories-khulafa","s-dajjal","s-ottoman","timeline","stories-people","umrah","duas-umrahdua","words"]
+ROUTES = ["hajj","umrah","timeline","home","quran-1","quran-2","quran-114","hadith","hadith-bukhari","hadith-bukhari-1","hadith-nawawi","hadith-nawawi-1","hn-muslim-7009","duas","duas-health","duas-rizq","duas-barakah","duas-hidayah","duas-travel","duas-umrahdua","stories","places","about","s-makkah","s-egypt","s-damascus","stories-events","stories-prophets","s-adam","s-muhammad","stories-unseen","stories-empires","stories-khulafa","s-dajjal","s-ottoman","timeline","stories-people","umrah","duas-umrahdua","words"]
 JS = r"""(()=>{const out=new Set();const skip='.arx,.har,.duar,.arn,.tf,.tfb,.ur,.hur,.pur,.dur,.dwhen,.urhead,script,style';
 const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
 while(w.nextNode()){const n=w.currentNode,el=n.parentElement;if(!el||el.closest(skip))continue;if(!el.offsetParent&&getComputedStyle(el).position!=='fixed')continue;

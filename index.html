@@ -88,7 +88,7 @@ h2.pt{font-size:22px;color:var(--main);margin:6px 0 10px;line-height:1.2}
   <div class="hbar"><button id="homebtn" type="button" data-go="home" aria-label="Home"><svg viewBox="10 10 80 72" aria-hidden="true"><g fill="currentColor"><path d="M50 14 a5.2 5.2 0 1 0 4.2 8.2 a4.2 4.2 0 1 1 -4.2 -8.2z"/><rect x="49" y="24" width="2" height="6"/><path d="M30 58 Q30 32 50 30 Q70 32 70 58 Z"/><rect x="27" y="58" width="46" height="16" rx="1"/><rect x="17" y="40" width="6" height="34" rx="1"/><path d="M16 40 L20 30 L24 40 Z"/><rect x="77" y="40" width="6" height="34" rx="1"/><path d="M76 40 L80 30 L84 40 Z"/><rect x="14" y="74" width="72" height="4" rx="1"/></g><path d="M45 74 V65 a5 5 0 0 1 10 0 V74 Z" fill="#0a0d2a"/></svg></button><div class="htitle"><h1>Learn Islam <small>Quran · Hadith · in your language</small></h1><span id="readers" hidden></span></div><button id="instbtn" type="button" data-install="1" aria-label="Install" hidden>📲</button><button id="menubtn" type="button" aria-haspopup="true" aria-expanded="false"><span id="menulbl">EN</span> ▾</button></div>
   <div id="langsw" role="menu" hidden><div class="mlbl">Language · زبان · اللغة</div><div class="mlangs"><button data-lang="en">English</button><button data-lang="ur">اردو</button><button data-lang="ar">العربية</button></div><div class="mrow"><button type="button" class="minst" data-install="1">📲 <span class="mi-t">Install the app</span></button><button id="refbtn" type="button" aria-label="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M20 3.5v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="mr-t">Refresh</span></button></div><button id="backbtn" type="button" hidden>&#8249; Back</button></div>
   <form id="sform" role="search"><input id="q" type="search" placeholder="Looking for something? Start typing..." autocomplete="off" enterkeyhint="search" aria-label="Search everything"><button type="submit">Search</button></form>
-  <nav id="tabs"><button data-t="quran">Quran</button><button data-t="hadith">Hadith</button><button data-t="stories">Stories</button><button data-t="duas">Duas</button><button data-t="umrah">Umrah</button><button data-t="places">Places</button><button data-t="timeline">Timeline</button><button data-t="words">Words</button><button data-t="about">About</button></nav>
+  <nav id="tabs"><button data-t="quran">Quran</button><button data-t="hadith">Hadith</button><button data-t="stories">Stories</button><button data-t="duas">Duas</button><button data-t="umrah">Umrah</button><button data-t="hajj">Hajj</button><button data-t="places">Places</button><button data-t="timeline">Timeline</button><button data-t="words">Words</button><button data-t="about">About</button></nav>
   <div id="pbar" hidden><button id="pnext" type="button"></button><div id="ppanel" hidden></div></div>
 </div></header>
 <div id="bar"><i></i></div>
@@ -530,6 +530,37 @@ header #langsw .mrow #refbtn{color:#e9c97c;border:1px solid #c9a227}
 .shbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px}.shbtns button{padding:11px 8px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:inherit;font:inherit;font-size:14px;cursor:pointer}
 .shbtns button[data-a=pic]{grid-column:1/-1;background:var(--accent);color:#11163a;font-weight:700;border:0}
 .shbox .muted{font-size:12px;margin:10px 0 0}
+.hjtoc{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.hjtoc button{font-size:13px;padding:6px 10px;border-radius:16px}
+.hjh{margin:22px 0 6px;color:var(--main);font-size:20px;scroll-margin-top:160px}
+.hjviz{border:1px solid var(--line);border-radius:14px;padding:10px;background:rgba(255,255,255,.03)}
+.hjmap{width:100%;height:auto;display:block;border-radius:12px}
+.hjlab{font:600 10.5px system-ui,sans-serif;fill:#f6efe0;paint-order:stroke;stroke:#141632;stroke-width:3px}
+.armode .hjlab,.urmode .hjlab{font:13px Amiri,serif}
+.hjroad{fill:none;stroke:#d8c9a6;stroke-width:2;stroke-dasharray:2 5;opacity:.55}
+.hjroute{fill:none;stroke:#ffd77a;stroke-width:3.5;stroke-linecap:round;filter:drop-shadow(0 0 4px rgba(255,215,122,.8))}
+.hjdot{fill:#fff;stroke:#c9a227;stroke-width:3}
+.hjdays{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px;justify-content:center}
+.hjday{display:flex;align-items:center;gap:4px;font-size:13px;padding:6px 10px;border-radius:18px}
+.hjday.on{background:var(--main);color:#0a1026;border-color:var(--main);font-weight:700}
+.hjcap{min-height:86px;padding:8px 4px}.hjcap b{display:block;font-size:16px;color:var(--main)}.hjcap span{display:block;margin:4px 0 6px}
+.hjcap button{font-size:13px;padding:5px 10px;border-radius:14px}
+.hjplay{display:block;width:100%;padding:11px;border-radius:12px;font-weight:700;background:linear-gradient(#e9c97c,#c9a227);color:#1a1530;border:0}
+.hjtypes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 12px}
+.hjniy small{color:var(--muted)}.hjniy .duar{margin:2px 0 6px}
+.hjl{margin:4px 0;padding-inline-start:20px}.hjl li{margin:5px 0;line-height:1.6}
+.hjdua{border-top:1px dashed var(--line);margin-top:10px;padding-top:6px}
+.hjd{scroll-margin-top:160px}
+.urmode .hj-t p,.urmode .hj-t li,.urmode .hjcap span{font-family:Amiri,serif;font-size:19px;line-height:1.9;direction:rtl;text-align:right}
+.urmode .hj-t .duar + p{direction:rtl}
+
+.instgo{display:block;text-align:center;margin:0 0 10px;padding:11px;border-radius:10px;background:linear-gradient(#e9c97c,#c9a227);color:#1a1530;font-weight:700;text-decoration:none}
+/* readability over the galaxy background */
+:root{--ink:#f7f8fc;--muted:#cdd5e8;--soft:rgba(16,23,46,.88);--card:rgba(10,15,32,.86)}
+#view,header,#langsw{text-shadow:0 1px 2px rgba(0,0,0,.95),0 0 6px rgba(0,0,0,.55)}
+#view .muted,#view .crumb,#view .hsub,#view .tag{color:#d6ddee;font-weight:500}
+#view .dstep,#view .card,#view .hc,#view .part,#view .src,#view .aod,#view .wc,#view .cont,#view .hjviz{background-color:rgba(10,15,34,.86)}
+#view button,#view .lab,#view .g,.instbox,.shbox,#toast{text-shadow:none}
+header h1,header h1 *{text-shadow:none}
 </style>
 <script>
 // Topic index: a search for any word in a group also searches every other word in that group.
@@ -841,6 +872,7 @@ let Q = null, BOOKS = null, ST = null;
 let showTf = store.get("tf", false), TF = null, tfLoading = null;
 let showUr = store.get("ur", true), showAr = store.get("ar", true), showNotes = store.get("notes", true), practice = false, arSize = store.get("arSize2", innerWidth < 600 ? 22 : 28);
 let lang = store.get("lang", "en");
+try { const ql = new URLSearchParams(location.search).get("lang"); if (/^(en|ur|ar)$/.test(ql || "")){ lang = ql; store.set("lang", ql); } } catch(e){}
 const AR = () => lang === "ar", UR = () => lang === "ur" || lang === "ar", T = (en, ur) => UR() ? ur : en;
 const BK_UR = {bukhari:"صحیح بخاری", muslim:"صحیح مسلم", abudawud:"سنن ابو داؤد", tirmidhi:"جامع ترمذی", nasai:"سنن نسائی", ibnmajah:"سنن ابن ماجہ", malik:"مؤطا امام مالک", nawawi:"اربعین نووی", qudsi:"چالیس احادیثِ قدسیہ", dehlawi:"اربعین شاہ ولی اللہ دہلوی"};
 const SH_UR = {bukhari:"بخاری", muslim:"مسلم", abudawud:"ابو داؤد", tirmidhi:"ترمذی", nasai:"نسائی", ibnmajah:"ابن ماجہ", malik:"مؤطا مالک", nawawi:"نووی", qudsi:"قدسی", dehlawi:"دہلوی"};
@@ -857,9 +889,9 @@ function yrUr(y){
        .replace(/^Beginning$/,"ابتدا").replace(/^Ancient times$/,"قدیم زمانہ").replace(/^Early times$/,"ابتدائی زمانہ").replace(/^End of time$/,"آخری زمانہ").replace(/^Date uncertain$/,"تاریخ معلوم نہیں");
   return /[A-Za-z]/.test(y) ? "" : y;
 }
-const HDR = {en:{h1:'Learn Islam <small>Quran · Hadith · in your language</small>', ph:"Looking for something? Start typing...", btn:"Search", tabs:{quran:"Quran",hadith:"Hadith",stories:"Stories",duas:"Duas",umrah:"Umrah",places:"Places",timeline:"Timeline",words:"Words",about:"About"}},
-             ar:{h1:'تعلّم الإسلام <small>القرآن · الحديث · بلغتك</small>', ph:"ابحث هنا...", btn:"بحث", tabs:{quran:"القرآن",hadith:"الحديث",stories:"القصص",duas:"الأدعية",umrah:"العمرة",places:"الأماكن",timeline:"التسلسل الزمني",words:"المصطلحات",about:"عن التطبيق"}},
-             ur:{h1:'اسلام سیکھیں <small>قرآن · حدیث · آپ کی زبان میں</small>', ph:"کچھ تلاش کر رہے ہیں؟ یہاں لکھیں...", btn:"تلاش", tabs:{quran:"قرآن",hadith:"حدیث",stories:"کہانیاں",duas:"دعائیں",umrah:"عمرہ",places:"مقامات",timeline:"تاریخ وار",words:"الفاظ",about:"تعارف"}}};
+const HDR = {en:{h1:'Learn Islam <small>Quran · Hadith · in your language</small>', ph:"Looking for something? Start typing...", btn:"Search", tabs:{quran:"Quran",hadith:"Hadith",stories:"Stories",duas:"Duas",umrah:"Umrah",hajj:"Hajj",places:"Places",timeline:"Timeline",words:"Words",about:"About"}},
+             ar:{h1:'تعلّم الإسلام <small>القرآن · الحديث · بلغتك</small>', ph:"ابحث هنا...", btn:"بحث", tabs:{quran:"القرآن",hadith:"الحديث",stories:"القصص",duas:"الأدعية",umrah:"العمرة",hajj:"الحج",places:"الأماكن",timeline:"التسلسل الزمني",words:"المصطلحات",about:"عن التطبيق"}},
+             ur:{h1:'اسلام سیکھیں <small>قرآن · حدیث · آپ کی زبان میں</small>', ph:"کچھ تلاش کر رہے ہیں؟ یہاں لکھیں...", btn:"تلاش", tabs:{quran:"قرآن",hadith:"حدیث",stories:"کہانیاں",duas:"دعائیں",umrah:"عمرہ",hajj:"حج",places:"مقامات",timeline:"تاریخ وار",words:"الفاظ",about:"تعارف"}}};
 function swapST(){ if (!ST) return; ST.items.forEach(e => { if (!("_ur" in e)) e._ur = e.ur || null; e.ur = AR() ? (e.arb || null) : e._ur; }); }
 /* readers counter: each browser counted once, on GitHub Pages and anywhere the service is reachable; hidden if it fails */
 let READERS = null;
@@ -1437,6 +1469,85 @@ async function renderDuas(cat){
 document.addEventListener("click", e => { const w = e.target.closest("[data-who]"); if (!w) return;
   store.set("umrahWho", w.dataset.who); const y = scrollY; renderDuas("umrah"); scrollTo(0, Math.min(y, 300)); });
 
+/* ---------- Hajj ---------- */
+let HJ = null, hjTimer = null, hjAnim = null;
+const LL = o => !o ? "" : AR() ? (o.ar || o.en) : UR() ? (o.ur || o.en) : o.en;
+const HJ_PT = {miqat:[28,62], makkah:[78,168], jamarat:[150,150], mina:[178,140], muzdalifah:[250,166], arafat:[322,128]};
+function hjList(t){ const a = String(t).split("\n").filter(Boolean); return a.length > 1 ? `<ul class="hjl">${a.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p>${esc(t)}</p>`; }
+const hjSrc = refs => refs && refs.length ? `<div class="dsrc">${LL(HJ.ui.src)}: ${refs.map(duSrc).join(" · ")}</div>` : "";
+function hjMap(){
+  const P = HJ.ui.places, lab = (k, dx, dy, anc) => `<text x="${HJ_PT[k][0]+dx}" y="${HJ_PT[k][1]+dy}" text-anchor="${anc||"middle"}" class="hjlab">${esc(LL(P[k]))}</text>`;
+  const road = "M28 62 Q50 120 78 168 Q120 150 150 150 L178 140 Q215 158 250 166 Q290 150 322 128";
+  return `<svg class="hjmap" viewBox="0 34 360 202" role="img" aria-label="${esc(LL(HJ.ui.map))}">
+  <defs><linearGradient id="hj-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2150"/><stop offset="1" stop-color="#3a2c18"/></linearGradient>
+  <linearGradient id="hj-sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b5530"/><stop offset="1" stop-color="#3b2d17"/></linearGradient></defs>
+  <rect width="360" height="236" rx="14" fill="url(#hj-sky)"/>
+  <path d="M0 96 L40 70 L70 92 L110 64 L150 96 L190 74 L232 100 L268 80 L300 96 L340 70 L360 84 V236 H0Z" fill="#2b2440" opacity=".8"/>
+  <path d="M0 118 Q90 98 180 114 T360 106 V236 H0Z" fill="url(#hj-sand)"/>
+  <path d="M8 34 Q20 80 46 92" stroke="#e9c97c" stroke-dasharray="3 4" fill="none" opacity=".7"/>
+  <path d="${road}" class="hjroad"/>
+  <path id="hjroute" d="" class="hjroute"/>
+  <g transform="translate(78 168)"><circle r="20" fill="#f3e7c9" opacity=".2"/><circle r="15" fill="#efe6d2"/><rect x="-6" y="-7" width="12" height="12" fill="#111"/><rect x="-6" y="-4" width="12" height="2" fill="#d9b25a"/></g>
+  <g transform="translate(178 140)" fill="#f6f1e4">${[[-18,0],[-6,0],[6,0],[18,0],[-12,9],[0,9],[12,9]].map(([x,y]) => `<path d="M${x-6} ${y+4} L${x} ${y-5} L${x+6} ${y+4}Z"/>`).join("")}</g>
+  <g transform="translate(150 150)" fill="#c9a227">${[-7,0,7].map((x,i) => `<rect x="${x-1.5}" y="${-6-i*1.5}" width="3" height="${10+i*1.5}" rx="1"/>`).join("")}</g>
+  <g transform="translate(250 166)"><circle cx="-10" cy="-22" r="6" fill="#f3dfb0"/><circle cx="-7" cy="-24" r="6" fill="#3a2e3a"/>${[[-8,2],[-2,4],[4,1],[9,4],[0,-1]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="1.6" fill="#cfc4ae"/>`).join("")}</g>
+  <g transform="translate(322 128)"><path d="M-22 10 Q-8 -14 0 -16 Q8 -14 22 10Z" fill="#7d6a48"/><rect x="-1.2" y="-24" width="2.4" height="9" fill="#f6f1e4"/><path d="M-30 14 h10 v-6 a5 5 0 0 1 10 0 v6" fill="none" stroke="#e9c97c" stroke-width="1.2" opacity=".8"/></g>
+  ${lab("miqat", 14, -6, "start")}${lab("makkah", 0, 32)}${lab("mina", 8, -16)}${lab("jamarat", -6, 22)}${lab("muzdalifah", 0, 26)}${lab("arafat", -2, 32)}
+  <circle id="hjdot" r="6" cx="-20" cy="-20" class="hjdot"/>
+  </svg>`;
+}
+function hjPathD(keys){ return keys.map((k, i) => { const [x, y] = HJ_PT[k]; if (!i) return `M${x} ${y}`; const [px, py] = HJ_PT[keys[i-1]]; return `Q${(px+x)/2} ${Math.min(py, y) - 18} ${x} ${y}`; }).join(" "); }
+function hjShow(i, animate){
+  const d = HJ.days[i], r = document.getElementById("hjroute"), dot = document.getElementById("hjdot"); if (!r) return;
+  document.querySelectorAll(".hjday").forEach((b, j) => b.classList.toggle("on", j === i));
+  r.setAttribute("d", hjPathD(d.path));
+  document.querySelectorAll(".hjmap g").forEach(g => g.classList.remove("hot"));
+  const cap = document.getElementById("hjcap");
+  cap.innerHTML = `<b>${d.icon} ${esc(LL(d.day))}: ${esc(LL(d.title))}</b><span>${esc(LL(d.cap))}</span><button data-jump="hj-${d.id}">${L3("Read this day ↓", "اس دن کی تفصیل ↓", "تفاصيل هذا اليوم ↓")}</button>`;
+  cancelAnimationFrame(hjAnim); const len = r.getTotalLength(), t0 = performance.now(), dur = animate ? 2600 : 1;
+  r.style.strokeDasharray = len; r.style.strokeDashoffset = len;
+  const step = t => { const k = Math.min(1, (t - t0) / dur), p = r.getPointAtLength(len * k);
+    r.style.strokeDashoffset = len * (1 - k); dot.setAttribute("cx", p.x); dot.setAttribute("cy", p.y); if (k < 1) hjAnim = requestAnimationFrame(step); };
+  hjAnim = requestAnimationFrame(step);
+}
+function hjStop(){ clearInterval(hjTimer); hjTimer = null; const b = document.getElementById("hjplay"); if (b) b.textContent = LL(HJ.ui.play); }
+async function renderHajj(){
+  hjStop();
+  if (!HJ){ view.innerHTML = `<p class="muted" style="margin-top:24px">${L3("Loading…", "لوڈ ہو رہا ہے…", "جارٍ التحميل…")}</p>`; HJ = await getJSON("data/hajj.json"); }
+  if (!DU) DU = await getJSON("data/duas.json").catch(() => null);
+  const U = HJ.ui, sec = (id, t) => `<h3 class="hjh" id="hj-${id}">${esc(LL(t))}</h3>`;
+  let h = `<div class="crumb">${esc(LL(U.tab))}</div><h2 class="pt">🕋 ${esc(LL(HJ.intro.title))}</h2><p class="muted">${esc(LL(U.sub))}</p>
+  <div class="hjtoc">${[["map",U.map],["types",U.types],["miqat",U.miqat],["ihram",U.ihram],["days",U.days],["rules",U.rules],["women",U.women],["mistakes",U.mistakes],["duas",U.duas],["ayat",U.ayat]].map(([k,t]) => `<button data-jump="hj-${k}">${esc(LL(t))}</button>`).join("")}</div>
+  <div class="dstep hj-t">${hjList(LL(HJ.intro.text))}${hjSrc(HJ.intro.refs)}</div>
+  ${sec("map", U.map)}<p class="muted">${esc(LL(U.maph))}</p>
+  <div class="hjviz">${hjMap()}<div class="hjdays">${HJ.days.map((d, i) => `<button class="hjday" data-hjd="${i}"><span>${d.icon}</span>${esc(LL(d.day))}</button>`).join("")}</div>
+  <div id="hjcap" class="hjcap hj-t"></div><button id="hjplay" class="hjplay">${esc(LL(U.play))}</button></div>
+  ${sec("types", U.types)}<div class="hjtypes">${HJ.types.map(t => `<div class="dstep hj-t"><h3>${esc(LL(t.name))}</h3><div class="hjniy"><small>${esc(LL(U.niy))}</small><div class="duar">${esc(t.niy)}</div></div>${hjList(LL(t.text))}${hjSrc(t.refs)}</div>`).join("")}</div>
+  <div class="dstep hj-t"><h3>${esc(LL(U.best))}</h3>${hjList(LL(HJ.best.text))}${hjSrc(HJ.best.refs)}</div>
+  ${sec("miqat", U.miqat)}<div class="dstep hj-t">${hjList(LL(HJ.miqat.text))}${hjSrc(HJ.miqat.refs)}</div>
+  ${sec("ihram", U.ihram)}<div class="dstep hj-t">${hjList(LL(HJ.ihram.text))}${hjSrc(HJ.ihram.refs)}</div>
+  <a class="cont udl" href="#" data-go="umrah"><span>🕋</span><div><b>${esc(LL(U.umrah))}</b></div></a>
+  ${sec("days", U.days)}${HJ.days.map(d => `<div class="dstep hj-t hjd" id="hj-${d.id}"><h3>${d.icon} ${esc(LL(d.title))}</h3>${hjList(LL(d.text))}
+    ${d.dua ? `<div class="hjdua"><div class="duar">${esc(d.dua.ar)}</div>${AR() ? "" : `<p>${esc(LL(d.dua.t))}</p>`}${hjSrc([d.dua.src])}</div>` : ""}${hjSrc(d.refs)}</div>`).join("")}
+  ${sec("rules", U.rules)}<div class="dstep hj-t">${hjList(LL(HJ.rules.text))}${hjSrc(HJ.rules.refs)}</div>
+  ${sec("women", U.women)}<div class="dstep hj-t mw wom">${hjList(LL(HJ.women.text))}${hjSrc(HJ.women.refs)}</div>
+  ${sec("mistakes", U.mistakes)}<div class="dstep hj-t">${hjList(LL(HJ.mistakes.text))}${hjSrc(HJ.mistakes.refs)}</div>
+  ${sec("duas", U.duas)}${HJ.duas.map(d => `<div class="dstep hj-t"><h3>${esc(LL(d.t))}</h3><div class="duar">${esc(d.ar)}</div>${AR() ? "" : `<p>${esc(LL(d.m))}</p>`}${hjSrc([d.src])}</div>`).join("")}
+  ${sec("ayat", U.ayat)}${HJ.ayat.map(a => `<div class="dstep hj-t"><div class="duar">${a.ar}</div>${AR() ? "" : `<p>${esc(UR() ? a.ur : a.en)}</p>`}<div class="dsrc"><a data-go="quran-${a.s}" data-verse="${a.a}">${L3(`Quran · ${esc(a.name)} ${a.s}:${a.a}`, `قرآن · سورۃ ${a.nar} ${a.s}:${a.a}`, `القرآن · سورة ${a.nar} ${a.s}:${a.a}`)}</a></div></div>`).join("")}
+  <p class="muted">${L3("For rulings, ask a qualified scholar.", "مسائل کے لیے کسی مستند عالم سے رجوع کریں۔", "للفتوى في المسائل اسأل أهل العلم.")}</p>`;
+  view.innerHTML = h; applyView(); scrollTo(0, 0); hjShow(0, true);
+}
+document.addEventListener("click", e => {
+  const d = e.target.closest("[data-hjd]"); if (d){ hjStop(); hjShow(+d.dataset.hjd, true); return; }
+  const j = e.target.closest("[data-jump]"); if (j){ e.preventDefault(); const el = document.getElementById(j.dataset.jump); if (el){ const y = el.getBoundingClientRect().top + scrollY - ((document.querySelector("header")||{}).offsetHeight || 0) - 10; scrollTo({top: y, behavior: "smooth"}); } return; }
+  const p = e.target.closest("#hjplay"); if (p){
+    if (hjTimer){ hjStop(); return; }
+    let i = 0; hjShow(0, true); p.textContent = LL(HJ.ui.stop);
+    hjTimer = setInterval(() => { i++; if (i >= HJ.days.length){ hjStop(); return; } hjShow(i, true); }, 4200);
+  }
+});
+addEventListener("hashchange", () => { if (!/^#hajj/.test(location.hash)) hjStop(); });
+
 /* ---------- Words + About ---------- */
 function renderWords(){
   if (AR()){ view.innerHTML = `<div class="crumb">المصطلحات</div><h2 class="pt">مصطلحات مهمة بأسلوب سهل</h2><dl class="gl" dir="rtl">${GLOSSARY_AR.map(([w,d])=>`<dt>${esc(w)}</dt><dd>${esc(d)}</dd>`).join("")}</dl>`; scrollTo(0,0); return; }
@@ -1512,6 +1623,7 @@ function route(){
   else if (tab === "s") renderEntry(h.slice(2));
   else if (tab === "duas") renderDuas(h.split("-")[1]);
   else if (tab === "umrah") renderDuas("umrah");
+  else if (tab === "hajj") renderHajj();
   else if (tab === "places") renderPlaces();
   else if (tab === "timeline") renderTimeline();
   else if (tab === "hn"){ const p = h.split("-"); renderOneHadith(p[1], p[2]); }
@@ -1595,12 +1707,12 @@ document.addEventListener("click", e => {
   if (!m.hidden && (!e.target.closest("#langsw") || e.target.closest("[data-lang],[data-install]"))) { m.hidden = true; mb.setAttribute("aria-expanded", "false"); }
 });
 function showInstBtn(){ const b = document.getElementById("instbtn"); if (!b) return;
-  b.hidden = !CAN_INSTALL_HERE || IS_STANDALONE(); b.title = L3("Install the app", "ایپ انسٹال کریں", "ثبّت التطبيق");
+  b.hidden = IS_STANDALONE(); b.title = L3("Install the app", "ایپ انسٹال کریں", "ثبّت التطبيق");
   document.querySelectorAll(".minst").forEach(m => { m.hidden = b.hidden; const s = m.querySelector(".mi-t"); if (s) s.textContent = b.title; });
   const r = document.querySelector("#refbtn .mr-t"); if (r) r.textContent = L3("Refresh", "ریفریش", "تحديث");
   const ml = document.getElementById("menulbl"); if (ml) ml.textContent = AR() ? "ع" : UR() ? "اردو" : "EN"; }
 function installCard(){
-  if (!CAN_INSTALL_HERE || IS_STANDALONE()) return "";
+  if (IS_STANDALONE()) return "";
   return `<button class="cont instcard" type="button" data-install="1"><span>📲</span><div><b>${L3("Install the app","ایپ انسٹال کریں","ثبّت التطبيق")}</b><small>${L3("Free. Opens like a normal app and works offline. Android and iPhone.","مفت۔ عام ایپ کی طرح کھلتی ہے اور انٹرنیٹ کے بغیر بھی چلتی ہے۔ اینڈرائیڈ اور آئی فون۔","مجاني. يفتح كتطبيق عادي ويعمل دون إنترنت. أندرويد وآيفون.")}</small></div></button>`;
 }
 function installHelp(){
@@ -1614,8 +1726,10 @@ function installHelp(){
     : [L3("Tap the browser menu ⋮ (top right).","براؤزر کا مینو ⋮ (اوپر دائیں) دبائیں۔","اضغط قائمة المتصفح ⋮ (أعلى اليمين)."),
        L3("Tap “Install app” or “Add to Home screen”.","“Install app” یا “Add to Home screen” دبائیں۔","اضغط «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية»."),
        L3("Tap “Install”. The Learn Islam icon appears with your other apps.","“Install” دبائیں۔ Learn Islam کا آئیکن باقی ایپس کے ساتھ آ جائے گا۔","اضغط «تثبيت». ستظهر أيقونة التطبيق مع تطبيقاتك.")];
+  const away = !CAN_INSTALL_HERE, goUrl = "https://aamirfaishal1997.github.io/learn-islam/?lang=" + lang + location.hash;
+  if (away) steps.unshift(L3("This page opens inside Claude, which cannot install apps. First tap the gold button below to open the app's own page, then:", "یہ صفحہ Claude کے اندر کھلا ہے، جو ایپ انسٹال نہیں کر سکتا۔ پہلے نیچے سنہری بٹن دبا کر ایپ کا اپنا صفحہ کھولیں، پھر:", "هذه الصفحة مفتوحة داخل Claude ولا يمكن تثبيت التطبيق منها. اضغط أولًا الزر الذهبي بالأسفل لفتح صفحة التطبيق، ثم:"));
   const d = document.createElement("div"); d.className = "instmodal"; d.setAttribute("role", "dialog");
-  d.innerHTML = `<div class="instbox" dir="${UR() ? "rtl" : "ltr"}"><h3>📲 ${L3("Install Learn Islam","Learn Islam انسٹال کریں","ثبّت تطبيق تعلّم الإسلام")}</h3><ol>${steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol><button type="button" class="instok">${L3("OK","ٹھیک ہے","حسنًا")}</button></div>`;
+  d.innerHTML = `<div class="instbox" dir="${UR() ? "rtl" : "ltr"}"><h3>📲 ${L3("Install Learn Islam","Learn Islam انسٹال کریں","ثبّت تطبيق تعلّم الإسلام")}</h3><ol>${steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>${away ? `<a class="instgo" href="${goUrl}" target="_blank" rel="noopener">${L3("Open the app page","ایپ کا صفحہ کھولیں","افتح صفحة التطبيق")} ↗</a>` : ""}<button type="button" class="instok">${L3("OK","ٹھیک ہے","حسنًا")}</button></div>`;
   d.addEventListener("click", e => { if (e.target === d || e.target.closest(".instok")) d.remove(); });
   document.body.appendChild(d);
 }
@@ -1638,7 +1752,7 @@ function renderHome(){
   h += `<h3 class="hh3">🔖 ${T("My bookmarks","میرے بک مارکس")}</h3>`;
   h += list.length ? `<div class="bmlist">${list.slice(0, 30).map(b => `<div class="bmi"><a href="#" data-go="${esc(b.h)}" ${b.v?`data-verse="${b.v}"`:""}>${esc(T(b.l, b.lu))}</a><button data-bmh="${esc(b.h)}" data-bmv="${b.v||0}" data-bml="${esc(b.l)}" data-bmlu="${esc(b.lu)}" class="x" aria-label="Remove">✕</button></div>`).join("")}</div>`
     : `<p class="muted">${T("Tap 🔖 Save on any Quran passage, hadith or story to keep it here.","کسی بھی آیت، حدیث یا کہانی پر 🔖 محفوظ کریں دبائیں، وہ یہاں آ جائے گی۔")}</p>`;
-  const tiles = [["quran-"+store.get("surah",1),"📖",T("Quran","قرآن")],["hadith","📚",T("Hadith","حدیث")],["stories","📜",T("Stories","کہانیاں")],["duas","🤲",T("Duas","دعائیں")],["umrah","🕋",T("Umrah","عمرہ")],["places","🗺️",T("Places","مقامات")]];
+  const tiles = [["quran-"+store.get("surah",1),"📖",T("Quran","قرآن")],["hadith","📚",T("Hadith","حدیث")],["stories","📜",T("Stories","کہانیاں")],["duas","🤲",T("Duas","دعائیں")],["umrah","🕋",T("Umrah","عمرہ")],["hajj","⛰️",L3("Hajj","حج","الحج")],["places","🗺️",T("Places","مقامات")]];
   h += `<h3 class="hh3">${T("Explore","دیکھیں")}</h3><div class="tiles">${tiles.map(([g,i,l]) => `<button data-go="${g}"><span>${i}</span>${l}</button>`).join("")}</div>
     <p class="muted" style="text-align:center;margin-top:14px">${T("Pictures are illustrations of the holy places.","تصاویر مقدس مقامات کی مصوری ہیں۔")}</p>`;
   view.innerHTML = h; scrollTo(0, 0);
@@ -1825,7 +1939,7 @@ document.addEventListener("click", e => {
 addEventListener("hashchange", closeAyahPop);
 
 /* ---------- Back button ---------- */
-const TOP = new Set(["home","quran","hadith","stories","duas","umrah","places","timeline","words","about"]);
+const TOP = new Set(["home","quran","hadith","stories","duas","umrah","hajj","places","timeline","words","about"]);
 function backParent(h){
   const p = h.split("-");
   if (p[0] === "hadith") return p[2] != null ? "hadith-" + p[1] : "hadith";
