@@ -458,6 +458,9 @@ html[dir=rtl] #backbtn{margin-right:0;margin-left:auto}
 html[dir=rtl] #fback{left:auto;right:14px}
 @keyframes fbin{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
 </style>
+<style>
+.udl{margin:10px 0 4px;border-color:#c9a227}
+</style>
 <script>
 // Topic index: a search for any word in a group also searches every other word in that group.
 // English entries match the start of a word ("marr" finds marry, married, marriage).
@@ -1199,7 +1202,7 @@ $("#sform").addEventListener("submit", e => { e.preventDefault(); $("#q").blur()
 
 /* ---------- Duas ---------- */
 let DU = null;
-const DU_ICON = {health:"🤲", rizq:"🌾", barakah:"✨", hidayah:"🧭", travel:"🧳"};
+const DU_ICON = {health:"🤲", rizq:"🌾", barakah:"✨", hidayah:"🧭", travel:"🧳", umrahdua:"🕋"};
 function duSrc(s){
   if (s.t === "q") return `<a data-go="quran-${s.s}" data-verse="${s.a}">${T(`Quran · ${esc(s.name)} ${s.s}:${s.a}${s.b>s.a?"-"+s.b:""}`, `قرآن · سورۃ ${s.nar} <span dir="ltr">${s.s}:${s.a}${s.b>s.a?"-"+s.b:""}</span>`)}</a>`;
   return `<a data-go="hn-${s.b}-${s.n}">${UR() ? SH_UR[s.b] : SHORT[s.b]} ${s.n}</a> <span class="g g-${s.g}">${UR() ? GL_UR[s.g] : GL[s.g]}</span>`;
@@ -1217,6 +1220,7 @@ async function renderDuas(cat){
   if (cat === "umrah"){
     let h = `<div class="crumb">${T("Umrah","عمرہ")}</div><h2 class="pt">${T("How to perform Umrah","عمرہ کا طریقہ")}</h2>
       <p class="muted">${T("Following the way the Prophet ﷺ did it, as most scholars explain it. Where men and women differ, it is shown separately. Small details differ between madhhabs; ask a scholar if unsure.","نبی ﷺ کے طریقے کے مطابق، جیسا کہ اکثر علماء بیان کرتے ہیں۔ جہاں مرد اور عورت میں فرق ہے وہ الگ دکھایا گیا ہے۔ چھوٹی تفصیلات میں مسالک کا فرق ہے؛ شک ہو تو عالم سے پوچھیں۔")}</p>`;
+    h += `<a class="cont udl" href="#" data-go="duas-umrahdua"><span>🤲</span><div><b>${T("Umrah duas and niyyah","عمرہ کی دعائیں اور نیت")}</b><small>${T("Niyyah, talbiyah and every dua in order, with sources","نیت، تلبیہ اور ہر دعا ترتیب سے، حوالوں کے ساتھ")}</small></div></a>`;
     const who = store.get("umrahWho", "men");
     h += `<div class="who"><button data-who="men" class="${who==="men"?"on":""}">👤 ${T("Men","مرد")}</button><button data-who="women" class="${who==="women"?"on":""}">🧕 ${T("Women","خواتین")}</button></div>`;
     DU.umrah.forEach((s, i) => {
