@@ -48,8 +48,9 @@ Stories: edit English in the story source files, Urdu in urdu_*.py, Arabic in ar
 - Small, safe change per day. Never a big redesign without the owner asking. If a change fails tests and can't be fixed, publish nothing that day.
 
 ## Backlog (pick the top unfinished item; mark done with date)
-1. Share button on ayah, hadith and story parts (copies text + source + app link; uses navigator.share on phones).
-2. "Ayah of the day" and "Hadith of the day" card on home (sahih only, rotates by date, all 3 languages).
+0. HAJJ TAB (Aamir's request, 14 Dec 2026; top priority until done): a separate Hajj tab like Umrah, in EN/UR/AR. (a) Book part, start to end, Ahl al-Sunnah wal-Jama'ah sources only: what Hajj is and who must go, the 3 types (Tamattu, Qiran, Ifrad) compared, miqat, ihram and what is forbidden, each day 8-13 Dhul Hijjah, farewell tawaf, women's rules, common mistakes, duas, sources. (b) Visual part: a map of Makkah -> Mina -> Arafat -> Muzdalifah -> Mina (Jamarat) -> Makkah; tap a day to light the route and show that day's steps; a "play the journey" animation. Everything Hajj has, nothing missing.
+1. DONE 2026-12-14 (share picture + text). Share button on ayah, hadith and story parts (copies text + source + app link; uses navigator.share on phones).
+2. Ayah of the day DONE 2026-12-14; Hadith of the day still to do. "Ayah of the day" and "Hadith of the day" card on home (sahih only, rotates by date, all 3 languages).
 3. Hijri date next to the prayer bar (Umm al-Qura calendar via Intl, en/ur/ar).
 4. Qibla direction (compass from location, falls back to a degree number).
 5. Tasbih counter page (33/33/34 after salah, saved on device).
