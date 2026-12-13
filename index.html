@@ -302,6 +302,7 @@ input,textarea{-webkit-user-select:text;user-select:text;-webkit-touch-callout:d
 @media (max-width:600px){.ur{padding:2px 12px 8px;line-height:1.85}.lis{padding:0 12px 10px}}
 </style>
 <style>
+.armode .part .par{margin-top:6px;font-family:Amiri,serif;direction:rtl;text-align:right}.armode .par h4{font-family:Amiri,serif;font-size:18px;margin:0 0 4px}.armode .par p{font-size:19px;line-height:1.9;color:#f2ecdc}
 .pur{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-family:Amiri,serif;direction:rtl;text-align:right}
 .pur h4{font-family:Amiri,serif;font-size:18px;margin:0 0 4px}
 .pur p{font-size:19px;line-height:1.9;color:#f2ecdc}
@@ -689,7 +690,9 @@ const CAT_UR = {prophets:["انبیائے کرام","حضرت آدم علیہ ا
 const catName = c => UR() ? CAT_UR[c[0]][0] : c[1], catSub = c => UR() ? CAT_UR[c[0]][1] : c[2];
 const LAB_UR = {Q:"قرآن سے", H:"صحیح حدیث سے", HH:"حدیث سے (درجہ دیکھیں)", HIS:"تاریخ کی کتابوں سے", DIFF:"علماء کا اختلاف ہے", NC:"تصدیق شدہ نہیں"};
 const GL_UR = {sahih:"صحیح", hasan:"حسن", differ:"محدثین کا اختلاف ہے", daif:"ضعیف", none:"درجہ نہیں دیا گیا"};
-const SOON = `<div class="empty">اس حصے کا اردو ترجمہ ابھی تیار ہو رہا ہے۔ ان شاء اللہ جلد شامل کر دیا جائے گا۔</div>`;
+let SOON_UR = `<div class="empty">اس حصے کا اردو ترجمہ ابھی تیار ہو رہا ہے۔ ان شاء اللہ جلد شامل کر دیا جائے گا۔</div>`;
+const SOON_AR = `<div class="empty">هذا القسم غير متوفر باللغة العربية بعد، وسيُضاف قريبًا إن شاء الله.</div>`;
+Object.defineProperty(window, "SOON_X", {get: () => AR() ? SOON_AR : SOON_UR});
 function yrUr(y){
   y = y.replace(/^About /,"تقریباً ").replace(/ BCE/," قبل مسیح").replace(/ AH/g," ہجری").replace(/ to /g," تا ").replace(/years ago/,"سال پہلے")
        .replace(/^Beginning$/,"ابتدا").replace(/^Ancient times$/,"قدیم زمانہ").replace(/^Early times$/,"ابتدائی زمانہ").replace(/^End of time$/,"آخری زمانہ").replace(/^Date uncertain$/,"تاریخ معلوم نہیں");
@@ -698,7 +701,9 @@ function yrUr(y){
 const HDR = {en:{h1:'Learn Islam <small>Quran · Hadith · in simple English</small>', ph:"Looking for something? Start typing...", btn:"Search", tabs:{quran:"Quran",hadith:"Hadith",stories:"Stories",duas:"Duas",umrah:"Umrah",places:"Places",timeline:"Timeline",words:"Words",about:"About"}},
              ar:{h1:'تعلّم الإسلام <small>القرآن · الحديث · الأدعية</small>', ph:"ابحث هنا...", btn:"بحث", tabs:{quran:"القرآن",hadith:"الحديث",stories:"القصص",duas:"الأدعية",umrah:"العمرة",places:"الأماكن",timeline:"التسلسل الزمني",words:"المصطلحات",about:"عن التطبيق"}},
              ur:{h1:'اسلام سیکھیں <small>قرآن · حدیث · آسان اردو میں</small>', ph:"کچھ تلاش کر رہے ہیں؟ یہاں لکھیں...", btn:"تلاش", tabs:{quran:"قرآن",hadith:"حدیث",stories:"کہانیاں",duas:"دعائیں",umrah:"عمرہ",places:"مقامات",timeline:"تاریخ وار",words:"الفاظ",about:"تعارف"}}};
+function swapST(){ if (!ST) return; ST.items.forEach(e => { if (!("_ur" in e)) e._ur = e.ur || null; e.ur = AR() ? (e.arb || null) : e._ur; }); }
 function applyLang(){
+  swapST();
   const d = HDR[lang];
   document.documentElement.lang = lang; document.documentElement.dir = UR() ? "rtl" : "ltr";
   document.body.classList.toggle("urmode", UR());
@@ -896,7 +901,7 @@ function renderStoriesHome(){
       <p class="muted">صرف سچے واقعات: قرآن، صحیح احادیث اور تاریخ کی کتابوں سے۔ ہر حصے پر لکھا ہے کہ وہ کہاں سے لیا گیا ہے۔</p><div class="cards">`;
     ST.cats.forEach(c => { const n = ST.items.filter(x=>x.cat===c[0] && x.ur).length;
       h += `<button class="card" data-go="${c[0]==="places"?"places":"stories-"+c[0]}"><span class="n">${n}</span><b>${esc(catName(c))}</b><small>${esc(catSub(c))}</small></button>`; });
-    view.innerHTML = h + `</div><p class="muted">باقی کہانیوں کا اردو ترجمہ تیار ہو رہا ہے۔</p>`; scrollTo(0,0); return;
+    view.innerHTML = h + `</div>${ST.items.some(x=>!x.ur) ? `<p class="muted">${AR() ? "بقية القصص تُترجم إلى العربية تباعًا إن شاء الله." : "باقی کہانیوں کا اردو ترجمہ تیار ہو رہا ہے۔"}</p>` : ""}`; scrollTo(0,0); return;
   }
   let h = `<div class="crumb">Stories</div><h2 class="pt">Stories and history</h2>
     <p class="muted">True stories only: from the Quran, authentic hadith and history books. Every part is labelled with where it comes from, and every story lists its sources.</p><div class="cards">`;
@@ -909,7 +914,7 @@ function renderCat(cat){
   if (UR()){
     const list = ST.items.filter(x=>x.cat===cat && x.ur);
     view.innerHTML = `<div class="crumb"><a data-go="stories">کہانیاں</a> › ${esc(catName(c))}</div><h2 class="pt">${esc(catName(c))}</h2>` +
-      (list.length ? `<div class="cards">${list.map(x => `<button class="card" data-go="s-${x.id}"><b>${esc(x.ur.title)}</b><small>${esc(x.ur.tag)}</small></button>`).join("")}</div>` : SOON);
+      (list.length ? `<div class="cards">${list.map(x => `<button class="card" data-go="s-${x.id}"><b>${esc(x.ur.title)}</b><small>${esc(x.ur.tag)}</small></button>`).join("")}</div>` : SOON_X);
     scrollTo(0,0); return;
   }
   let h = `<div class="crumb"><a data-go="stories">Stories</a> › ${esc(c[1])}</div><h2 class="pt">${esc(c[1])}</h2><div class="cards">`;
@@ -927,7 +932,7 @@ function renderEntry(id){
     <p class="tag">${esc(e.tag)}${e.era&&e.era!==e.tag?" · "+esc(e.era):""}</p>`;
   if (e.ur) h += `<div class="urhead" dir="rtl" lang="ur"><b>${esc(e.ur.title)}</b><span>${esc(e.ur.tag)}</span></div><div class="row tg utg"><button data-tg="ur">Urdu</button></div><div class="lis top"><button data-say="story-ur">▶ اردو میں سنیں</button>${bmBtn("s-"+e.id, 0, e.title, e.ur.title)}</div>`;
   e.parts.forEach(([l, head, text], i) => { const u = e.ur && e.ur.parts[i];
-    h += `<div class="part">${labHtml(l)}<h4>${esc(head)}</h4><p>${esc(text)}</p>${u?`<div class="pur" dir="rtl" lang="ur"><h4>${esc(u[0])}</h4><p>${esc(u[1])}</p></div>`:""}</div>`; });
+    h += `<div class="part">${labHtml(l)}<h4>${esc(head)}</h4><p>${esc(text)}</p>${u?`<div class="${AR()?"par":"pur"}" dir="rtl" lang="${AR()?"ar":"ur"}"><h4>${esc(u[0])}</h4><p>${esc(u[1])}</p></div>`:""}</div>`; });
   const qs = e.q.map(r => { const [s,v] = r.split(":"); const a = v.split("-")[0];
     return `<a data-go="quran-${s}" data-verse="${a}">${esc(Q.surahs[+s-1].name)} ${r}</a>`; }).join("");
   const hs = e.h.map(([b,n]) => `<a data-go="hn-${b}-${n}">${SHORT[b]||b} ${n}</a>`).join("");
@@ -943,12 +948,12 @@ function renderEntry(id){
 }
 function renderEntryUr(e, c){
   const back = `<a data-go="${e.cat==="places"?"places":"stories-"+e.cat}">${esc(catName(c))}</a>`;
-  if (!e.ur){ view.innerHTML = `<div class="crumb"><a data-go="stories">کہانیاں</a> › ${back}</div>` + SOON; scrollTo(0,0); return; }
+  if (!e.ur){ view.innerHTML = `<div class="crumb"><a data-go="stories">کہانیاں</a> › ${back}</div>` + SOON_X; scrollTo(0,0); return; }
   let h = `<div class="ent"><div class="crumb"><a data-go="stories">کہانیاں</a> › ${back}</div>
-    ${e.ar?`<div class="arn">${esc(e.ar)}</div>`:""}<h2 class="pt urt" style="margin-top:2px">${esc(e.ur.title)}</h2><p class="tag">${esc(e.ur.tag)}</p>
+    ${e.ar && !AR()?`<div class="arn">${esc(e.ar)}</div>`:""}<h2 class="pt urt" style="margin-top:2px">${esc(e.ur.title)}</h2><p class="tag">${esc(e.ur.tag)}</p>
     <div class="lis top"><button data-say="story-ur">▶ اردو میں سنیں</button>${bmBtn("s-"+e.id, 0, e.title, e.ur.title)}</div>`;
   e.parts.forEach(([l], i) => { const u = e.ur.parts[i];
-    h += `<div class="part">${l.split("/").map(x=>x.trim()).map(x=>`<span class="lab l-${x}">${LAB_UR[x]||""}</span>`).join(" ")}<div class="pur" dir="rtl" lang="ur"><h4>${esc(u[0])}</h4><p>${esc(u[1])}</p></div></div>`; });
+    h += `<div class="part">${l.split("/").map(x=>x.trim()).map(x=>`<span class="lab l-${x}">${LAB_UR[x]||""}</span>`).join(" ")}<div class="${AR()?"par":"pur"}" dir="rtl" lang="${AR()?"ar":"ur"}"><h4>${esc(u[0])}</h4><p>${esc(u[1])}</p></div></div>`; });
   const qs = e.q.map(r => { const [s,v] = r.split(":"); return `<a data-go="quran-${s}" data-verse="${v.split("-")[0]}">سورۃ ${Q.surahs[+s-1].ar} <span dir="ltr">${r}</span></a>`; }).join("");
   const hs = e.h.map(([b,n]) => `<a data-go="hn-${b}-${n}">${SH_UR[b]||b} ${n}</a>`).join("");
   if (qs || hs || e.geo) h += `<div class="src"><h4>ماخذ</h4>${qs?`<div>قرآن: ${qs}</div>`:""}${hs?`<div>حدیث: ${hs}</div>`:""}
@@ -963,7 +968,7 @@ function renderPlaces(){
   if (UR()){
     const list = ST.items.filter(x=>x.cat==="places" && x.ur);
     view.innerHTML = `<div class="crumb">مقامات</div><h2 class="pt">اسلامی تاریخ کے مقامات</h2>` +
-      (list.length ? `<div class="cards">${list.map(x => `<button class="card" data-go="s-${x.id}"><b>${esc(x.ur.title)}</b><small>${esc(x.ur.tag)}</small></button>`).join("")}</div>` : SOON);
+      (list.length ? `<div class="cards">${list.map(x => `<button class="card" data-go="s-${x.id}"><b>${esc(x.ur.title)}</b><small>${esc(x.ur.tag)}</small></button>`).join("")}</div>` : SOON_X);
     scrollTo(0,0); return;
   }
   let h = `<div class="crumb">Places</div><h2 class="pt">Places in Islamic history</h2>
@@ -976,7 +981,7 @@ function renderTimeline(){
     const rows = ST.timeline.filter(r => (item(r[3])||{}).ur);
     view.innerHTML = `<div class="crumb">تاریخ وار</div><h2 class="pt">حضرت آدم علیہ السلام سے آج تک</h2>
       <p class="muted">ابتدائی انبیاء کی تاریخیں معلوم نہیں۔ انہیں قرآن اور علماء کی ترتیب سے دکھایا گیا ہے۔ تفصیل کے لیے کسی بھی سطر پر ٹیپ کریں۔</p>` +
-      (rows.length ? `<div class="tl">${rows.map(([_, yr, tx, id]) => `<div class="ti" data-go="s-${id}"><div class="yr">${esc(yrUr(yr))}</div><div class="tx">${esc(item(id).ur.title)}</div></div>`).join("")}</div>` : SOON);
+      (rows.length ? `<div class="tl">${rows.map(([_, yr, tx, id]) => `<div class="ti" data-go="s-${id}"><div class="yr">${esc(yrUr(yr))}</div><div class="tx">${esc(item(id).ur.title)}</div></div>`).join("")}</div>` : SOON_X);
     scrollTo(0,0); return;
   }
   let h = `<div class="crumb">Timeline</div><h2 class="pt">From Adam (AS) to today</h2>
@@ -1261,7 +1266,7 @@ document.addEventListener("click", e => { const w = e.target.closest("[data-who]
 
 /* ---------- Words + About ---------- */
 function renderWords(){
-  if (UR()){ view.innerHTML = `<div class="crumb">الفاظ</div><h2 class="pt">اہم الفاظ آسان زبان میں</h2>` + SOON; scrollTo(0,0); return; }
+  if (UR()){ view.innerHTML = `<div class="crumb">الفاظ</div><h2 class="pt">اہم الفاظ آسان زبان میں</h2>` + SOON_X; scrollTo(0,0); return; }
   view.innerHTML = `<div class="crumb">Words</div><h2 class="pt">Key words, explained simply</h2>
     <dl class="gl">${GLOSSARY.map(([w,d])=>`<dt>${esc(w)}</dt><dd>${esc(d)}</dd>`).join("")}</dl>`; scrollTo(0,0);
 }
@@ -1287,8 +1292,7 @@ function renderAbout(){
   <h3>حدیث</h3><ul><li>دس کتابوں کا عربی متن، اور سات کتابوں کا اردو ترجمہ، ہر حدیث کے درجے کے ساتھ۔</li>
   <li>صحیح بخاری اور صحیح مسلم کی تمام احادیث صحیح مانی جاتی ہیں۔ باقی کتابوں کے درجے علامہ البانی، زبیر علی زئی اور شعیب الارناؤط جیسے محدثین سے ہیں۔ ضعیف احادیث چھپائی نہیں گئیں، ان پر واضح لکھا ہے۔</li>
   <li>حدیث نمبر اس ڈیٹا سیٹ کے مطابق ہیں۔ صحیح مسلم کے نمبر عام نمبروں سے مختلف ہو سکتے ہیں۔</li></ul>
-  <h3>کہانیاں</h3><ul><li>صرف حقیقی واقعات۔ ہر حصے پر لکھا ہے کہ وہ قرآن، صحیح حدیث، دوسری حدیث یا تاریخ کی کتابوں سے ہے، یا علماء کا اختلاف ہے، یا تصدیق شدہ نہیں۔</li>
-  <li>کہانیوں کا اردو ترجمہ مرحلہ وار شامل کیا جا رہا ہے۔</li></ul>
+  <h3>کہانیاں</h3><ul><li>صرف حقیقی واقعات۔ ہر حصے پر لکھا ہے کہ وہ قرآن، صحیح حدیث، دوسری حدیث یا تاریخ کی کتابوں سے ہے، یا علماء کا اختلاف ہے، یا تصدیق شدہ نہیں۔</li></ul>
   <h3>ضروری بات</h3><p>کہانیوں کا اردو متن اور آسان معانی AI کی مدد سے لکھے گئے ہیں اور ان میں غلطی ہو سکتی ہے۔ مسائل، تفسیر یا کسی شک کی صورت میں کسی مستند عالم سے رجوع کریں۔</p></div>`; scrollTo(0,0); return; }
   view.innerHTML = `<div class="about"><div class="crumb">About</div><h2 class="pt">About this app and its sources</h2><div class="maker"><div class="mk-t">Made by Aamir Faishal</div>
   <p>I made this app because learning one topic in Islam meant searching in many places. I wanted the Quran, the hadith and our true history together, in simple words, for everyone. It is free, with no ads and no sign up.</p>
@@ -1323,7 +1327,7 @@ function route(){
   const tab = h.split("-")[0];
   const tabOf = {s: (item(h.slice(2))||{}).cat==="places" ? "places" : "stories", hn: "hadith"};
   document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.t===(tabOf[tab]||tab)));
-  if (AR() && ["stories","s","places","timeline","words","umrah"].includes(tab)){
+  if (AR() && (["words","umrah"].includes(tab) || (tab==="s" && ST && !(item(h.slice(2))||{}).ur))){
     view.innerHTML = `<div class="crumb">${HDR.ar.tabs[tab==="s"?"stories":tab] || ""}</div><div class="empty">هذا القسم غير متوفر باللغة العربية بعد، وسيُضاف قريبًا إن شاء الله.<br>يمكنك قراءة القرآن مع التفسير الميسر، والحديث، والأدعية باللغة العربية.</div>`;
     scrollTo(0,0); return;
   }
@@ -1642,11 +1646,12 @@ const AR_FULL = {
  "عام":"الجمهور","حنفی":"الحنفي","شہر منتخب کریں…":"اختر المدينة…","📍 خودکار (میری لوکیشن)":"📍 تلقائي (موقعي)",
  "تلاش کریں...":"ابحث...","لوڈ ہو رہا ہے…":"جارٍ التحميل…","واپس":"رجوع","‹ واپس":"‹ رجوع",
  "تمام کتابوں میں تلاش ہو رہی ہے۔ پہلی بار کتابیں ڈاؤن لوڈ ہوتی ہیں، اس کے بعد تلاش فوراً ہو گی۔":"جارٍ البحث في كل الكتب. في المرة الأولى تُحمَّل الكتب، ثم يصبح البحث فوريًا.",
- "تلاش":"بحث","کہانی":"قصة","بک مارک ہو گیا":"تم الحفظ",
+ "تلاش":"بحث", "\"تاریخ کی کتابوں سے\" والے حصے ابن ہشام کی سیرت، طبری، ابن کثیر کی البدایہ والنہایہ اور جدید مؤرخین کی کتابوں پر مبنی ہیں۔":"الأجزاء المعنونة «من كتب التاريخ» مأخوذة من سيرة ابن هشام، والطبري، والبداية والنهاية لابن كثير، وكتب المؤرخين المعاصرين.", "صرف سچے واقعات: قرآن، صحیح احادیث اور تاریخ کی کتابوں سے۔ ہر حصے پر لکھا ہے کہ وہ کہاں سے لیا گیا ہے۔":"وقائع صحيحة فقط: من القرآن والأحاديث الصحيحة وكتب التاريخ، مع بيان مصدر كل جزء.", "جہاں واقعات پیش آئے، نقشے کے ساتھ":"حيث وقعت الأحداث، مع الخريطة", "کہانیاں اور تاریخ":"القصص والتاريخ", "\"تاریخ کی کتابوں سے\" والے حصے ابن ہشام کی سیرت، طبری، ابن کثیر کی البدایہ والنہایہ اور جدید مؤرخین کی کتابوں پر مبنی ہیں":"الأجزاء المعنونة «من كتب التاريخ» مأخوذة من سيرة ابن هشام، والطبري، والبداية والنهاية لابن كثير، وكتب المؤرخين المعاصرين", "آخری زمانہ":"آخر الزمان", "ابتدائی انبیاء کی تاریخیں معلوم نہیں۔ انہیں قرآن اور علماء کی ترتیب سے دکھایا گیا ہے۔ تفصیل کے لیے کسی بھی سطر پر ٹیپ کریں۔":"تواريخ الأنبياء الأوائل غير معروفة، وقد رُتّبوا وفق القرآن وأقوال العلماء. اضغط على أي سطر للتفاصيل.", "ابو بکر، عمر، عثمان، علی رضی اللہ عنہم":"أبو بكر وعمر وعثمان وعلي رضي الله عنهم", "اسلامی تاریخ کے مقامات":"أماكن من التاريخ الإسلامي", "القصص اور تاریخ":"القصص والتاريخ", "اموی، اندلس، عباسی، صلیبی جنگیں، عثمانی، مغل":"الأمويون، الأندلس، العباسيون، الحروب الصليبية، العثمانيون، المغول", "امہات المومنین، صحابہ، علماء، حکمران اور سپہ سالار":"أمهات المؤمنين، الصحابة، العلماء، الحكام والقادة", "انبیائے کرام":"الأنبياء", "تاریخ وار":"التسلسل الزمني", "تاریخ کی کتابوں سے":"من كتب التاريخ", "حدیث:":"الحديث:", "حضرت آدم علیہ السلام سے آج تک":"من آدم عليه السلام إلى اليوم", "حضرت آدم علیہ السلام سے حضرت محمد ﷺ تک":"من آدم عليه السلام إلى محمد ﷺ", "خلافتیں اور سلطنتیں":"الخلافات والدول", "خلفائے راشدین":"الخلفاء الراشدون", "صحابہ اور عظیم شخصیات":"الصحابة والأعلام", "صحیح حدیث سے":"من الحديث الصحيح", "صرف سچے واقعات: قرآن، صحیح حدیث اور تاریخ کی کتابوں سے۔ ہر حصے پر لکھا ہے کہ وہ کہاں سے لیا گیا ہے۔":"وقائع صحيحة فقط: من القرآن والحديث الصحيح وكتب التاريخ، مع بيان مصدر كل جزء.", "غیب کی دنیا":"عالم الغيب", "فرشتے، جن، شیطان، قبر، حساب، جنت اور جہنم":"الملائكة، الجن، الشيطان، القبر، الحساب، الجنة والنار", "قرآن سے":"من القرآن", "قرآن کے قصے":"قصص القرآن", "قیامت کی نشانیاں، مہدی، دجال، عیسیٰ علیہ السلام کی واپسی، یاجوج ماجوج":"علامات الساعة، المهدي، الدجال، نزول عيسى عليه السلام، يأجوج ومأجوج", "مریم، خضر، ذوالقرنین، اصحابِ کہف، لقمان":"مريم، الخضر، ذو القرنين، أصحاب الكهف، لقمان", "مسائل یا تفصیلی تفسیر کے لیے کسی مستند عالم سے رجوع کریں۔":"للمسائل الفقهية والتفسير المفصّل، يُرجى الرجوع إلى أهل العلم الموثوقين.", "نقشے میں کھولیں":"افتح في الخريطة", "ہجرت، بدر، احد، خندق، فتح مکہ، کربلا اور مزید":"الهجرة، بدر، أحد، الخندق، فتح مكة، كربلاء والمزيد", "یہ بھی پڑھیں":"اقرأ أيضًا", "ابتدا":"البداية", "قدیم زمانہ":"زمن قديم", "ابتدائی زمانہ":"الزمن الأول", "تاریخ معلوم نہیں":"التاريخ غير معروف", "مقامات":"الأماكن", "واقعات اور جنگیں":"الأحداث والغزوات",
+"کہانی":"قصة","بک مارک ہو گیا":"تم الحفظ",
 "بک مارک ہٹا دیا":"أُزيل من المحفوظات"
 };
 const AR_PART = [
- ["اربعین شاہ ولی اللہ دہلوی","أربعون الدهلوي"],["چالیس احادیثِ قدسیہ","الأربعون القدسية"],["اربعین نووی","الأربعون النووية"],["مؤطا امام مالک","موطأ الإمام مالك"],
+ ["تقریباً","نحو"],["قبل مسیح","ق.م"],["ہجری","هـ"],[" تا "," إلى "],["سال پہلے","سنة مضت"],["فتح مکہ","فتح مكة"], ["اربعین شاہ ولی اللہ دہلوی","أربعون الدهلوي"],["چالیس احادیثِ قدسیہ","الأربعون القدسية"],["اربعین نووی","الأربعون النووية"],["مؤطا امام مالک","موطأ الإمام مالك"],
  ["صحیح بخاری","صحيح البخاري"],["صحیح مسلم","صحيح مسلم"],["سنن ابو داؤد","سنن أبي داود"],["جامع ترمذی","جامع الترمذي"],["سنن نسائی","سنن النسائي"],["سنن ابن ماجہ","سنن ابن ماجه"],
  ["مؤطا مالک","موطأ مالك"],["ابو داؤد","أبو داود"],["ابن ماجہ","ابن ماجه"],["ترمذی","الترمذي"],["نسائی","النسائي"],["بخاری","البخاري"],["دہلوی","الدهلوي"],["نووی","النووي"],["قدسی","القدسية"],
  ["سورۃ نمبر","سورة رقم"],["سورۃ","سورة"],["مکی","مكية"],["مدنی","مدنية"],["آیات","آية"],["احادیث","حديث"],["ابواب میں","بابًا"],["صرف عربی","بالعربية"],
@@ -1708,7 +1713,7 @@ setTimeout(hideLoader, 15000);
     [Q, BOOKS, ST] = await Promise.all([
       getJSON("data/quran.json", g => progress(T(`Loading the Quran… ${MB(g)} MB`, `قرآن لوڈ ہو رہا ہے… ${MB(g)} MB`), g/3.0e6)),
       getJSON("data/books.json"), getJSON("data/stories.json")]);
-    progress("");
+    progress(""); swapST();
     route(); hideLoader();
   } catch(err){
     progress(""); hideLoader();
