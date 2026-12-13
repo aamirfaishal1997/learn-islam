@@ -77,7 +77,7 @@ h2.pt{font-size:22px;color:var(--main);margin:6px 0 10px;line-height:1.2}
 .muted{color:var(--muted);font-size:14px}
 </style>
 <header><div class="hrow">
-  <div id="langsw" role="group" aria-label="Language"><button id="backbtn" type="button" hidden>&#8249; Back</button><button id="homebtn" type="button" data-go="home" aria-label="Home"><svg viewBox="10 10 80 72" aria-hidden="true"><g fill="currentColor"><path d="M50 14 a5.2 5.2 0 1 0 4.2 8.2 a4.2 4.2 0 1 1 -4.2 -8.2z"/><rect x="49" y="24" width="2" height="6"/><path d="M30 58 Q30 32 50 30 Q70 32 70 58 Z"/><rect x="27" y="58" width="46" height="16" rx="1"/><rect x="17" y="40" width="6" height="34" rx="1"/><path d="M16 40 L20 30 L24 40 Z"/><rect x="77" y="40" width="6" height="34" rx="1"/><path d="M76 40 L80 30 L84 40 Z"/><rect x="14" y="74" width="72" height="4" rx="1"/></g><path d="M45 74 V65 a5 5 0 0 1 10 0 V74 Z" fill="#0a0d2a"/></svg></button><button id="refbtn" type="button" aria-label="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M20 3.5v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="sp"></span><span class="lsl">Language<br>زبان</span><button data-lang="en">English</button><button data-lang="ur">اردو</button></div>
+  <div id="langsw" role="group" aria-label="Language"><button id="backbtn" type="button" hidden>&#8249; Back</button><button id="homebtn" type="button" data-go="home" aria-label="Home"><svg viewBox="10 10 80 72" aria-hidden="true"><g fill="currentColor"><path d="M50 14 a5.2 5.2 0 1 0 4.2 8.2 a4.2 4.2 0 1 1 -4.2 -8.2z"/><rect x="49" y="24" width="2" height="6"/><path d="M30 58 Q30 32 50 30 Q70 32 70 58 Z"/><rect x="27" y="58" width="46" height="16" rx="1"/><rect x="17" y="40" width="6" height="34" rx="1"/><path d="M16 40 L20 30 L24 40 Z"/><rect x="77" y="40" width="6" height="34" rx="1"/><path d="M76 40 L80 30 L84 40 Z"/><rect x="14" y="74" width="72" height="4" rx="1"/></g><path d="M45 74 V65 a5 5 0 0 1 10 0 V74 Z" fill="#0a0d2a"/></svg></button><button id="refbtn" type="button" aria-label="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M20 3.5v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="sp"></span><span class="lsl">Language<br>زبان · اللغة</span><button data-lang="en">English</button><button data-lang="ur">اردو</button><button data-lang="ar">العربية</button></div>
   <h1>Learn Islam <small>Quran · Hadith · in simple English</small></h1>
   <form id="sform" role="search"><input id="q" type="search" placeholder="Looking for something? Start typing..." autocomplete="off" enterkeyhint="search" aria-label="Search everything"><button type="submit">Search</button></form>
   <nav id="tabs"><button data-t="quran">Quran</button><button data-t="hadith">Hadith</button><button data-t="stories">Stories</button><button data-t="duas">Duas</button><button data-t="umrah">Umrah</button><button data-t="places">Places</button><button data-t="timeline">Timeline</button><button data-t="words">Words</button><button data-t="about">About</button></nav>
@@ -461,6 +461,14 @@ html[dir=rtl] #fback{left:auto;right:14px}
 <style>
 .udl{margin:10px 0 4px;border-color:#c9a227}
 </style>
+<style>
+/* Arabic mode: hide Urdu translations, show Arabic tafsir */
+.armode .ur,.armode .urlbl,.armode .hur,.armode .pur,.armode .urhead,.armode .dur,.armode .dwhen,.armode [data-say="ur"],.armode [data-say="story-ur"],.armode .tg [data-tg="tf"],.armode .qr .t.ur{display:none!important}
+.armode .tfb{display:block!important}
+.armode .tfl{font-size:13px}
+.armode,.armode main,.armode header h1,.armode #tabs button,.armode #sform,.armode #saybar{font-family:Amiri,serif}
+#langsw button[data-lang="ar"]{font-family:Amiri,serif;font-size:14px;padding:2px 9px}
+</style>
 <script>
 // Topic index: a search for any word in a group also searches every other word in that group.
 // English entries match the start of a word ("marr" finds marry, married, marriage).
@@ -673,7 +681,7 @@ let Q = null, BOOKS = null, ST = null;
 let showTf = store.get("tf", false), TF = null, tfLoading = null;
 let showUr = store.get("ur", true), showAr = store.get("ar", true), showNotes = store.get("notes", true), practice = false, arSize = store.get("arSize2", innerWidth < 600 ? 22 : 28);
 let lang = store.get("lang", "en");
-const UR = () => lang === "ur", T = (en, ur) => UR() ? ur : en;
+const AR = () => lang === "ar", UR = () => lang === "ur" || lang === "ar", T = (en, ur) => UR() ? ur : en;
 const BK_UR = {bukhari:"صحیح بخاری", muslim:"صحیح مسلم", abudawud:"سنن ابو داؤد", tirmidhi:"جامع ترمذی", nasai:"سنن نسائی", ibnmajah:"سنن ابن ماجہ", malik:"مؤطا امام مالک", nawawi:"اربعین نووی", qudsi:"چالیس احادیثِ قدسیہ", dehlawi:"اربعین شاہ ولی اللہ دہلوی"};
 const SH_UR = {bukhari:"بخاری", muslim:"مسلم", abudawud:"ابو داؤد", tirmidhi:"ترمذی", nasai:"نسائی", ibnmajah:"ابن ماجہ", malik:"مؤطا مالک", nawawi:"نووی", qudsi:"قدسی", dehlawi:"دہلوی"};
 const bn = b => UR() ? (BK_UR[b.id] || b.name) : b.name;
@@ -688,11 +696,14 @@ function yrUr(y){
   return /[A-Za-z]/.test(y) ? "" : y;
 }
 const HDR = {en:{h1:'Learn Islam <small>Quran · Hadith · in simple English</small>', ph:"Looking for something? Start typing...", btn:"Search", tabs:{quran:"Quran",hadith:"Hadith",stories:"Stories",duas:"Duas",umrah:"Umrah",places:"Places",timeline:"Timeline",words:"Words",about:"About"}},
+             ar:{h1:'تعلّم الإسلام <small>القرآن · الحديث · الأدعية</small>', ph:"ابحث هنا...", btn:"بحث", tabs:{quran:"القرآن",hadith:"الحديث",stories:"القصص",duas:"الأدعية",umrah:"العمرة",places:"الأماكن",timeline:"التسلسل الزمني",words:"المصطلحات",about:"عن التطبيق"}},
              ur:{h1:'اسلام سیکھیں <small>قرآن · حدیث · آسان اردو میں</small>', ph:"کچھ تلاش کر رہے ہیں؟ یہاں لکھیں...", btn:"تلاش", tabs:{quran:"قرآن",hadith:"حدیث",stories:"کہانیاں",duas:"دعائیں",umrah:"عمرہ",places:"مقامات",timeline:"تاریخ وار",words:"الفاظ",about:"تعارف"}}};
 function applyLang(){
   const d = HDR[lang];
   document.documentElement.lang = lang; document.documentElement.dir = UR() ? "rtl" : "ltr";
   document.body.classList.toggle("urmode", UR());
+  document.body.classList.toggle("armode", AR());
+  document.documentElement.lang = AR() ? "ar" : lang;
   document.querySelector("header h1").innerHTML = d.h1; $("#q").placeholder = d.ph; $("#sform button").textContent = d.btn;
   document.querySelectorAll("#tabs button").forEach(b => b.textContent = d.tabs[b.dataset.t]);
   document.querySelectorAll("#langsw button").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
@@ -705,7 +716,7 @@ document.addEventListener("click", e => {
 function applyView(){
   document.body.classList.toggle("noar", !showAr);
   document.body.classList.toggle("nour", !showUr && !UR());
-  document.body.classList.toggle("notf", !showTf);
+  document.body.classList.toggle("notf", !showTf && !AR());
   document.body.classList.toggle("nonotes", !showNotes || practice);
   document.body.classList.toggle("practice", practice);
   document.documentElement.style.setProperty("--ar-size", arSize + "px");
@@ -792,7 +803,7 @@ function renderQuran(n){
     h += `<div class="sec" data-a="${sec.a}" data-b="${sec.b}">${sec.h && !UR()?`<h3>${esc(sec.h)}</h3>`:""}<div class="ar">${ar}</div>${en}${urb}${notes?`<div class="notes">${notes}</div>`:""}${lis}</div>`;
   });
   h += `<div class="nav2"><button data-go="quran-${n===1?114:n-1}">&#8249; ${T("Previous","پچھلی سورۃ")}</button><button data-go="quran-${n===114?1:n+1}">${T("Next","اگلی سورۃ")} &#8250;</button></div>`;
-  view.innerHTML = h; applyView(); setHH(); markAyahs(n); if (showTf) loadTf();
+  view.innerHTML = h; applyView(); setHH(); markAyahs(n); if (showTf || AR()) loadTf();
   $("#pick").onchange = e => location.hash = "quran-" + e.target.value;
   let quiet = false;
   if (!pendingVerse){ const p = store.get("pos_q", null); if (p && p.n === n && p.v > 1){ pendingVerse = p.v; quiet = !p.mark; } }
@@ -1080,7 +1091,7 @@ async function runSearch(raw){
   }).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
   S = {Qy, stories, quran: quranSearch(Qy), hadith: null, words: UR() ? [] : GLOSSARY.filter(([w,d]) => (w+" "+d).toLowerCase().includes(Qy.q.toLowerCase()) || (Qy.enRx && (Qy.enRx.lastIndex=0, Qy.enRx.test(w)))),
        tab: "stories", qShown: 0, hShown: 0, gFilter: store.get("gFilter","all"), bFilter: "all"};
-  if (!S.stories.length) S.tab = "quran";
+  if (!S.stories.length || AR()) S.tab = "quran";
   if (location.hash !== "#search") location.hash = "search"; else renderSearch();
   searchHadith(S);
 }
@@ -1133,7 +1144,7 @@ function renderSearch(keepScroll){
   let h = T(`<div class="crumb">Search</div><h2 class="pt">Results for “${esc(Qy.q)}”</h2>`, `<div class="crumb">تلاش</div><h2 class="pt">“${esc(Qy.q)}” کے نتائج</h2>`);
   if (Qy.words && !UR()) h += `<p class="also">Searched as a description: best matches first. Words used: ${esc(Qy.phrase.split(/[^a-z0-9']+/).filter(w => w && !STOP.has(w)).slice(0,10).join(", "))}</p>`;
   else if (Qy.topics.length && !UR()) h += `<p class="also">Topic: <b>${Qy.topics.map(t=>esc(t.name)).join(", ")}</b>. Also searched: ${esc(Qy.terms.slice(0,18).join(", "))}${Qy.terms.length>18?"…":""}</p>`;
-  h += `<div class="grp">${(UR()?["stories","quran","hadith"]:["stories","quran","hadith","words"]).map(t=>`<button data-st="${t}" class="${S.tab===t?"on":""}">${UR()?{stories:"کہانیاں",quran:"قرآن",hadith:"حدیث"}[t]:t==="words"?"Words":t[0].toUpperCase()+t.slice(1)} (${cnt[t]})</button>`).join("")}</div><div id="res"></div>`;
+  h += `<div class="grp">${(AR()?["quran","hadith"]:UR()?["stories","quran","hadith"]:["stories","quran","hadith","words"]).map(t=>`<button data-st="${t}" class="${S.tab===t?"on":""}">${UR()?(AR()?{quran:"القرآن",hadith:"الحديث"}:{stories:"کہانیاں",quran:"قرآن",hadith:"حدیث"})[t]:t==="words"?"Words":t[0].toUpperCase()+t.slice(1)} (${cnt[t]})</button>`).join("")}</div><div id="res"></div>`;
   const y = scrollY; view.innerHTML = h; setHH();
   const res = $("#res");
   const rx = Qy.enRx ? new RegExp(Qy.enRx.source, "gi") : null;
@@ -1255,6 +1266,16 @@ function renderWords(){
     <dl class="gl">${GLOSSARY.map(([w,d])=>`<dt>${esc(w)}</dt><dd>${esc(d)}</dd>`).join("")}</dl>`; scrollTo(0,0);
 }
 function renderAbout(){
+  if (AR()){ view.innerHTML = `<div class="about"><div class="crumb">عن التطبيق</div><h2 class="pt">عن هذا التطبيق ومصادره</h2>
+  <div class="maker"><div class="mk-t">من إعداد: عامر فيصل</div>
+  <p>أعددت هذا التطبيق لأن فهم موضوع واحد في الإسلام كان يتطلب البحث في أماكن كثيرة. أردت أن يجتمع القرآن والحديث والتاريخ الصحيح في مكان واحد، بأسلوب سهل، للجميع. التطبيق مجاني، بلا إعلانات ولا تسجيل.</p>
+  <p>إن وجدت خطأ أو كان لديك اقتراح فأخبرني، وسأراجعه وأصححه إن شاء الله.</p>
+  <div class="mk-l"><a href="mailto:aamir.faishal@outlook.in">✉️ البريد الإلكتروني</a><a href="https://www.linkedin.com/in/aamirfaishal" target="_blank" rel="noopener">لينكدإن</a></div>
+  <p><b>جميع المصادر على منهج أهل السنة والجماعة:</b> القرآن الكريم (الرسم العثماني)، والتفسير الميسر (مجمع الملك فهد)، وكتب السنة: صحيح البخاري، وصحيح مسلم، وسنن أبي داود، وجامع الترمذي، وسنن النسائي، وسنن ابن ماجه، وموطأ الإمام مالك.</p>
+  <p class="muted">الخصوصية: لا إعلانات ولا تسجيل ولا تتبع. تُحفظ محفوظاتك وموضع قراءتك على جهازك فقط.</p></div>
+  <h3>القرآن الكريم</h3><ul><li>النص العربي بالرسم العثماني.</li><li>التفسير الميسر، إعداد نخبة من العلماء، مجمع الملك فهد لطباعة المصحف الشريف بالمدينة المنورة.</li></ul>
+  <h3>الحديث</h3><ul><li>نصوص عشرة كتب بالعربية، مع درجة كل حديث.</li><li>جميع أحاديث الصحيحين صحيحة. ودرجات بقية الكتب من المحدثين: الألباني، وزبير علي زئي، وشعيب الأرناؤوط. لم تُحذف الأحاديث الضعيفة، بل بُيّنت درجتها.</li><li>أرقام الأحاديث وفق هذه النسخة، وقد تختلف أرقام صحيح مسلم عن الترقيم المشهور.</li></ul>
+  <h3>تنبيه مهم</h3><p>للمسائل الفقهية والتفسير المفصّل، يُرجى الرجوع إلى أهل العلم الموثوقين.</p></div>`; scrollTo(0,0); return; }
   if (UR()){ view.innerHTML = `<div class="about"><div class="crumb">تعارف</div><h2 class="pt">اس ایپ اور اس کے ماخذ کے بارے میں</h2><div class="maker"><div class="mk-t">بنانے والا: عامر فیصل</div>
   <p>میں نے یہ ایپ اس لیے بنائی کہ اسلام کا ایک موضوع سمجھنے کے لیے کئی جگہ تلاش کرنا پڑتا تھا۔ میں چاہتا تھا کہ قرآن، حدیث اور ہماری سچی تاریخ ایک جگہ، آسان الفاظ میں، سب کے لیے ہو۔ یہ مفت ہے، نہ اشتہار، نہ سائن اپ۔</p>
   <p>اگر آپ کو کوئی غلطی نظر آئے یا کوئی مشورہ ہو تو ضرور بتائیں۔ میں دیکھ کر درست کر دوں گا، ان شاء اللہ۔</p>
@@ -1302,6 +1323,10 @@ function route(){
   const tab = h.split("-")[0];
   const tabOf = {s: (item(h.slice(2))||{}).cat==="places" ? "places" : "stories", hn: "hadith"};
   document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.t===(tabOf[tab]||tab)));
+  if (AR() && ["stories","s","places","timeline","words","umrah"].includes(tab)){
+    view.innerHTML = `<div class="crumb">${HDR.ar.tabs[tab==="s"?"stories":tab] || ""}</div><div class="empty">هذا القسم غير متوفر باللغة العربية بعد، وسيُضاف قريبًا إن شاء الله.<br>يمكنك قراءة القرآن مع التفسير الميسر، والحديث، والأدعية باللغة العربية.</div>`;
+    scrollTo(0,0); return;
+  }
   if (tab === "home") renderHome();
   else if (tab === "quran"){ const n = Math.min(114, Math.max(1, +h.split("-")[1] || store.get("surah",1))); renderQuran(n); }
   else if (tab === "hadith"){ const p = h.split("-"); if (p[2]!=null) renderSection(p[1], +p[2]); else if (p[1]) renderBook(p[1]); else renderHadithHome(); }
@@ -1592,6 +1617,73 @@ document.addEventListener("change", e => {
 function alertMsg(){ const n = document.querySelector("#ppanel .pnote"); if (n) n.textContent = T("Location is not available here. Please choose your city from the list.","یہاں لوکیشن دستیاب نہیں۔ براہ کرم فہرست سے اپنا شہر منتخب کریں۔"); }
 document.addEventListener("change", e => { if (e.target.id !== "pasr") return; store.set("hanafi", e.target.value === "1"); updPrayer(); drawPanel(); });
 setInterval(updPrayer, 30000);
+/* ---------- Arabic mode: replaces the Urdu interface text with Arabic ---------- */
+const AR_FULL = {
+ "دعائیں":"الأدعية","قرآن و سنت کی دعائیں":"أدعية من القرآن والسنة",
+ "یہاں ہر دعا قرآن یا حدیث سے لفظ بہ لفظ لی گئی ہے، ماخذ اور درجے کے ساتھ۔ پوری حدیث پڑھنے کے لیے ماخذ پر ٹیپ کریں۔":"كل دعاء هنا منقول بنصّه من القرآن أو الحديث، مع المصدر ودرجة الحديث. اضغط على المصدر لقراءة الحديث كاملًا.",
+ "دعا کسی بھی زبان میں کی جا سکتی ہے؛ یہ وہ الفاظ ہیں جو قرآن اور نبی ﷺ نے سکھائے۔":"يجوز الدعاء بأي لغة؛ وهذه الألفاظ التي علّمها القرآن والنبي ﷺ.",
+ "صحت اور شفا":"الصحة والشفاء","رزق اور قرض":"الرزق والدَّين","برکت":"البركة","ہدایت":"الهداية","سفر اور حفاظت":"السفر والحفظ","عمرہ کی دعائیں اور نیت":"أدعية العمرة والنية",
+ "جب کوئی بیمار ہو":"إذا مرض أحد","جب جسم میں درد ہو":"إذا وجدت ألمًا في جسدك","بیمار کی عیادت کے وقت":"عند عيادة المريض","عافیت کی دعا":"دعاء العافية","جسم، کان اور آنکھ کی صحت":"عافية البدن والسمع والبصر","بیماری میں حضرت ایوب علیہ السلام کی دعا":"دعاء أيوب عليه السلام في المرض",
+ "فجر کے بعد: علم، پاک رزق، مقبول عمل":"بعد الفجر: علم نافع ورزق طيب وعمل متقبل","قرض اور حلال رزق کے لیے":"لقضاء الدَّين والرزق الحلال","ضرورت کے وقت حضرت موسیٰ علیہ السلام کی دعا":"دعاء موسى عليه السلام عند الحاجة","دنیا اور آخرت کی بھلائی":"خير الدنيا والآخرة","استغفار سے بارش، مال اور اولاد":"الاستغفار سبب للمطر والمال والولد",
+ "مال اور اولاد میں برکت":"البركة في المال والولد","کھانے کے بعد میزبان کے لیے":"للمُضيف بعد الطعام","نئے شادی شدہ جوڑے کے لیے":"للمتزوجين حديثًا","برکت والی جگہ (نیا گھر، سفر)":"منزل مبارك (بيت جديد أو سفر)",
+ "ہمیں سیدھا راستہ دکھا":"اهدنا الصراط المستقيم","ہمارے دلوں کو ٹیڑھا نہ کر":"لا تُزغ قلوبنا","ہدایت، تقویٰ، پاکدامنی، بے نیازی":"الهدى والتقى والعفاف والغنى","مجھے ہدایت دے اور سیدھا رکھ":"اهدني وسدّدني","میرے دل کو اپنے دین پر جما دے":"ثبّت قلبي على دينك","وتر میں دعائے قنوت":"دعاء القنوت في الوتر",
+ "گھر سے نکلتے وقت":"عند الخروج من البيت","سواری پر بیٹھتے وقت":"عند ركوب الدابة أو السيارة","سفر کی دعا (سفر شروع کرتے وقت)":"دعاء السفر (عند بدء السفر)","کشتی میں سوار ہوتے وقت حضرت نوح علیہ السلام کی دعا":"دعاء نوح عليه السلام عند ركوب السفينة","کسی جگہ ٹھہرتے وقت (ہوٹل یا منزل پر)":"عند النزول في مكان (فندق أو منزل)","سفر پر جانے والے کو رخصت کرتے وقت":"عند توديع المسافر","مسافر کے لیے دعا":"دعاء للمسافر","سفر سے واپسی پر":"عند الرجوع من السفر",
+ "عمرہ کی نیت (میقات پر)":"نية العمرة (عند الميقات)","اگر رکاوٹ کا ڈر ہو (بیماری یا سفر کی مشکل)":"إن خفت مانعًا (مرض أو عائق في السفر)","تلبیہ: کعبہ پہنچنے تک پڑھتے رہیں":"التلبية: حتى تصل إلى الكعبة","مسجد الحرام میں داخل ہوتے وقت":"عند دخول المسجد الحرام","طواف میں رکنِ یمانی اور حجرِ اسود کے درمیان":"في الطواف بين الركن اليماني والحجر الأسود","مقامِ ابراہیم کے پیچھے نماز کے لیے جاتے وقت":"عند التوجه للصلاة خلف مقام إبراهيم","زمزم پیتے وقت":"عند شرب زمزم","سعی شروع کرتے وقت، صفا کے قریب":"عند بدء السعي قرب الصفا","صفا اور مروہ پر (ہر بار)":"على الصفا والمروة (في كل مرة)","مسجد سے نکلتے وقت":"عند الخروج من المسجد",
+ "مسجد الحرام، مکہ مکرمہ":"المسجد الحرام، مكة المكرمة","مسجد نبوی، مدینہ منورہ":"المسجد النبوي، المدينة المنورة","مسجد اقصیٰ، بیت المقدس":"المسجد الأقصى، القدس","قبۃ الصخرہ، بیت المقدس":"قبة الصخرة، القدس","صفا اور مروہ":"الصفا والمروة","کعبہ اوپر سے":"الكعبة من الأعلى","آبِ زمزم، مسجد الحرام":"ماء زمزم، المسجد الحرام","میدان عرفات":"جبل عرفات","مسجد نمرہ، عرفات":"مسجد نمرة، عرفات","مزدلفہ":"مزدلفة","منیٰ":"منى","جمرات، منیٰ":"الجمرات، منى","غار حرا، جبل النور":"غار حراء، جبل النور","مسجد قبا، مدینہ منورہ":"مسجد قباء، المدينة المنورة","مسجد قبلتین، مدینہ منورہ":"مسجد القبلتين، المدينة المنورة","جبل احد، مدینہ منورہ":"جبل أحد، المدينة المنورة","جبلِ رماۃ، احد":"جبل الرماة، أحد","جنت البقیع، مدینہ منورہ":"البقيع، المدينة المنورة","مدینہ کے کھجور کے باغ":"نخيل المدينة المنورة","جامع اموی، دمشق":"الجامع الأموي، دمشق","آیا صوفیہ، استنبول":"آيا صوفيا، إسطنبول","سلطان احمد (نیلی) مسجد، استنبول":"جامع السلطان أحمد (الأزرق)، إسطنبول","جامع مسجد قرطبہ، اندلس":"جامع قرطبة، الأندلس","الحمراء، غرناطہ":"قصر الحمراء، غرناطة","جامعہ الازہر، قاہرہ":"الجامع الأزهر، القاهرة","بادشاہی مسجد، لاہور":"المسجد البادشاهي، لاهور","جامع مسجد، دہلی":"المسجد الجامع، دلهي",
+ "قرآن، سنت اور سچی تاریخ سے اسلام سیکھیں، آسان الفاظ میں۔":"تعلّم الإسلام من القرآن والسنة والتاريخ الصحيح، بأسلوب سهل.","پڑھنا جاری رکھیں":"تابع القراءة","قرآن جاری رکھیں":"تابع قراءة القرآن","حدیث جاری رکھیں":"تابع الحديث","کہانی جاری رکھیں":"تابع القصة","🔖 میرے بک مارکس":"🔖 محفوظاتي","دیکھیں":"تصفّح","تصاویر مقدس مقامات کی مصوری ہیں۔":"الصور رسوم توضيحية للأماكن المقدسة.",
+ "کسی بھی آیت، حدیث یا کہانی پر 🔖 محفوظ کریں دبائیں، وہ یہاں آ جائے گی۔":"اضغط «🔖 حفظ» على أي آية أو حديث ليظهر هنا.",
+ "حدیث":"الحديث","حدیث کی کتابیں":"كتب الحديث","کہانیاں":"القصص","عمرہ":"العمرة","قرآن":"القرآن","عربی":"العربية",
+ "اس کتاب کی تمام احادیث کو علماء صحیح مانتے ہیں۔":"جميع أحاديث هذا الكتاب صحيحة عند العلماء.","اس حدیث کا اردو ترجمہ موجود نہیں۔ اوپر عربی متن دیکھیں۔":"",
+ "صحیح":"صحيح","حسن":"حسن","ضعیف":"ضعيف","محدثین کا اختلاف ہے":"اختلف المحدثون في درجته","درجہ نہیں دیا گیا":"لم تُذكر درجته",
+ "تمام درجے":"كل الدرجات","صحیح + حسن":"صحيح + حسن","صرف صحیح":"الصحيح فقط","تمام کتابیں":"كل الكتب",
+ "نہیں ملا؟ اپنے الفاظ میں لکھیں اور گوگل کو حدیث اور قرآن کی معتبر ویب سائٹس میں تلاش کرنے دیں۔":"لم تجد ما تبحث عنه؟ اكتب بأسلوبك ودع Google يبحث في مواقع الحديث والقرآن الموثوقة.",
+ "🔎 گوگل پر مطلب سے تلاش کریں":"🔎 ابحث بالمعنى في Google","🔖 محفوظ کریں":"🔖 حفظ","✓ محفوظ":"✓ محفوظ",
+ "اوقات حساب سے نکالے گئے ہیں اور آپ کی مسجد سے چند منٹ مختلف ہو سکتے ہیں۔ اپنی مقامی مسجد کے اوقات کی پیروی کریں۔":"المواقيت محسوبة، وقد تختلف دقائق عن مسجدك. اتبع مواقيت مسجدك المحلي.",
+ "عام":"الجمهور","حنفی":"الحنفي","شہر منتخب کریں…":"اختر المدينة…","📍 خودکار (میری لوکیشن)":"📍 تلقائي (موقعي)",
+ "تلاش کریں...":"ابحث...","لوڈ ہو رہا ہے…":"جارٍ التحميل…","واپس":"رجوع","‹ واپس":"‹ رجوع",
+ "تمام کتابوں میں تلاش ہو رہی ہے۔ پہلی بار کتابیں ڈاؤن لوڈ ہوتی ہیں، اس کے بعد تلاش فوراً ہو گی۔":"جارٍ البحث في كل الكتب. في المرة الأولى تُحمَّل الكتب، ثم يصبح البحث فوريًا.",
+ "تلاش":"بحث","کہانی":"قصة","بک مارک ہو گیا":"تم الحفظ",
+"بک مارک ہٹا دیا":"أُزيل من المحفوظات"
+};
+const AR_PART = [
+ ["اربعین شاہ ولی اللہ دہلوی","أربعون الدهلوي"],["چالیس احادیثِ قدسیہ","الأربعون القدسية"],["اربعین نووی","الأربعون النووية"],["مؤطا امام مالک","موطأ الإمام مالك"],
+ ["صحیح بخاری","صحيح البخاري"],["صحیح مسلم","صحيح مسلم"],["سنن ابو داؤد","سنن أبي داود"],["جامع ترمذی","جامع الترمذي"],["سنن نسائی","سنن النسائي"],["سنن ابن ماجہ","سنن ابن ماجه"],
+ ["مؤطا مالک","موطأ مالك"],["ابو داؤد","أبو داود"],["ابن ماجہ","ابن ماجه"],["ترمذی","الترمذي"],["نسائی","النسائي"],["بخاری","البخاري"],["دہلوی","الدهلوي"],["نووی","النووي"],["قدسی","القدسية"],
+ ["سورۃ نمبر","سورة رقم"],["سورۃ","سورة"],["مکی","مكية"],["مدنی","مدنية"],["آیات","آية"],["احادیث","حديث"],["ابواب میں","بابًا"],["صرف عربی","بالعربية"],
+ ["مزید دیکھیں","عرض المزيد"],["باقی","متبقٍ"],["پچھلی سورۃ","السورة السابقة"],["اگلی سورۃ","السورة التالية"],["کہانیاں","القصص"],["قرآن · ","القرآن · "],["ماخذ","المصدر"],
+ ["طلوع آفتاب","الشروق"],["فجر","الفجر"],["ظہر","الظهر"],["عصر","العصر"],["مغرب","المغرب"],["عشاء","العشاء"],
+ ["الریاض","الرياض"],["جدہ","جدة"],["مکہ","مكة"],["مدینہ","المدينة"],["دمام","الدمام"],["دبئی","دبي"],["ابوظبی","أبوظبي"],["دوحہ","الدوحة"],["مسقط","مسقط"],["منامہ","المنامة"],["دہلی","دلهي"],["ممبئی","مومباي"],["کراچی","كراتشي"],["لاہور","لاهور"],["قاہرہ","القاهرة"],["استنبول","إسطنبول"],["لندن","لندن"],["میری لوکیشن","موقعي"],
+ ["گھنٹے","ساعة"],["منٹ","دقيقة"]
+];
+const AR_RX = [
+ [/^“(.+)” کے نتائج$/, "نتائج البحث عن «$1»"],
+ [/^([\d,]+) (آیات|آية) میں ملا۔.*$/, "وُجد في $1 آية. اضغط على الآية لقراءة المقطع كاملًا."],
+ [/^([\d,]+) (احادیث|حديث)، درجے کے ساتھ۔.*$/, "$1 حديثًا مع درجاتها. افتح كتابًا أو ابحث في الأعلى."],
+ [/^(.+) میں (\d+ ساعة )?(\d+ دقيقة) · (.+)$/, "$1 بعد $2$3 · $4"],
+ [/^(.+) میں (.+) · (.+)$/, "$1 بعد $2 · $3"],
+ [/^“(.+)” کے لیے یہاں کچھ نہیں ملا۔.*$/, "لا توجد نتائج لـ «$1». جرّب كلمة أخرى."]
+];
+const AR_PARTS_SORTED = AR_PART.slice().sort((a, b) => b[0].length - a[0].length);
+const URDU_ONLY = /[ٹڈڑںےۓہھکگچپژۂیۃ]/;
+function arText(s){
+  const t = s.trim(); if (!t) return null;
+  if (AR_FULL[t] != null) return s.replace(t, AR_FULL[t]);
+  if (!URDU_ONLY.test(t)) return null;
+  const pm = t.match(/^([^\u0600-\u06FF]+)(.+)$/); if (pm && AR_FULL[pm[2].trim()] != null) return s.replace(t, pm[1] + AR_FULL[pm[2].trim()]);
+  let o = t; for (const [a, b] of AR_PARTS_SORTED) if (o.includes(a)) o = o.split(a).join(b);
+  for (const [rx, rp] of AR_RX) if (rx.test(o)) { o = o.replace(rx, rp); break; }
+  return o === t ? null : s.replace(t, o);
+}
+const AR_SKIP = ".arx,.har,.duar,.arn,.tf,.tfb,.ur,.hur,.pur,.dur,.dwhen,.urhead,script,style";
+function arTranslate(root){
+  if (!AR() || !root) return;
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const list = []; while (w.nextNode()) list.push(w.currentNode);
+  for (const n of list){ const el = n.parentElement; if (!el || el.closest(AR_SKIP)) continue; const r = arText(n.textContent); if (r != null) n.textContent = r; }
+}
+new MutationObserver(ms => { if (!AR()) return; for (const m of ms) m.addedNodes.forEach(nd => { if (nd.nodeType === 1) arTranslate(nd); else if (nd.nodeType === 3 && nd.parentElement && !nd.parentElement.closest(AR_SKIP)){ const r = arText(nd.textContent); if (r != null) nd.textContent = r; } }); })
+  .observe(document.documentElement, {childList: true, subtree: true});
+
 // automatic location: use the phone's position unless the person picked a city by hand
 function nearestCity(lat, lng){ let best = null, bd = 1e9; CITIES.forEach(c => { const d = Math.hypot(c[2]-lat, (c[3]-lng) * Math.cos(lat*Math.PI/180)); if (d < bd){ bd = d; best = c; } }); return bd < 1 ? best : null; }
 function autoLocate(){
