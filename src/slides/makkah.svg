@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 200">
+<defs>
+<linearGradient id="mk-sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#050a24"/><stop offset=".45" stop-color="#121a4a"/><stop offset=".62" stop-color="#2a2a5e"/><stop offset=".75" stop-color="#4a3c66"/>
+</linearGradient>
+<radialGradient id="mk-halo" cx=".5" cy=".62" r=".55">
+<stop offset="0" stop-color="#fff2cc" stop-opacity=".55"/><stop offset=".5" stop-color="#e9c97c" stop-opacity=".15"/><stop offset="1" stop-color="#e9c97c" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="mk-floor" cx=".5" cy=".38" r=".62">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#ece6da"/><stop offset=".8" stop-color="#bdb6b0"/><stop offset="1" stop-color="#7d7a8c"/>
+</radialGradient>
+<linearGradient id="mk-arc" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e8dcc0"/><stop offset="1" stop-color="#a99a83"/>
+</linearGradient>
+<linearGradient id="mk-wing" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#d9caa8"/><stop offset="1" stop-color="#7c6f63"/>
+</linearGradient>
+<linearGradient id="mk-kf" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#2a2a30"/><stop offset=".5" stop-color="#121216"/><stop offset="1" stop-color="#050507"/>
+</linearGradient>
+<linearGradient id="mk-ks" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#0c0c10"/><stop offset="1" stop-color="#030304"/>
+</linearGradient>
+<linearGradient id="mk-gold" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f7e3a3"/><stop offset=".5" stop-color="#d9b25a"/><stop offset="1" stop-color="#9c7526"/>
+</linearGradient>
+<linearGradient id="mk-tower" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#5a5577"/><stop offset=".5" stop-color="#8a83a3"/><stop offset="1" stop-color="#4a4566"/>
+</linearGradient>
+<linearGradient id="mk-min" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#9d9488"/><stop offset=".45" stop-color="#f4ecdc"/><stop offset="1" stop-color="#a49a8c"/>
+</linearGradient>
+<filter id="mk-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2"/></filter>
+<filter id="mk-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="mk-blur1"><feGaussianBlur stdDeviation=".6"/></filter>
+<pattern id="mk-stars" width="64" height="48" patternUnits="userSpaceOnUse">
+<circle cx="5" cy="7" r=".45" fill="#fff"/><circle cx="23" cy="19" r=".3" fill="#f3dfb0"/><circle cx="41" cy="4" r=".55" fill="#fff"/><circle cx="57" cy="29" r=".35" fill="#fff"/><circle cx="13" cy="36" r=".3" fill="#cfd6ff"/><circle cx="35" cy="41" r=".4" fill="#fff"/><circle cx="50" cy="14" r=".25" fill="#fff"/><circle cx="29" cy="28" r=".25" fill="#f3dfb0"/>
+</pattern>
+<pattern id="mk-arch1" width="7" height="12" patternUnits="userSpaceOnUse" x="1" y="101">
+<path d="M1.2 12V6.2Q1.2 2.6 3.5 1.6Q5.8 2.6 5.8 6.2V12Z" fill="#ffd98a"/><path d="M1.9 12V6.6Q1.9 3.6 3.5 2.6Q5.1 3.6 5.1 6.6V12Z" fill="#fff3cf"/>
+</pattern>
+<pattern id="mk-arch2" width="9" height="15" patternUnits="userSpaceOnUse" x="0" y="113">
+<path d="M1.4 15V7.4Q1.4 3 4.5 1.8Q7.6 3 7.6 7.4V15Z" fill="#c98f3a"/><path d="M2.3 15V8Q2.3 4.2 4.5 3Q6.7 4.2 6.7 8V15Z" fill="#ffe2a0"/>
+</pattern>
+<pattern id="mk-arch3" width="16" height="26" patternUnits="userSpaceOnUse" x="0" y="112">
+<path d="M2.5 26V12Q2.5 5 8 3Q13.5 5 13.5 12V26Z" fill="#b5782c"/><path d="M4 26V13Q4 7 8 5.2Q12 7 12 13V26Z" fill="#ffe1a0"/><rect x="0" y="0" width="16" height="1.5" fill="#efe3c8"/>
+</pattern>
+<g id="mk-minaret">
+<rect x="-2.6" y="0" width="5.2" height="62" fill="url(#mk-min)"/>
+<rect x="-3.8" y="14" width="7.6" height="2" fill="#f7efe0"/><rect x="-3.6" y="16" width="7.2" height="1" fill="#8c8174"/>
+<rect x="-3.6" y="32" width="7.2" height="2" fill="#f7efe0"/><rect x="-3.4" y="34" width="6.8" height="1" fill="#8c8174"/>
+<rect x="-2" y="2" width="4" height="10" fill="#ffe6a8" opacity=".55"/>
+<rect x="-1.9" y="19" width="3.8" height="11" fill="#ffe6a8" opacity=".4"/>
+<path d="M-2.6 0L0-9L2.6 0Z" fill="#e7dbc4"/>
+<circle cx="0" cy="-6" r="6" fill="#ffe9a8" opacity=".55" filter="url(#mk-glow)"/>
+<path d="M0-9V-14" stroke="#f2cf72" stroke-width=".8"/><circle cx="0" cy="-15" r="1.3" fill="#f6d77d"/>
+</g>
+<g id="mk-lamp"><circle r="3.5" fill="#ffd98a" opacity=".5" filter="url(#mk-glow)"/><circle r=".9" fill="#fff6dc"/></g>
+</defs>
+
+<!-- sky -->
+<rect width="320" height="200" fill="url(#mk-sky)"/>
+<rect width="320" height="120" fill="url(#mk-stars)" opacity=".9"/>
+<g fill="#fff">
+<circle cx="196" cy="30" r=".9"/><circle cx="246" cy="56" r=".8"/><circle cx="92" cy="62" r=".7"/><circle cx="196" cy="70" r=".6"/>
+</g>
+<g fill="#fff8e1" opacity=".8" filter="url(#mk-blur1)"><circle cx="196" cy="30" r="2"/><circle cx="246" cy="56" r="1.6"/></g>
+<!-- crescent -->
+<circle cx="127" cy="27" r="11" fill="#f3dfb0" opacity=".25" filter="url(#mk-soft)"/>
+<path d="M131 19A8 8 0 1 0 131 35A9.5 9.5 0 0 1 131 19Z" fill="#f6e4b4"/>
+<!-- city haze -->
+<ellipse cx="160" cy="112" rx="190" ry="40" fill="url(#mk-halo)"/>
+
+<!-- clock tower, misty -->
+<g opacity=".62">
+<path d="M142 104V54H178V104Z" fill="url(#mk-tower)"/>
+<path d="M146 54V40H174V54Z" fill="#6f6a8e"/>
+<path d="M149 40L152 30H168L171 40Z" fill="#7d779b"/>
+<path d="M153 30L156 20H164L167 30Z" fill="#8a84a8"/>
+<path d="M157 20L160 6L163 20Z" fill="#a49fc0"/>
+<circle cx="160" cy="10" r="4" fill="#d9ffe6" opacity=".45" filter="url(#mk-glow)"/>
+<path d="M160 6V1" stroke="#f6d77d" stroke-width=".7"/>
+<circle cx="160" cy="47" r="9" fill="#bff5d4" opacity=".5" filter="url(#mk-glow)"/>
+<circle cx="160" cy="47" r="5.8" fill="#eafff2"/><circle cx="160" cy="47" r="5.8" fill="none" stroke="#e9c97c" stroke-width=".8"/>
+<path d="M160 47V43.4M160 47L162.6 48.4" stroke="#40566a" stroke-width=".55" stroke-linecap="round"/>
+<g fill="#ffe9b0" opacity=".55"><rect x="145" y="62" width="30" height=".7"/><rect x="145" y="70" width="30" height=".7"/><rect x="145" y="78" width="30" height=".7"/><rect x="145" y="86" width="30" height=".7"/><rect x="145" y="94" width="30" height=".7"/></g>
+<rect x="112" y="84" width="28" height="22" fill="#4a4566"/><rect x="180" y="80" width="30" height="26" fill="#4a4566"/>
+<g fill="#ffd98a" opacity=".5"><rect x="115" y="88" width="22" height=".7"/><rect x="115" y="94" width="22" height=".7"/><rect x="183" y="85" width="24" height=".7"/><rect x="183" y="92" width="24" height=".7"/></g>
+</g>
+
+<!-- minarets -->
+<use href="#mk-minaret" x="86" y="46"/>
+<use href="#mk-minaret" x="104" y="50"/>
+<use href="#mk-minaret" x="216" y="50"/>
+<use href="#mk-minaret" x="234" y="46"/>
+
+<!-- far arcade: two tiers -->
+<rect x="0" y="100" width="320" height="28" fill="url(#mk-arc)"/>
+<rect x="0" y="100" width="320" height="1.6" fill="#f8efd9"/>
+<rect x="0" y="101" width="320" height="12" fill="url(#mk-arch1)"/>
+<rect x="0" y="112.4" width="320" height="1.4" fill="#efe3c8"/>
+<rect x="0" y="113" width="320" height="15" fill="url(#mk-arch2)"/>
+<g fill="#f7eedb"><circle cx="40" cy="100" r="1.4"/><circle cx="76" cy="100" r="1.4"/><circle cx="130" cy="100" r="1.4"/><circle cx="190" cy="100" r="1.4"/><circle cx="244" cy="100" r="1.4"/><circle cx="280" cy="100" r="1.4"/></g>
+<rect x="0" y="100" width="320" height="28" fill="#fff3cc" opacity=".12"/>
+
+<rect x="0" y="126" width="320" height="74" fill="#a8a2a6"/>
+<path d="M0 168L58 150H262L320 168V200H0Z" fill="#9b95a0"/>
+<!-- side wings (closer, larger) -->
+<path d="M0 108L58 112V150L0 168Z" fill="url(#mk-wing)"/>
+<path d="M320 108L262 112V150L320 168Z" fill="url(#mk-wing)"/>
+<g clip-path="none">
+<path d="M0 112L58 115V150L0 168Z" fill="url(#mk-arch3)" opacity=".95"/>
+<path d="M320 112L262 115V150L320 168Z" fill="url(#mk-arch3)" opacity=".95"/>
+</g>
+<path d="M0 108L58 112M262 112L320 108" stroke="#fbf3e0" stroke-width="1.5"/>
+<path d="M58 112V150M262 112V150" stroke="#6d6156" stroke-width="1"/>
+
+<!-- mataf floor -->
+
+<ellipse cx="160" cy="170" rx="150" ry="52" fill="url(#mk-floor)"/>
+<ellipse cx="160" cy="166" rx="105" ry="34" fill="#ffffff" opacity=".35" filter="url(#mk-soft)"/>
+<path d="M0 150Q160 118 320 150V200H0Z" fill="none"/>
+
+
+<g fill="none" stroke="#e8e2d8" opacity=".35" filter="url(#mk-glow)"><ellipse cx="160" cy="158" rx="70" ry="20.5" stroke-width="40"/></g>
+<!-- pilgrims: rings (back halves sit behind the Kaaba) -->
+<g fill="none" stroke-linecap="round">
+<ellipse cx="160" cy="158" rx="104" ry="31" stroke="#d8d2c8" stroke-width="1.5" stroke-dasharray="0 2.3 0 1.4 0 3.1 0 1.8"/>
+<ellipse cx="160" cy="158" rx="92" ry="27" stroke="#f4efe6" stroke-width="1.6" stroke-dasharray="0 1.6 0 2.6 0 1.2 0 2.2 0 3"/>
+<ellipse cx="160" cy="158" rx="80" ry="23.5" stroke="#e6e0d6" stroke-width="1.6" stroke-dasharray="0 1.5 0 2 0 1.1 0 2.8"/>
+<ellipse cx="160" cy="158" rx="68" ry="20" stroke="#fffaf0" stroke-width="1.6" stroke-dasharray="0 1.3 0 2.4 0 1.6 0 1.9"/>
+<ellipse cx="160" cy="158" rx="57" ry="16.5" stroke="#ded8cd" stroke-width="1.5" stroke-dasharray="0 1.7 0 1.2 0 2.5"/>
+<ellipse cx="160" cy="158" rx="46" ry="13.5" stroke="#fffaf0" stroke-width="1.5" stroke-dasharray="0 1.4 0 2.1 0 1.2 0 2.6"/>
+<ellipse cx="160" cy="158" rx="36" ry="10.5" stroke="#e9e3d8" stroke-width="1.4" stroke-dasharray="0 1.6 0 1.3 0 2.4"/>
+</g>
+<g fill="none" stroke-linecap="round" opacity=".55" transform="translate(0 -1.3)">
+<ellipse cx="160" cy="158" rx="92" ry="27" stroke="#8d8577" stroke-width="1" stroke-dasharray="0 2.3 0 1.4 0 3.1 0 1.8"/>
+<ellipse cx="160" cy="158" rx="68" ry="20" stroke="#8d8577" stroke-width="1" stroke-dasharray="0 1.6 0 2.6 0 1.2 0 2.2 0 3"/>
+<ellipse cx="160" cy="158" rx="46" ry="13.5" stroke="#8d8577" stroke-width="1" stroke-dasharray="0 1.5 0 2 0 1.1 0 2.8"/>
+</g>
+
+<g fill="none" stroke-linecap="round" stroke="#c9c2b6" stroke-width="1.3"><ellipse cx="160" cy="158" rx="98" ry="29" stroke-dasharray="0 1.9 0 3.3 0 1.4"/><ellipse cx="160" cy="158" rx="86" ry="25.2" stroke-dasharray="0 2.2 0 1.3 0 2.9"/><ellipse cx="160" cy="158" rx="74" ry="21.8" stroke-dasharray="0 1.5 0 2.7"/><ellipse cx="160" cy="158" rx="62" ry="18.2" stroke-dasharray="0 2.1 0 1.4 0 2.5"/><ellipse cx="160" cy="158" rx="51" ry="15" stroke-dasharray="0 1.6 0 2.3"/><ellipse cx="160" cy="158" rx="41" ry="12" stroke-dasharray="0 1.9 0 1.5"/></g>
+<!-- Kaaba glow + shadow -->
+<ellipse cx="160" cy="132" rx="42" ry="34" fill="#fff4d6" opacity=".35" filter="url(#mk-soft)"/>
+<ellipse cx="164" cy="159" rx="26" ry="5" fill="#3a3640" opacity=".45" filter="url(#mk-glow)"/>
+<!-- Kaaba -->
+<path d="M141 119L176 119L176 158L141 158Z" fill="url(#mk-kf)"/>
+<path d="M176 119L188 115L188 152L176 158Z" fill="url(#mk-ks)"/>
+<path d="M141 119L153 115L188 115L176 119Z" fill="#26262c"/>
+<path d="M141 128.5H176V133H141Z" fill="url(#mk-gold)"/>
+<path d="M176 128.5L188 125.2V129.4L176 133Z" fill="#a8822f"/>
+<g stroke="#5c4410" stroke-width=".35" opacity=".8"><path d="M144 130.7h3M149 130.7h4M155 130.7h3M160 130.7h4M166 130.7h3M171 130.7h3"/></g>
+<path d="M141 158H176L188 152" fill="none" stroke="#c9a227" stroke-width=".9"/>
+<!-- door -->
+<rect x="164" y="138" width="7.5" height="12" fill="url(#mk-gold)"/>
+<rect x="165" y="139" width="5.5" height="10" fill="none" stroke="#7a5a1c" stroke-width=".35"/>
+<path d="M167.75 139V149" stroke="#7a5a1c" stroke-width=".35"/>
+<rect x="163.2" y="137.2" width="9.1" height="1.2" fill="#c9a227" opacity=".7"/>
+<!-- subtle sheen -->
+<path d="M143 120L150 120L144 156L143 156Z" fill="#ffffff" opacity=".05"/>
+<!-- maqam ibrahim -->
+<g transform="translate(176 166)"><circle r="4" fill="#fff0c4" opacity=".6" filter="url(#mk-glow)"/><path d="M-1.6 0V-3.2Q0-5.6 1.6-3.2V0Z" fill="#e8c06a"/><rect x="-2" y="0" width="4" height="1" fill="#b89340"/></g>
+
+<!-- pilgrims: front arcs over floor (in front of Kaaba base) -->
+<g fill="none" stroke-linecap="round">
+<path d="M124 158A36 10.5 0 0 0 196 158" stroke="#fffaf0" stroke-width="1.4" stroke-dasharray="0 1.3 0 2.4 0 1.6 0 1.9"/>
+</g>
+
+<!-- lamps along roofline -->
+<use href="#mk-lamp" x="20" y="108"/><use href="#mk-lamp" x="300" y="108"/>
+<use href="#mk-lamp" x="40" y="110"/><use href="#mk-lamp" x="280" y="110"/>
+<use href="#mk-lamp" x="62" y="101"/><use href="#mk-lamp" x="258" y="101"/>
+<use href="#mk-lamp" x="130" y="101"/><use href="#mk-lamp" x="190" y="101"/>
+<!-- foreground vignette -->
+<rect width="320" height="200" fill="url(#mk-halo)" opacity=".25"/>
+</svg>

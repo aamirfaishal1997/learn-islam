@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+<defs>
+<linearGradient id="uh-sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#14205a"/><stop offset=".3" stop-color="#2d4c94"/><stop offset=".55" stop-color="#6f9acb"/><stop offset=".72" stop-color="#cfd6d8"/><stop offset=".82" stop-color="#f6dcae"/>
+</linearGradient>
+<radialGradient id="uh-light" cx=".2" cy=".55" r=".6">
+<stop offset="0" stop-color="#fff0c8" stop-opacity=".7"/><stop offset="1" stop-color="#ffe0a0" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="uh-mt" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#e0875c"/><stop offset=".4" stop-color="#b65a3e"/><stop offset=".8" stop-color="#7a3a30"/><stop offset="1" stop-color="#4e2628"/>
+</linearGradient>
+<linearGradient id="uh-shade" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#6a2e2a"/><stop offset="1" stop-color="#3e1e22"/>
+</linearGradient>
+<linearGradient id="uh-lit" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f2a370"/><stop offset="1" stop-color="#c46a48"/>
+</linearGradient>
+<linearGradient id="uh-far" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#9a7a92"/><stop offset="1" stop-color="#c4a4a4"/>
+</linearGradient>
+<linearGradient id="uh-ground" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e2c09a"/><stop offset=".6" stop-color="#c99f7c"/><stop offset="1" stop-color="#8a6a5e"/>
+</linearGradient>
+<linearGradient id="uh-wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f6eadb"/><stop offset="1" stop-color="#cdb7a2"/>
+</linearGradient>
+<radialGradient id="uh-rumah" cx=".4" cy=".2" r=".9">
+<stop offset="0" stop-color="#d89a6c"/><stop offset=".6" stop-color="#9a6248"/><stop offset="1" stop-color="#5e3a32"/>
+</radialGradient>
+<radialGradient id="uh-tree" cx=".4" cy=".3" r=".8">
+<stop offset="0" stop-color="#9aae6a"/><stop offset=".6" stop-color="#4f6a3c"/><stop offset="1" stop-color="#26382a"/>
+</radialGradient>
+<filter id="uh-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2"/></filter>
+<filter id="uh-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<pattern id="uh-stars" width="70" height="40" patternUnits="userSpaceOnUse">
+<circle cx="6" cy="6" r=".45" fill="#fff"/><circle cx="31" cy="17" r=".3" fill="#e9eeff"/><circle cx="52" cy="5" r=".5" fill="#fff"/><circle cx="62" cy="28" r=".3" fill="#fff"/><circle cx="18" cy="31" r=".35" fill="#fff"/>
+</pattern>
+<pattern id="uh-rail" width="3" height="6" patternUnits="userSpaceOnUse">
+<rect x="1.1" y="0" width=".7" height="6" fill="#6b5a52"/>
+</pattern>
+<pattern id="uh-strata" width="40" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+<path d="M0 3Q10 1.5 20 3T40 3" fill="none" stroke="#fbd3a8" stroke-width=".4" opacity=".35"/>
+</pattern>
+<g id="uh-p"><circle cx="0" cy="-3.3" r=".8"/><path d="M-1.1 0V-2.5Q0-2.9 1.1-2.5V0Z"/></g>
+<g id="uh-palm"><path d="M-1 0Q-.6-12 1-22H2Q.8-12 1 0Z" fill="#5a4030"/><g fill="#34503a"><path d="M1.5-22Q-6-25-11-19Q-5-23 1.5-21Z"/><path d="M1.5-22Q9-26 13-19Q7-23 1.5-21Z"/><path d="M1.5-22Q-3-30-9-29Q-3-26 1.5-21Z"/><path d="M1.5-22Q6-30 12-28Q6-26 1.5-21Z"/><path d="M1.5-22Q1-30 3-33Q2.2-28 2-21Z"/></g></g>
+</defs>
+
+<rect width="320" height="200" fill="url(#uh-sky)"/>
+<rect width="320" height="48" fill="url(#uh-stars)" opacity=".55"/>
+<rect width="320" height="200" fill="url(#uh-light)"/>
+<path d="M234 18A5.5 5.5 0 1 0 234 29A6.6 6.6 0 0 1 234 18Z" fill="#fdf0d0" opacity=".9"/>
+<circle cx="231" cy="23.5" r="8" fill="#fff4d8" opacity=".2" filter="url(#uh-glow)"/>
+<g fill="#ffffff" opacity=".25" filter="url(#uh-glow)"><ellipse cx="70" cy="58" rx="40" ry="2.4"/><ellipse cx="262" cy="64" rx="34" ry="2"/></g>
+
+<!-- far ridge -->
+<path d="M0 118L20 108L40 112L60 104L80 110H240L262 104L284 110L304 104L320 108V130H0Z" fill="url(#uh-far)" opacity=".7"/>
+
+<!-- Mount Uhud: long multi-peak massif -->
+<path d="M0 132L12 118L22 112L34 98L46 92L56 80L66 74L76 64L88 58L96 50L106 46L116 52L124 48L134 40L144 46L152 42L162 36L172 44L182 40L192 48L202 46L212 56L222 54L234 64L246 66L258 78L270 82L282 94L296 100L310 110L320 112V140H0Z" fill="url(#uh-mt)"/>
+<path d="M0 132L12 118L22 112L34 98L46 92L56 80L66 74L76 64L88 58L96 50L106 46L116 52L124 48L134 40L144 46L152 42L162 36L172 44L182 40L192 48L202 46L212 56L222 54L234 64L246 66L258 78L270 82L282 94L296 100L310 110L320 112V140H0Z" fill="url(#uh-strata)"/>
+<!-- shaded gullies -->
+<g fill="url(#uh-shade)" opacity=".75">
+<path d="M106 46L112 70L104 96L96 120L110 126L118 98L120 70L116 52Z"/>
+<path d="M162 36L166 62L158 90L150 124L166 126L172 92L176 60L172 44Z"/>
+<path d="M212 56L214 80L206 104L200 128L216 128L222 102L224 76L222 54Z"/>
+<path d="M258 78L258 98L250 124L266 128L272 100L270 82Z"/>
+<path d="M66 74L68 96L58 120L72 124L78 98L76 64Z"/>
+</g>
+<!-- sunlit facets -->
+<g fill="url(#uh-lit)" opacity=".55">
+<path d="M96 50L106 46L104 70L94 96L82 100L90 74Z"/>
+<path d="M134 40L144 46L152 42L150 66L140 92L128 96L132 66Z"/>
+<path d="M182 40L192 48L202 46L198 72L188 98L178 100L184 70Z"/>
+<path d="M34 98L46 92L56 80L52 104L40 118L30 120Z"/>
+<path d="M234 64L246 66L242 92L232 112L226 110L232 86Z"/>
+</g>
+<path d="M0 132L12 118L22 112L34 98L46 92L56 80L66 74L76 64L88 58L96 50L106 46L116 52L124 48L134 40L144 46L152 42L162 36L172 44L182 40L192 48L202 46L212 56L222 54L234 64L246 66L258 78L270 82L282 94L296 100L310 110L320 112" fill="none" stroke="#ffcf9a" stroke-width=".9" opacity=".7"/>
+<g fill="none" stroke-linecap="round" opacity=".5">
+<path d="M80 80L86 90M120 60L124 74M146 56L142 70M190 60L194 76M228 76L232 88M270 96L276 106M50 100L56 110M108 96L114 106M160 80L156 96M200 90L206 100" stroke="#ffd9b0" stroke-width=".7"/>
+<path d="M84 92L78 104M126 78L118 90M178 70L172 84M216 84L210 96M252 92L246 104M136 100L130 112" stroke="#5a2a28" stroke-width=".8"/>
+</g>
+<!-- haze at base -->
+<rect x="0" y="112" width="320" height="26" fill="#f6dcc0" opacity=".35" filter="url(#uh-soft)"/>
+
+<!-- ground -->
+<path d="M0 134Q160 126 320 134V200H0Z" fill="url(#uh-ground)"/>
+<ellipse cx="110" cy="140" rx="150" ry="10" fill="#fff0d0" opacity=".4" filter="url(#uh-soft)"/>
+
+<!-- Jabal ar-Rumah (archers' hill), small -->
+<path d="M226 144Q236 132 248 130Q260 130 270 140Q276 146 280 148H222Z" fill="url(#uh-rumah)"/>
+<path d="M236 134Q244 130 252 130" fill="none" stroke="#f6c08a" stroke-width=".7" opacity=".7"/>
+<g fill="#fffaf0"><use href="#uh-p" transform="translate(248 131) scale(.55)"/><use href="#uh-p" transform="translate(250 131.2) scale(.55)"/><use href="#uh-p" transform="translate(242 134) scale(.55)"/></g>
+
+<!-- martyrs' cemetery: low walled enclosure -->
+<ellipse cx="150" cy="150" rx="70" ry="14" fill="#fff1d6" opacity=".35" filter="url(#uh-soft)"/>
+<path d="M92 158L104 142H196L208 158Z" fill="#d8bc9a"/>
+<path d="M104 142H196L208 158H92Z" fill="#cdb08c" opacity=".5"/>
+<!-- back wall -->
+<rect x="104" y="138" width="92" height="4" fill="url(#uh-wall)"/>
+<rect x="104" y="134" width="92" height="4" fill="url(#uh-rail)" opacity=".8"/>
+<rect x="104" y="133.4" width="92" height=".8" fill="#6b5a52"/>
+<!-- side walls -->
+<path d="M92 158L104 142V138L92 153Z" fill="#e8d6c0"/>
+<path d="M208 158L196 142V138L208 153Z" fill="#c9b29a"/>
+<!-- front wall with railing -->
+<rect x="88" y="157" width="124" height="6" fill="url(#uh-wall)"/>
+<rect x="88" y="157" width="124" height="1" fill="#fffaf0"/>
+<rect x="88" y="150" width="124" height="7" fill="url(#uh-rail)"/>
+<rect x="88" y="149.4" width="124" height="1" fill="#5e4e48"/>
+<g fill="#f6eadb"><rect x="87" y="148" width="3" height="15"/><rect x="118" y="148" width="3" height="15"/><rect x="148.5" y="148" width="3" height="15"/><rect x="179" y="148" width="3" height="15"/><rect x="210" y="148" width="3" height="15"/></g>
+<g fill="#e9c97c"><circle cx="88.5" cy="147.6" r=".9"/><circle cx="119.5" cy="147.6" r=".9"/><circle cx="150" cy="147.6" r=".9"/><circle cx="180.5" cy="147.6" r=".9"/><circle cx="211.5" cy="147.6" r=".9"/></g>
+
+<!-- palms and shrubs -->
+<use href="#uh-palm" transform="translate(70 158) scale(1)"/>
+<use href="#uh-palm" transform="translate(56 160) scale(.8)"/>
+<use href="#uh-palm" transform="translate(296 178) scale(1.6)"/>
+<use href="#uh-palm" transform="translate(20 184) scale(-1.7 1.7)"/>
+<g fill="url(#uh-tree)"><ellipse cx="230" cy="160" rx="10" ry="5"/><ellipse cx="44" cy="166" rx="9" ry="4.4"/><ellipse cx="270" cy="164" rx="8" ry="4"/></g>
+
+<path d="M150 163Q148 180 140 200H170Q158 180 152 163Z" fill="#ead2b4" opacity=".55"/>
+<!-- visitors -->
+<g fill="#fff9ef"><use href="#uh-p" transform="translate(130 172) scale(1.4)"/><use href="#uh-p" transform="translate(134 173) scale(1.4)"/><use href="#uh-p" transform="translate(190 176) scale(1.5)"/><use href="#uh-p" transform="translate(162 188) scale(1.9)"/></g>
+<g fill="#4c3a40"><use href="#uh-p" transform="translate(196 177) scale(1.5)"/><use href="#uh-p" transform="translate(104 186) scale(1.8)"/><use href="#uh-p" transform="translate(168 189) scale(1.9)"/></g>
+<path d="M0 180Q160 172 320 180" fill="none" stroke="#f6dcbc" stroke-width=".6" opacity=".5"/>
+<ellipse cx="160" cy="204" rx="200" ry="20" fill="#3a2430" opacity=".3" filter="url(#uh-soft)"/>
+</svg>

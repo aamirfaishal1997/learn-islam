@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+<defs>
+<linearGradient id="ds-sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#03061c"/><stop offset=".4" stop-color="#0c1240"/><stop offset=".68" stop-color="#2a2460"/><stop offset=".82" stop-color="#6a4672"/><stop offset=".9" stop-color="#b8707a"/>
+</linearGradient>
+<linearGradient id="ds-band" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#a99cff" stop-opacity="0"/><stop offset=".25" stop-color="#c4b4ff" stop-opacity=".25"/><stop offset=".55" stop-color="#ffe8cc" stop-opacity=".45"/><stop offset=".8" stop-color="#d8c4ff" stop-opacity=".22"/><stop offset="1" stop-color="#a99cff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="ds-core" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#fff2d8" stop-opacity=".75"/><stop offset=".4" stop-color="#f0c8b0" stop-opacity=".3"/><stop offset="1" stop-color="#c8a8ff" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="ds-d1" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#6a4a6e"/><stop offset="1" stop-color="#3a2a4c"/>
+</linearGradient>
+<linearGradient id="ds-d2" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#8a5c66"/><stop offset=".5" stop-color="#5a3c52"/><stop offset="1" stop-color="#2a1c34"/>
+</linearGradient>
+<linearGradient id="ds-d3" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4a3048"/><stop offset="1" stop-color="#1a1226"/>
+</linearGradient>
+<linearGradient id="ds-lit" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#d8a08a"/><stop offset="1" stop-color="#8a5a68" stop-opacity="0"/>
+</linearGradient>
+<filter id="ds-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2"/></filter>
+<filter id="ds-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="ds-blur1"><feGaussianBlur stdDeviation=".7"/></filter>
+<pattern id="ds-stars" width="64" height="48" patternUnits="userSpaceOnUse">
+<circle cx="5" cy="7" r=".45" fill="#fff"/><circle cx="23" cy="19" r=".3" fill="#f3dfb0"/><circle cx="41" cy="4" r=".55" fill="#fff"/><circle cx="57" cy="29" r=".35" fill="#fff"/><circle cx="13" cy="36" r=".3" fill="#cfd6ff"/><circle cx="35" cy="41" r=".4" fill="#fff"/><circle cx="50" cy="14" r=".25" fill="#fff"/><circle cx="29" cy="28" r=".25" fill="#f3dfb0"/>
+</pattern>
+<pattern id="ds-stars2" width="37" height="29" patternUnits="userSpaceOnUse">
+<circle cx="4" cy="5" r=".25" fill="#fff"/><circle cx="19" cy="12" r=".2" fill="#e6dcff"/><circle cx="30" cy="3" r=".3" fill="#fff"/><circle cx="11" cy="23" r=".22" fill="#fff"/><circle cx="27" cy="21" r=".2" fill="#ffe8d0"/>
+</pattern>
+<pattern id="ds-dust" width="17" height="13" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="3" r=".3" fill="#fff"/><circle cx="9" cy="8" r=".25" fill="#ffeacc"/><circle cx="14" cy="2" r=".2" fill="#fff"/><circle cx="6" cy="11" r=".2" fill="#dcd4ff"/><circle cx="13" cy="11" r=".3" fill="#fff"/><circle cx="4" cy="7" r=".18" fill="#fff"/>
+</pattern>
+<g id="ds-spark"><path d="M0-2.6L.45-.45L2.6 0L.45.45L0 2.6L-.45.45L-2.6 0L-.45-.45Z" fill="#fff"/><circle r="1.8" fill="#fff6dc" opacity=".5" filter="url(#ds-glow)"/></g>
+<g id="ds-camel">
+<path d="M0.4-9.6Q1.4-12 3.8-12.6Q5.6-17.4 8.4-17Q10.6-16.6 11.6-13.4Q13-12.4 14.2-11.6Q16-14 17.4-16.4Q18.4-17.6 19.8-17.4L21.6-16.6Q22-16 21.4-15.6L19.6-15.4Q18.6-13 17.6-10.6Q16.8-8.6 14.8-7.8Q13.6-6 12-6H4.6Q2.6-6 1.6-7.4Q.8-8.2.4-9.6Z"/>
+<path d="M.6-9.6Q-.4-8.6-.6-6.4" stroke-width=".5" fill="none"/>
+<path d="M3.2-6.6L2.4-3.4L2.6 0H3.4L3.6-3.2L4.6-6.4Z"/>
+<path d="M5.2-6.4L5.4-3.2L5.8 0H6.6L6.4-3.4L6.6-6.4Z"/>
+<path d="M11.2-6.4L11-3.2L11.2 0H12L12.2-3.2L12.6-6.4Z"/>
+<path d="M13.2-6.8L13.8-3.4L14 0H14.8L14.6-3.6L14.6-7Z"/>
+</g>
+<g id="ds-rider"><path d="M7.4-17.2Q7.2-21 8.6-22.2Q8.2-23.2 8.6-24Q9.6-24.8 10.4-24Q10.8-23.2 10.2-22.2Q11.4-21 10.8-17.2Z"/></g>
+<g id="ds-walker"><circle cx="0" cy="-12.4" r="1.2"/><path d="M-1.3-11Q0-11.6 1.3-11L2-1L2.2 0H-2.2L-2-1Z"/><path d="M3.2-13.4L3.4 0" stroke-width=".5" fill="none"/><path d="M1.2-8.4L3.2-7.6" stroke-width=".6" fill="none"/></g>
+</defs>
+
+<rect width="320" height="200" fill="url(#ds-sky)"/>
+<rect width="320" height="150" fill="url(#ds-stars)"/>
+<rect width="320" height="150" fill="url(#ds-stars2)" opacity=".8"/>
+<!-- Milky Way arching up from the horizon -->
+<g transform="rotate(-58 150 140)">
+<ellipse cx="150" cy="140" rx="170" ry="26" fill="url(#ds-band)" filter="url(#ds-soft)"/>
+<rect x="-20" y="126" width="340" height="28" fill="url(#ds-dust)" opacity=".95"/>
+<ellipse cx="150" cy="140" rx="150" ry="8" fill="url(#ds-band)" opacity=".8" filter="url(#ds-glow)"/>
+<path d="M-10 142Q40 136 90 143T190 139T310 144" fill="none" stroke="#120c30" stroke-width="3.4" opacity=".45" filter="url(#ds-glow)"/>
+<path d="M30 137Q80 133 120 138" fill="none" stroke="#120c30" stroke-width="2" opacity=".35" filter="url(#ds-glow)"/>
+</g>
+<ellipse cx="176" cy="118" rx="44" ry="26" fill="url(#ds-core)"/>
+<use href="#ds-spark" x="78" y="36"/><use href="#ds-spark" transform="translate(250 66) scale(.8)"/><use href="#ds-spark" transform="translate(120 84) scale(.55)"/><use href="#ds-spark" transform="translate(270 22) scale(.6)"/>
+<g fill="#fff"><circle cx="58" cy="78" r=".7"/><circle cx="214" cy="30" r=".7"/><circle cx="292" cy="96" r=".6"/></g>
+
+<!-- thin crescent -->
+<circle cx="96" cy="62" r="12" fill="#f3dfb0" opacity=".22" filter="url(#ds-soft)"/>
+<path d="M100 53A9 9 0 1 0 100 71A9.3 9.3 0 0 1 100 53Z" fill="#f8e6b8" transform="rotate(-30 98 62)"/>
+
+<!-- horizon glow -->
+<rect x="0" y="118" width="320" height="30" fill="#d08a7a" opacity=".3" filter="url(#ds-soft)"/>
+
+<!-- far dunes -->
+<path d="M0 138Q30 124 64 130Q90 134 120 126Q150 120 180 128Q214 136 246 126Q280 118 320 130V200H0Z" fill="url(#ds-d1)"/>
+<path d="M64 130Q90 134 120 126M180 128Q214 136 246 126" fill="none" stroke="#d8a8a0" stroke-width=".6" opacity=".55"/>
+<!-- middle dune with the caravan on the crest -->
+<path d="M0 160Q40 146 90 146Q130 146 168 136Q196 128 226 130Q262 134 290 146Q306 152 320 150V200H0Z" fill="url(#ds-d2)"/>
+<path d="M90 146Q130 146 168 136Q196 128 226 130Q262 134 290 146" fill="none" stroke="#f0bca0" stroke-width=".9" opacity=".7" filter="url(#ds-blur1)"/>
+<!-- caravan -->
+<g fill="#100a1c" stroke="#100a1c">
+<use href="#ds-walker" transform="translate(226 130.2) scale(.72)"/>
+<use href="#ds-camel" transform="translate(201 130.6) scale(.82)"/><use href="#ds-rider" transform="translate(201 130.6) scale(.82)"/>
+<use href="#ds-camel" transform="translate(182 133.4) scale(.78)"/>
+<use href="#ds-camel" transform="translate(164 137.6) scale(.74)"/><use href="#ds-rider" transform="translate(164 137.6) scale(.74)"/>
+<use href="#ds-camel" transform="translate(147.6 141.6) scale(.68)"/>
+</g>
+<!-- caravan footprints trail -->
+<path d="M146 142.6Q126 146 100 146.4" fill="none" stroke="#2a1c34" stroke-width=".6" stroke-dasharray=".8 1.6" opacity=".7"/>
+
+<!-- near dune -->
+<path d="M0 176Q50 160 110 168Q160 174 200 166Q250 156 320 170V200H0Z" fill="url(#ds-d3)"/>
+<path d="M0 176Q50 160 110 168Q160 174 200 166Q250 156 320 170" fill="none" stroke="#a87888" stroke-width=".7" opacity=".55"/>
+<g fill="none" stroke="#5a3e58" stroke-width=".5" opacity=".6"><path d="M20 186Q60 178 100 184M150 190Q200 180 250 186M220 176Q260 170 300 176"/></g>
+<ellipse cx="160" cy="210" rx="220" ry="26" fill="#05030e" opacity=".45" filter="url(#ds-soft)"/>
+</svg>

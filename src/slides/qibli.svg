@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+<defs>
+<linearGradient id="qb2-sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0b1236"/><stop offset=".3" stop-color="#232a5c"/><stop offset=".5" stop-color="#4c3a6c"/><stop offset=".62" stop-color="#9a5670"/><stop offset=".72" stop-color="#e08a62"/>
+</linearGradient>
+<radialGradient id="qb2-haze" cx=".5" cy=".62" r=".55">
+<stop offset="0" stop-color="#ffe0a8" stop-opacity=".5"/><stop offset=".5" stop-color="#e9a070" stop-opacity=".15"/><stop offset="1" stop-color="#e9a070" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="qb2-dome" cx=".36" cy=".3" r=".8">
+<stop offset="0" stop-color="#eef1f6"/><stop offset=".25" stop-color="#b8bfca"/><stop offset=".6" stop-color="#7c8594"/><stop offset="1" stop-color="#3d4452"/>
+</radialGradient>
+<linearGradient id="qb2-drum" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#9c7c5a"/><stop offset=".45" stop-color="#f0d5a6"/><stop offset="1" stop-color="#a5835e"/>
+</linearGradient>
+<linearGradient id="qb2-stone" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f3d8aa"/><stop offset=".55" stop-color="#d9b07e"/><stop offset="1" stop-color="#a57c56"/>
+</linearGradient>
+<linearGradient id="qb2-nave" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e2bf8c"/><stop offset="1" stop-color="#b48a62"/>
+</linearGradient>
+<linearGradient id="qb2-roof" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#a6aebb"/><stop offset="1" stop-color="#5e6676"/>
+</linearGradient>
+<linearGradient id="qb2-plaza" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e5bd8a"/><stop offset="1" stop-color="#7f5e4a"/>
+</linearGradient>
+<linearGradient id="qb2-wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#c98d68"/><stop offset="1" stop-color="#8a5c4c"/>
+</linearGradient>
+<linearGradient id="qb2-min" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#a5835e"/><stop offset=".45" stop-color="#f4dcb0"/><stop offset="1" stop-color="#9c7a58"/>
+</linearGradient>
+<linearGradient id="qb2-cyp" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#0f2a22"/><stop offset=".6" stop-color="#2b4a32"/><stop offset="1" stop-color="#1a3328"/>
+</linearGradient>
+<radialGradient id="qb2-olive" cx=".4" cy=".3" r=".8">
+<stop offset="0" stop-color="#9aa86a"/><stop offset=".6" stop-color="#56683e"/><stop offset="1" stop-color="#2c3a26"/>
+</radialGradient>
+<filter id="qb2-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2"/></filter>
+<filter id="qb2-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<pattern id="qb2-stars" width="64" height="48" patternUnits="userSpaceOnUse">
+<circle cx="5" cy="7" r=".45" fill="#fff"/><circle cx="23" cy="19" r=".3" fill="#f3dfb0"/><circle cx="41" cy="4" r=".5" fill="#fff"/><circle cx="57" cy="29" r=".35" fill="#fff"/><circle cx="13" cy="36" r=".3" fill="#cfd6ff"/><circle cx="35" cy="41" r=".35" fill="#fff"/><circle cx="50" cy="14" r=".25" fill="#fff"/>
+</pattern>
+<pattern id="qb2-paving" width="14" height="6" patternUnits="userSpaceOnUse">
+<path d="M0 .3H14M7 .3V6" stroke="#a9845e" stroke-width=".4" opacity=".55"/>
+</pattern>
+<pattern id="qb2-course" width="10" height="3.2" patternUnits="userSpaceOnUse">
+<path d="M0 .2H10M5 .2V1.8M0 1.8H10M0 1.8V3.2" stroke="#a9845e" stroke-width=".25" fill="none" opacity=".45"/>
+</pattern>
+<g id="qb2-win"><path d="M-1.5 5V1.4Q-1.5-.8 0-1.4Q1.5-.8 1.5 1.4V5Z" fill="#ffe2a0"/><path d="M0-1.4V5" stroke="#b98a4c" stroke-width=".3"/></g>
+<g id="qb2-cypress"><path d="M0-46Q4-30 5-12Q5.4 0 0 2Q-5.4 0-5-12Q-4-30 0-46Z" fill="url(#qb2-cyp)"/><path d="M1-40Q3.5-26 3.6-10" fill="none" stroke="#5b7a4a" stroke-width=".6" opacity=".6"/><rect x="-.6" y="1" width="1.2" height="4" fill="#3a2a1e"/></g>
+<g id="qb2-olivetree"><path d="M-1 0Q-2-6 0-10L1-10Q1.6-6 1.4 0Z" fill="#4a3624"/><ellipse cx="0" cy="-14" rx="12" ry="8" fill="url(#qb2-olive)"/><ellipse cx="-6" cy="-11" rx="7" ry="5" fill="url(#qb2-olive)"/><ellipse cx="6" cy="-12" rx="7" ry="5.5" fill="url(#qb2-olive)"/><g fill="#c7cfa0" opacity=".45"><circle cx="-4" cy="-17" r="1"/><circle cx="2" cy="-19" r=".8"/><circle cx="7" cy="-15" r=".9"/><circle cx="-8" cy="-12" r=".7"/></g></g>
+<g id="qb2-p"><circle cy="-3.4" r=".8"/><path d="M-1.1 0V-2.6Q0-3 1.1-2.6V0Z"/></g>
+</defs>
+
+<!-- sky -->
+<rect width="320" height="200" fill="url(#qb2-sky)"/>
+<rect x="40" width="240" height="96" fill="url(#qb2-stars)" opacity=".85"/>
+<g fill="#fff"><circle cx="118" cy="20" r=".8"/><circle cx="214" cy="34" r=".7"/><circle cx="252" cy="58" r=".6"/><circle cx="74" cy="54" r=".6"/></g>
+<g fill="#fff6dc"><path d="M118 17.6L118.5 19.5L120.4 20L118.5 20.5L118 22.4L117.5 20.5L115.6 20L117.5 19.5Z"/><path d="M214 31.8L214.4 33.6L216.2 34L214.4 34.4L214 36.2L213.6 34.4L211.8 34L213.6 33.6Z"/></g>
+<!-- crescent -->
+<circle cx="98" cy="50" r="11" fill="#f3dfb0" opacity=".25" filter="url(#qb2-soft)"/>
+<path d="M102 42.5A7.6 7.6 0 1 0 102 57.5A9 9 0 0 1 102 42.5Z" fill="#f6e4b4"/>
+<g fill="#e88a6a" opacity=".45" filter="url(#qb2-glow)"><ellipse cx="60" cy="88" rx="44" ry="2.6"/><ellipse cx="268" cy="84" rx="46" ry="2.4"/></g>
+<rect width="320" height="200" fill="url(#qb2-haze)"/>
+
+<!-- distant hills and city -->
+<path d="M0 108Q40 98 90 103T190 99T320 105V120H0Z" fill="#6a4a6a" opacity=".7"/>
+<g fill="#7a5268" opacity=".85"><rect x="14" y="101" width="10" height="11"/><rect x="28" y="104" width="8" height="8"/><path d="M286 112V98H289V93H291V98H294V112Z"/><rect x="298" y="102" width="12" height="10"/></g>
+<g fill="#ffd98a" opacity=".7"><circle cx="18" cy="105" r=".5"/><circle cx="31" cy="107" r=".5"/><circle cx="302" cy="106" r=".5"/></g>
+<!-- Haram wall -->
+<path d="M0 121V113H320V121Z" fill="url(#qb2-wall)"/>
+<path d="M0 113V111H3V113H6V111H9V113H12V111H15V113H18V111H21V113H24V111H27V113H30V111H33V113H36V111H39V113H42V111H45V113H48V111H51V113H54V111H57V113H60V111H63V113Z" fill="#b97f5e"/>
+<path d="M257 113V111H260V113H263V111H266V113H269V111H272V113H275V111H278V113H281V111H284V113H287V111H290V113H293V111H296V113H299V111H302V113H305V111H308V113H311V111H314V113H317V111H320V113Z" fill="#b97f5e"/>
+
+<!-- glow behind mosque -->
+<ellipse cx="160" cy="104" rx="96" ry="40" fill="#ffd9a0" opacity=".3" filter="url(#qb2-soft)"/>
+
+<g transform="translate(160 150) scale(1.15) translate(-160 -150)">
+<!-- minaret (square stone) -->
+<g transform="translate(248 4)">
+<rect x="-3.6" y="70" width="7.2" height="62" fill="url(#qb2-min)"/>
+<rect x="-4.8" y="88" width="9.6" height="1.6" fill="#f6e2bc"/><rect x="-4.8" y="70" width="9.6" height="2" fill="#f6e2bc"/>
+<use href="#qb2-win" transform="translate(0 78) scale(.8)"/><use href="#qb2-win" transform="translate(0 96) scale(.8)"/><use href="#qb2-win" transform="translate(0 110) scale(.8)"/>
+<rect x="-2.6" y="58" width="5.2" height="12" fill="url(#qb2-min)"/>
+<path d="M-1.6 69V63Q0 61 1.6 63V69Z" fill="#ffe2a0"/>
+<path d="M-4 58.6H4L3 57H-3Z" fill="#f6e2bc"/>
+<path d="M-2.6 57Q-2.6 51 0 49.5Q2.6 51 2.6 57Z" fill="url(#qb2-dome)"/>
+<path d="M0 49.5V46" stroke="#d9dde4" stroke-width=".6"/><circle cx="0" cy="45.6" r=".8" fill="#e9edf2"/>
+<circle cx="0" cy="64" r="4" fill="#ffe2a0" opacity=".2" filter="url(#qb2-glow)"/>
+</g>
+
+<!-- rear nave block -->
+<path d="M96 106H224V126H96Z" fill="url(#qb2-nave)"/>
+<path d="M96 106H224V126H96Z" fill="url(#qb2-course)"/>
+<!-- lead roof of aisles -->
+<path d="M94 106L104 100H216L226 106Z" fill="url(#qb2-roof)"/>
+<!-- central raised nave with gable -->
+<path d="M136 100V92H184V100Z" fill="url(#qb2-nave)"/>
+<path d="M134 92L160 84L186 92Z" fill="url(#qb2-roof)"/>
+<path d="M134 92L160 84L186 92" fill="none" stroke="#dfe3ea" stroke-width=".5" opacity=".7"/>
+<!-- clerestory windows -->
+<g><use href="#qb2-win" x="144" y="94"/><use href="#qb2-win" x="152" y="94"/><use href="#qb2-win" x="168" y="94"/><use href="#qb2-win" x="176" y="94"/></g>
+<g opacity=".9"><use href="#qb2-win" transform="translate(108 112) scale(.8)"/><use href="#qb2-win" transform="translate(116 112) scale(.8)"/><use href="#qb2-win" transform="translate(204 112) scale(.8)"/><use href="#qb2-win" transform="translate(212 112) scale(.8)"/></g>
+
+<!-- dome: drum + lead dome -->
+<path d="M146 92V80H174V92Z" fill="url(#qb2-drum)"/>
+<g><use href="#qb2-win" transform="translate(152 84) scale(.75 .9)"/><use href="#qb2-win" transform="translate(160 84) scale(.75 .9)"/><use href="#qb2-win" transform="translate(168 84) scale(.75 .9)"/></g>
+<rect x="144.6" y="78.6" width="30.8" height="1.8" fill="#f6e2bc"/>
+<path d="M145 79Q144 62 152 56Q157 52.5 160 51Q163 52.5 168 56Q176 62 175 79Z" fill="url(#qb2-dome)"/>
+<g stroke="#4f5766" stroke-width=".3" opacity=".55" fill="none"><path d="M160 51Q154 62 153 79M160 51Q166 62 167 79M160 51V79M160 51Q148 60 148.4 79M160 51Q172 60 171.6 79"/></g>
+<path d="M148.6 74Q148.4 62 155 56" fill="none" stroke="#ffffff" stroke-width="1" opacity=".5"/>
+<path d="M145 79Q160 77 175 79" fill="none" stroke="#e9a070" stroke-width=".6" opacity=".5"/>
+<path d="M160 51V44.6" stroke="#dde1e8" stroke-width=".8"/><circle cx="160" cy="47.2" r="1" fill="#e9edf2"/>
+<path d="M161.4 39.6A2.4 2.4 0 1 0 161.4 44.2A2.9 2.9 0 0 1 161.4 39.6Z" fill="#e9edf2"/>
+
+<!-- front portico: seven pointed arches -->
+<path d="M84 150V116H236V150Z" fill="url(#qb2-stone)"/>
+<path d="M84 116H236V150H84Z" fill="url(#qb2-course)"/>
+<!-- crenellated parapet -->
+<path d="M83 116V113.6H86V115H89V113.6H92V115H95V113.6H98V115H101V113.6H104V115H107V113.6H110V115H113V113.6H116V115H119V113.6H122V115H125V113.6H128V115H131V113.6H134V115H137V113.6H140V115H143V113.6H146V115H149V113.6H152V115H155V113.6H158V115H162V113.6H165V115H168V113.6H171V115H174V113.6H177V115H180V113.6H183V115H186V113.6H189V115H192V113.6H195V115H198V113.6H201V115H204V113.6H207V115H210V113.6H213V115H216V113.6H219V115H222V113.6H225V115H228V113.6H231V115H234V113.6H237V116Z" fill="#f0d3a2"/>
+<!-- raised central bay -->
+<path d="M146 116V108H174V116Z" fill="url(#qb2-stone)"/>
+<path d="M145 108.6H175V107H145Z" fill="#f6e2bc"/>
+<path d="M146 116V108H174V116" fill="none" stroke="#a57c56" stroke-width=".3"/>
+<rect x="84" y="119.4" width="152" height=".8" fill="#f6e2bc" opacity=".8"/>
+<!-- arch openings: dark-to-lamp interiors -->
+<g fill="#7a4e32">
+<path d="M88.8 150V133Q88.8 125.4 95 122.6Q101.2 125.4 101.2 133V150Z"/>
+<path d="M108.8 150V133Q108.8 125.4 115 122.6Q121.2 125.4 121.2 133V150Z"/>
+<path d="M128.8 150V133Q128.8 125.4 135 122.6Q141.2 125.4 141.2 133V150Z"/>
+<path d="M151.6 150V131Q151.6 121.8 160 118.4Q168.4 121.8 168.4 131V150Z"/>
+<path d="M178.8 150V133Q178.8 125.4 185 122.6Q191.2 125.4 191.2 133V150Z"/>
+<path d="M198.8 150V133Q198.8 125.4 205 122.6Q211.2 125.4 211.2 133V150Z"/>
+<path d="M218.8 150V133Q218.8 125.4 225 122.6Q231.2 125.4 231.2 133V150Z"/>
+</g>
+<g fill="#ffd486" opacity=".95">
+<path d="M90.4 150V134Q90.4 127.4 95 125Q99.6 127.4 99.6 134V150Z"/>
+<path d="M110.4 150V134Q110.4 127.4 115 125Q119.6 127.4 119.6 134V150Z"/>
+<path d="M130.4 150V134Q130.4 127.4 135 125Q139.6 127.4 139.6 134V150Z"/>
+<path d="M153.4 150V132Q153.4 124 160 121Q166.6 124 166.6 132V150Z"/>
+<path d="M180.4 150V134Q180.4 127.4 185 125Q189.6 127.4 189.6 134V150Z"/>
+<path d="M200.4 150V134Q200.4 127.4 205 125Q209.6 127.4 209.6 134V150Z"/>
+<path d="M220.4 150V134Q220.4 127.4 225 125Q229.6 127.4 229.6 134V150Z"/>
+</g>
+<!-- inner doors seen through arches -->
+<g fill="#8a5a36" opacity=".55"><path d="M92.6 150V140Q95 137.6 97.4 140V150Z"/><path d="M112.6 150V140Q115 137.6 117.4 140V150Z"/><path d="M132.6 150V140Q135 137.6 137.4 140V150Z"/><path d="M156.4 150V138Q160 134.6 163.6 138V150Z"/><path d="M182.6 150V140Q185 137.6 187.4 140V150Z"/><path d="M202.6 150V140Q205 137.6 207.4 140V150Z"/><path d="M222.6 150V140Q225 137.6 227.4 140V150Z"/></g>
+<!-- arch rims -->
+<g fill="none" stroke="#f8e6c2" stroke-width=".7">
+<path d="M88.8 133Q88.8 125.4 95 122.6Q101.2 125.4 101.2 133"/><path d="M108.8 133Q108.8 125.4 115 122.6Q121.2 125.4 121.2 133"/><path d="M128.8 133Q128.8 125.4 135 122.6Q141.2 125.4 141.2 133"/><path d="M151.6 131Q151.6 121.8 160 118.4Q168.4 121.8 168.4 131"/><path d="M178.8 133Q178.8 125.4 185 122.6Q191.2 125.4 191.2 133"/><path d="M198.8 133Q198.8 125.4 205 122.6Q211.2 125.4 211.2 133"/><path d="M218.8 133Q218.8 125.4 225 122.6Q231.2 125.4 231.2 133"/>
+</g>
+<!-- columns between arches -->
+<g fill="#f2dcb2"><rect x="103" y="131" width="3.4" height="19"/><rect x="123" y="131" width="3.4" height="19"/><rect x="143.6" y="131" width="3.6" height="19"/><rect x="172.8" y="131" width="3.6" height="19"/><rect x="193.6" y="131" width="3.4" height="19"/><rect x="213.6" y="131" width="3.4" height="19"/></g>
+<g fill="#a57c56" opacity=".5"><rect x="105.4" y="131" width="1" height="19"/><rect x="125.4" y="131" width="1" height="19"/><rect x="146.2" y="131" width="1" height="19"/><rect x="175.4" y="131" width="1" height="19"/><rect x="196" y="131" width="1" height="19"/><rect x="216" y="131" width="1" height="19"/></g>
+<!-- end piers -->
+<rect x="84" y="116" width="3.6" height="34" fill="#c69e70"/><rect x="232.4" y="116" width="3.6" height="34" fill="#e8c898"/>
+<!-- lantern glow spill -->
+<ellipse cx="160" cy="146" rx="70" ry="6" fill="#ffd486" opacity=".35" filter="url(#qb2-glow)"/>
+
+</g>
+<!-- base step -->
+<path d="M68 150H252L258 155H62Z" fill="#c9a274"/>
+<path d="M68 150H252" stroke="#f6dcb0" stroke-width=".6"/>
+
+<!-- plaza -->
+<path d="M0 155H320V200H0Z" fill="url(#qb2-plaza)"/>
+<path d="M0 155H320V200H0Z" fill="url(#qb2-paving)"/>
+<ellipse cx="160" cy="166" rx="110" ry="12" fill="#ffd08a" opacity=".3" filter="url(#qb2-soft)"/>
+
+<!-- trees -->
+<use href="#qb2-cypress" transform="translate(56 151) scale(.82)"/>
+<use href="#qb2-cypress" transform="translate(46 153) scale(.62)"/>
+<use href="#qb2-cypress" transform="translate(282 151) scale(.8)"/>
+<use href="#qb2-cypress" transform="translate(292 153) scale(.6)"/>
+<use href="#qb2-olivetree" transform="translate(40 168) scale(1.25)"/>
+<use href="#qb2-olivetree" transform="translate(280 170) scale(1.35)"/>
+<use href="#qb2-olivetree" transform="translate(14 184) scale(1.7)"/>
+<use href="#qb2-olivetree" transform="translate(306 186) scale(1.75)"/>
+<use href="#qb2-olivetree" transform="translate(96 170) scale(.75)"/>
+<use href="#qb2-olivetree" transform="translate(226 171) scale(.72)"/>
+
+<!-- tiny pilgrims -->
+<g fill="#3d2a2e"><use href="#qb2-p" x="132" y="162"/><use href="#qb2-p" x="186" y="164"/><use href="#qb2-p" x="189" y="164.4"/><use href="#qb2-p" transform="translate(146 180) scale(1.4)"/><use href="#qb2-p" transform="translate(204 186) scale(1.5)"/><use href="#qb2-p" transform="translate(118 190) scale(1.6)"/></g>
+<g fill="#fff3e0"><use href="#qb2-p" x="136" y="162.6"/><use href="#qb2-p" transform="translate(208 186.4) scale(1.5)"/></g>
+</svg>

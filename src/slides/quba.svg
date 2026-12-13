@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+<defs>
+<linearGradient id="qb-sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#101646"/><stop offset=".32" stop-color="#33306e"/><stop offset=".55" stop-color="#94608a"/><stop offset=".7" stop-color="#f0a078"/><stop offset=".8" stop-color="#ffd08c"/>
+</linearGradient>
+<radialGradient id="qb-sun" cx=".5" cy=".66" r=".5">
+<stop offset="0" stop-color="#ffeab4" stop-opacity=".85"/><stop offset=".35" stop-color="#f7b06a" stop-opacity=".3"/><stop offset="1" stop-color="#f7b06a" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="qb-dome" cx=".36" cy=".3" r=".8">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#f3ece6"/><stop offset=".8" stop-color="#c8b9be"/><stop offset="1" stop-color="#8f7f92"/>
+</radialGradient>
+<linearGradient id="qb-wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fbf3e8"/><stop offset="1" stop-color="#d4bfae"/>
+</linearGradient>
+<linearGradient id="qb-min" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#bfaeaa"/><stop offset=".45" stop-color="#fffaf2"/><stop offset="1" stop-color="#c7b4ae"/>
+</linearGradient>
+<linearGradient id="qb-ground" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ead2b8"/><stop offset="1" stop-color="#a68a84"/>
+</linearGradient>
+<linearGradient id="qb-trunk" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#4a3428"/><stop offset=".5" stop-color="#7a5a40"/><stop offset="1" stop-color="#3e2c24"/>
+</linearGradient>
+<filter id="qb-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2"/></filter>
+<filter id="qb-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<pattern id="qb-stars" width="66" height="42" patternUnits="userSpaceOnUse">
+<circle cx="6" cy="6" r=".45" fill="#fff"/><circle cx="31" cy="17" r=".3" fill="#ffe9c4"/><circle cx="52" cy="5" r=".5" fill="#fff"/><circle cx="60" cy="30" r=".3" fill="#fff"/><circle cx="18" cy="32" r=".35" fill="#fff"/>
+</pattern>
+<pattern id="qb-arch" width="9" height="16" patternUnits="userSpaceOnUse" x="1" y="110">
+<path d="M1.4 16V7Q1.4 2.8 4.5 1.6Q7.6 2.8 7.6 7V16Z" fill="#b48a62"/><path d="M2.3 16V7.6Q2.3 4 4.5 3Q6.7 4 6.7 7.6V16Z" fill="#ffdb98"/>
+</pattern>
+<pattern id="qb-win" width="7" height="7" patternUnits="userSpaceOnUse" x="0" y="100">
+<path d="M2.4 6V3.6Q2.4 2 3.5 1.5Q4.6 2 4.6 3.6V6Z" fill="#ffd994"/>
+</pattern>
+<g id="qb-minaret">
+<path d="M-3.4 86V20H3.4V86Z" fill="url(#qb-min)"/>
+<rect x="-5" y="36" width="10" height="2" fill="#fffaf0"/><rect x="-4.4" y="38" width="8.8" height="1.2" fill="#a99490"/>
+<rect x="-5" y="18" width="10" height="2" fill="#fffaf0"/><rect x="-4.4" y="20" width="8.8" height="1.2" fill="#a99490"/>
+<path d="M-2.6 18V6H2.6V18Z" fill="url(#qb-min)"/>
+<rect x="-1.2" y="8" width="2.4" height="8" fill="#ffe2a0" opacity=".85"/>
+<circle cx="0" cy="12" r="5" fill="#ffe3a0" opacity=".5" filter="url(#qb-glow)"/>
+<rect x="-3.8" y="5" width="7.6" height="1.4" fill="#fffaf0"/>
+<path d="M-2.8 5Q-2.8-2 0-5Q2.8-2 2.8 5Z" fill="url(#qb-dome)"/>
+<path d="M0-5V-9" stroke="#f2cf72" stroke-width=".7"/><circle cx="0" cy="-9.8" r="1" fill="#f6d77d"/>
+<rect x="-1.6" y="24" width="3.2" height="10" fill="#ffe0a0" opacity=".5"/>
+<rect x="-1.6" y="44" width="3.2" height="14" fill="#ffe0a0" opacity=".35"/>
+</g>
+<g id="qb-sdome"><path d="M-8 0Q-8-9 0-11Q8-9 8 0Z" fill="url(#qb-dome)"/><rect x="-9" y="0" width="18" height="2" fill="#efe4d8"/><path d="M0-11V-14" stroke="#e9c97c" stroke-width=".6"/><circle cx="0" cy="-14.4" r=".7" fill="#f6d77d"/></g>
+<g id="qb-palm">
+<path d="M-1.4 0Q-1 -16 1 -30L2.4-30Q.8-16 1.4 0Z" fill="url(#qb-trunk)"/>
+<g stroke="#3a2a22" stroke-width=".3" opacity=".6"><path d="M-1.3-4H1.4M-1.1-9H1.5M-.8-14H1.6M-.3-19H1.8M.3-24H2.1"/></g>
+<g fill="#2c4a32"><path d="M1.6-30Q-8-34-15-26Q-7-31 1.6-29Z"/><path d="M1.6-30Q11-35 18-26Q10-31 1.6-29Z"/><path d="M1.6-30Q-4-40-12-40Q-4-36 1.6-29Z"/><path d="M1.6-30Q8-41 16-39Q8-36 1.6-29Z"/><path d="M1.6-30Q0-40 3-44Q2.4-38 2-29Z"/><path d="M1.6-30Q-10-30-16-20Q-8-27 1.6-29Z"/><path d="M1.6-30Q12-30 17-20Q10-27 1.6-29Z"/></g>
+<g fill="#6a8a54" opacity=".55"><path d="M1.6-30Q11-35 18-26Q10-33 1.6-30Z"/><path d="M1.6-30Q8-41 16-39Q8-38 1.6-30Z"/></g>
+<g fill="#c88a3a"><circle cx=".6" cy="-28" r="1"/><circle cx="2.6" cy="-27.6" r="1"/><circle cx="1.6" cy="-26.6" r="1"/></g>
+</g>
+<g id="qb-p"><circle cx="0" cy="-3.3" r=".8"/><path d="M-1.1 0V-2.5Q0-2.9 1.1-2.5V0Z"/></g>
+<g id="qb-lamp"><path d="M0 0V-16" stroke="#5a4a48" stroke-width=".7"/><circle cy="-16" r="4.5" fill="#ffd38a" opacity=".55" filter="url(#qb-glow)"/><circle cy="-16" r="1" fill="#fff4d6"/></g>
+</defs>
+
+<rect width="320" height="200" fill="url(#qb-sky)"/>
+<rect width="320" height="74" fill="url(#qb-stars)" opacity=".75"/>
+<g fill="#fff"><circle cx="118" cy="20" r=".8"/><circle cx="250" cy="44" r=".7"/></g>
+<circle cx="118" cy="20" r="1.8" fill="#fff6dc" opacity=".6" filter="url(#qb-glow)"/>
+<rect width="320" height="200" fill="url(#qb-sun)"/>
+<path d="M206 22A6 6 0 1 0 206 34A7.2 7.2 0 0 1 206 22Z" fill="#fbe8bd"/>
+<circle cx="203" cy="28" r="8" fill="#fbe8bd" opacity=".2" filter="url(#qb-glow)"/>
+<g fill="#f7b88a" opacity=".38" filter="url(#qb-glow)"><ellipse cx="64" cy="80" rx="44" ry="3"/><ellipse cx="258" cy="76" rx="46" ry="3.2"/><ellipse cx="200" cy="90" rx="30" ry="2"/></g>
+
+<!-- distant hills -->
+<path d="M0 112Q30 100 60 106T130 104T200 106T270 100T320 106V124H0Z" fill="#8a5d72" opacity=".5"/>
+
+<!-- glow behind mosque -->
+<ellipse cx="160" cy="88" rx="96" ry="40" fill="#ffe6b0" opacity=".35" filter="url(#qb-soft)"/>
+
+<!-- minarets -->
+<use href="#qb-minaret" x="84" y="36"/>
+<use href="#qb-minaret" x="236" y="36"/>
+<use href="#qb-minaret" x="110" y="48"/>
+<use href="#qb-minaret" x="210" y="48"/>
+
+<!-- mosque body -->
+<rect x="44" y="98" width="232" height="30" fill="url(#qb-wall)"/>
+<rect x="44" y="98" width="232" height="1.8" fill="#fffaf0"/>
+<rect x="44" y="100" width="232" height="7" fill="url(#qb-win)" opacity=".75"/>
+<rect x="44" y="107.6" width="232" height="1.4" fill="#fff4e0"/>
+<rect x="44" y="110" width="232" height="18" fill="url(#qb-arch)"/>
+<rect x="44" y="98" width="232" height="30" fill="#ffe8c0" opacity=".1"/>
+<!-- roof parapet crenels -->
+<path d="M44 98V96.4H48V98H52V96.4H56V98H60V96.4H64V98H68V96.4H72V98H76V96.4H80V98H84V96.4H88V98H92V96.4H96V98H100V96.4H104V98H108V96.4H112V98H116V96.4H120V98H200V96.4H204V98H208V96.4H212V98H216V96.4H220V98H224V96.4H228V98H232V96.4H236V98H240V96.4H244V98H248V96.4H252V98H256V96.4H260V98H264V96.4H268V98H272V96.4H276V98Z" fill="#f4eadc"/>
+<!-- small domes row -->
+<use href="#qb-sdome" transform="translate(64 96) scale(.7)"/><use href="#qb-sdome" transform="translate(80 96) scale(.7)"/><use href="#qb-sdome" transform="translate(96 96) scale(.7)"/>
+<use href="#qb-sdome" transform="translate(224 96) scale(.7)"/><use href="#qb-sdome" transform="translate(240 96) scale(.7)"/><use href="#qb-sdome" transform="translate(256 96) scale(.7)"/>
+<use href="#qb-sdome" transform="translate(128 92) scale(1)"/><use href="#qb-sdome" transform="translate(192 92) scale(1)"/>
+<!-- central prayer hall -->
+<rect x="118" y="88" width="84" height="12" fill="#f8efe2"/>
+<rect x="118" y="88" width="84" height="1.4" fill="#fffaf2"/>
+<g fill="#ffd994"><path d="M124 98V93.5Q124 91.4 126 91Q128 91.4 128 93.5V98Z"/><path d="M134 98V93.5Q134 91.4 136 91Q138 91.4 138 93.5V98Z"/><path d="M182 98V93.5Q182 91.4 184 91Q186 91.4 186 93.5V98Z"/><path d="M192 98V93.5Q192 91.4 194 91Q196 91.4 196 93.5V98Z"/></g>
+<!-- main dome -->
+<rect x="140" y="78" width="40" height="10" fill="#f1e6d8"/>
+<g fill="#ffd994" opacity=".9"><rect x="144" y="81" width="2" height="4" rx="1"/><rect x="150" y="81" width="2" height="4" rx="1"/><rect x="156" y="81" width="2" height="4" rx="1"/><rect x="162" y="81" width="2" height="4" rx="1"/><rect x="168" y="81" width="2" height="4" rx="1"/><rect x="174" y="81" width="2" height="4" rx="1"/></g>
+<rect x="139" y="77" width="42" height="1.6" fill="#fffaf0"/>
+<path d="M141 77Q141 56 160 50Q179 56 179 77Z" fill="url(#qb-dome)"/>
+<path d="M146 72Q147 58 158 53" fill="none" stroke="#fff" stroke-width="1" opacity=".7"/>
+<path d="M160 50V43" stroke="#e9c97c" stroke-width="1"/><circle cx="160" cy="45.6" r="1.2" fill="#f6d77d"/>
+<path d="M161.5 37.4A2.6 2.6 0 1 0 161.5 42.2A3 3 0 0 1 161.5 37.4Z" fill="#f6d77d"/>
+<circle cx="160" cy="41" r="5" fill="#ffe7a0" opacity=".4" filter="url(#qb-glow)"/>
+<!-- entrance portal -->
+<rect x="150" y="104" width="20" height="24" fill="#f6ecdf"/>
+<path d="M153 128V114Q153 108 160 106Q167 108 167 114V128Z" fill="#c89a62"/>
+<path d="M154.6 128V115Q154.6 110 160 108.4Q165.4 110 165.4 115V128Z" fill="#ffe2a4"/>
+<circle cx="160" cy="118" r="10" fill="#ffd994" opacity=".35" filter="url(#qb-glow)"/>
+
+<!-- ground -->
+<rect x="0" y="126" width="320" height="74" fill="url(#qb-ground)"/>
+<path d="M0 126H320" stroke="#fff2dc" stroke-width="1"/>
+<g stroke="#d3baa6" stroke-width=".5" opacity=".7"><path d="M160 126L60 200M160 126L120 200M160 126L200 200M160 126L260 200M0 140H320M0 160H320"/></g>
+<ellipse cx="160" cy="134" rx="120" ry="10" fill="#fff0d0" opacity=".45" filter="url(#qb-soft)"/>
+
+<!-- palms -->
+<use href="#qb-palm" transform="translate(28 132) scale(1.1)"/>
+<use href="#qb-palm" transform="translate(50 130) scale(.85)"/>
+<use href="#qb-palm" transform="translate(290 132) scale(1.15)"/>
+<use href="#qb-palm" transform="translate(268 130) scale(.8)"/>
+<use href="#qb-palm" transform="translate(16 186) scale(1.9)"/>
+<use href="#qb-palm" transform="translate(300 190) scale(-2 2)"/>
+<use href="#qb-palm" transform="translate(66 172) scale(1.2)"/>
+<use href="#qb-palm" transform="translate(252 174) scale(-1.2 1.2)"/>
+
+<!-- lamps and visitors -->
+<use href="#qb-lamp" x="110" y="150"/><use href="#qb-lamp" x="210" y="150"/><use href="#qb-lamp" transform="translate(94 178) scale(1.3)"/><use href="#qb-lamp" transform="translate(226 178) scale(1.3)"/>
+<g fill="#fff9ef"><use href="#qb-p" x="140" y="136"/><use href="#qb-p" x="144" y="137"/><use href="#qb-p" x="182" y="139"/><use href="#qb-p" transform="translate(126 162) scale(1.5)"/><use href="#qb-p" transform="translate(196 170) scale(1.6)"/><use href="#qb-p" transform="translate(156 186) scale(2)"/></g>
+<g fill="#4c3f4c"><use href="#qb-p" x="172" y="134"/><use href="#qb-p" transform="translate(131 163) scale(1.5)"/><use href="#qb-p" transform="translate(163 187) scale(2)"/></g>
+<ellipse cx="160" cy="198" rx="130" ry="12" fill="#f2c98a" opacity=".22" filter="url(#qb-soft)"/>
+</svg>

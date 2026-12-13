@@ -1,0 +1,16 @@
+<style>
+/* Urdu and listening */
+.ur,.hur{font-family:Amiri,serif;direction:rtl;text-align:right;line-height:1.95;color:#f2ecdc}
+.ur{font-size:calc(var(--ar-size) - 3px);padding:4px 14px 10px}
+.hur{font-size:calc(var(--ar-size) - 6px);margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.nour .ur,.nour .urlbl,.nour .hur,.nour [data-say="ur"]{display:none}
+.lis{display:flex;gap:8px;flex-wrap:wrap;padding:0 14px 12px}
+.hc .lis{padding:10px 0 0}.lis.top{padding:0 0 8px}
+.lis button{font-size:13px;padding:5px 12px;min-height:34px;border-radius:18px}
+.lis button.playing{background:linear-gradient(135deg,#f3d48e,#c99a48);color:#1a1407}
+#saybar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:50;display:none;align-items:center;gap:10px;
+  background:rgba(8,12,26,.92);border:1px solid var(--line);border-radius:24px;padding:8px 10px 8px 16px;color:var(--ink);font-size:14px;
+  box-shadow:0 6px 24px rgba(0,0,0,.5);max-width:92vw}
+#saybar.on{display:flex}#saybar button{border-radius:16px;min-height:32px;padding:4px 12px}
+@media (max-width:600px){.ur{padding:2px 12px 8px;line-height:1.85}.lis{padding:0 12px 10px}}
+</style>

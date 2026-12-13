@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+<defs>
+<linearGradient id="cd-bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1a0c08"/><stop offset=".45" stop-color="#5a2a14"/><stop offset=".6" stop-color="#a8642c"/><stop offset="1" stop-color="#3a1a10"/>
+</linearGradient>
+<radialGradient id="cd-light" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#fff2c4" stop-opacity="1"/><stop offset=".3" stop-color="#ffc870" stop-opacity=".6"/><stop offset="1" stop-color="#e08a3a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="cd-col" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#3a2c34"/><stop offset=".4" stop-color="#8a7480"/><stop offset=".6" stop-color="#b49aa0"/><stop offset="1" stop-color="#2e222a"/>
+</linearGradient>
+<linearGradient id="cd-pier" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#7a4a2c"/><stop offset=".5" stop-color="#d8a870"/><stop offset="1" stop-color="#6a3a22"/>
+</linearGradient>
+<linearGradient id="cd-floor" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#c8864a"/><stop offset=".35" stop-color="#7a4426"/><stop offset="1" stop-color="#2a140c"/>
+</linearGradient>
+<linearGradient id="cd-ceil" x1="0" y1="1" x2="0" y2="0">
+<stop offset="0" stop-color="#6a3418"/><stop offset="1" stop-color="#1a0a06"/>
+</linearGradient>
+<filter id="cd-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2"/></filter>
+<filter id="cd-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+<pattern id="cd-beams" width="8" height="10" patternUnits="userSpaceOnUse">
+<rect width="8" height="10" fill="#3a1a0c"/><rect x="0" y="0" width="8" height="1.2" fill="#8a4a22" opacity=".6"/><rect x="3" y="3" width="2" height="2" fill="#c8823a" opacity=".35"/>
+</pattern>
+<g id="cd-bay">
+<!-- upper tier pier -->
+<rect x="-21.6" y="-62" width="5" height="34" fill="url(#cd-pier)"/>
+<!-- upper round arch with voussoirs -->
+<path d="M-19 -60A19 19 0 0 1 19 -60" fill="none" stroke="#f2dcb4" stroke-width="5"/>
+<path d="M-19 -60A19 19 0 0 1 19 -60" fill="none" stroke="#a8341e" stroke-width="5" stroke-dasharray="3.7 3.7"/>
+<path d="M-21.6 -60A21.6 21.6 0 0 1 21.6 -60" fill="none" stroke="#5a2a16" stroke-width=".5"/>
+<!-- lower horseshoe arch -->
+<path d="M-18.33 -28A20 20 0 1 1 18.33 -28" fill="none" stroke="#f6e2bc" stroke-width="4.4"/>
+<path d="M-18.33 -28A20 20 0 1 1 18.33 -28" fill="none" stroke="#b23a20" stroke-width="4.4" stroke-dasharray="3.4 3.4"/>
+<path d="M-20.53 -28A22.2 22.2 0 1 1 20.53 -28" fill="none" stroke="#4a200e" stroke-width=".45"/>
+<!-- impost block and capital -->
+<rect x="-22.6" y="-30" width="7" height="2.2" fill="#e8c890"/>
+<path d="M-21.8 -27.8H-16.4L-17.4 -25.6H-20.8Z" fill="#c89a4a"/>
+<!-- column -->
+<rect x="-20.6" y="-25.6" width="3.4" height="25" fill="url(#cd-col)"/>
+<rect x="-21.4" y="-1.2" width="5" height="1.2" fill="#c8a070"/>
+</g>
+</defs>
+
+<rect width="320" height="200" fill="url(#cd-bg)"/>
+<!-- ceiling -->
+<rect width="320" height="80" fill="url(#cd-beams)" opacity=".75"/>
+<rect width="320" height="80" fill="url(#cd-ceil)" opacity=".6"/>
+<!-- floor -->
+<rect x="0" y="104" width="320" height="96" fill="url(#cd-floor)"/>
+<g stroke="#e8a868" stroke-width=".5" opacity=".25"><path d="M160 104L-200 200M160 104L-40 200M160 104L60 200M160 104L130 200M160 104L190 200M160 104L260 200M160 104L360 200M160 104L520 200"/></g>
+<!-- the warm light at the far end -->
+<ellipse cx="160" cy="98" rx="74" ry="48" fill="url(#cd-light)"/>
+<ellipse cx="160" cy="100" rx="28" ry="20" fill="#fff4d0" opacity=".7" filter="url(#cd-soft)"/>
+
+<use href="#cd-bay" transform="translate(108.0 107.9) scale(0.26)"/>
+<use href="#cd-bay" transform="translate(118.4 107.9) scale(0.26)"/>
+<use href="#cd-bay" transform="translate(128.8 107.9) scale(0.26)"/>
+<use href="#cd-bay" transform="translate(139.2 107.9) scale(0.26)"/>
+<use href="#cd-bay" transform="translate(149.6 107.9) scale(0.26)"/>
+<use href="#cd-bay" transform="translate(160.0 107.9) scale(0.26)"/>
+<use href="#cd-bay" transform="translate(170.4 107.9) scale(0.26)"/>
+<use href="#cd-bay" transform="translate(180.8 107.9) scale(0.26)"/>
+<use href="#cd-bay" transform="translate(191.2 107.9) scale(0.26)"/>
+<use href="#cd-bay" transform="translate(201.6 107.9) scale(0.26)"/>
+<use href="#cd-bay" transform="translate(212.0 107.9) scale(0.26)"/>
+<rect width="320" height="200" fill="#2a1208" opacity=".14"/>
+<use href="#cd-bay" transform="translate(88.0 109.4) scale(0.36)"/>
+<use href="#cd-bay" transform="translate(102.4 109.4) scale(0.36)"/>
+<use href="#cd-bay" transform="translate(116.8 109.4) scale(0.36)"/>
+<use href="#cd-bay" transform="translate(131.2 109.4) scale(0.36)"/>
+<use href="#cd-bay" transform="translate(145.6 109.4) scale(0.36)"/>
+<use href="#cd-bay" transform="translate(160.0 109.4) scale(0.36)"/>
+<use href="#cd-bay" transform="translate(174.4 109.4) scale(0.36)"/>
+<use href="#cd-bay" transform="translate(188.8 109.4) scale(0.36)"/>
+<use href="#cd-bay" transform="translate(203.2 109.4) scale(0.36)"/>
+<use href="#cd-bay" transform="translate(217.6 109.4) scale(0.36)"/>
+<use href="#cd-bay" transform="translate(232.0 109.4) scale(0.36)"/>
+<rect width="320" height="200" fill="#2a1208" opacity=".14"/>
+<use href="#cd-bay" transform="translate(60.0 111.5) scale(0.5)"/>
+<use href="#cd-bay" transform="translate(80.0 111.5) scale(0.5)"/>
+<use href="#cd-bay" transform="translate(100.0 111.5) scale(0.5)"/>
+<use href="#cd-bay" transform="translate(120.0 111.5) scale(0.5)"/>
+<use href="#cd-bay" transform="translate(140.0 111.5) scale(0.5)"/>
+<use href="#cd-bay" transform="translate(160.0 111.5) scale(0.5)"/>
+<use href="#cd-bay" transform="translate(180.0 111.5) scale(0.5)"/>
+<use href="#cd-bay" transform="translate(200.0 111.5) scale(0.5)"/>
+<use href="#cd-bay" transform="translate(220.0 111.5) scale(0.5)"/>
+<use href="#cd-bay" transform="translate(240.0 111.5) scale(0.5)"/>
+<use href="#cd-bay" transform="translate(260.0 111.5) scale(0.5)"/>
+<rect width="320" height="200" fill="#2a1208" opacity=".14"/>
+<use href="#cd-bay" transform="translate(20.0 114.5) scale(0.7)"/>
+<use href="#cd-bay" transform="translate(48.0 114.5) scale(0.7)"/>
+<use href="#cd-bay" transform="translate(76.0 114.5) scale(0.7)"/>
+<use href="#cd-bay" transform="translate(104.0 114.5) scale(0.7)"/>
+<use href="#cd-bay" transform="translate(132.0 114.5) scale(0.7)"/>
+<use href="#cd-bay" transform="translate(160.0 114.5) scale(0.7)"/>
+<use href="#cd-bay" transform="translate(188.0 114.5) scale(0.7)"/>
+<use href="#cd-bay" transform="translate(216.0 114.5) scale(0.7)"/>
+<use href="#cd-bay" transform="translate(244.0 114.5) scale(0.7)"/>
+<use href="#cd-bay" transform="translate(272.0 114.5) scale(0.7)"/>
+<use href="#cd-bay" transform="translate(300.0 114.5) scale(0.7)"/>
+<rect width="320" height="200" fill="#2a1208" opacity=".14"/>
+<use href="#cd-bay" transform="translate(3.2 118.7) scale(0.98)"/>
+<use href="#cd-bay" transform="translate(42.4 118.7) scale(0.98)"/>
+<use href="#cd-bay" transform="translate(81.6 118.7) scale(0.98)"/>
+<use href="#cd-bay" transform="translate(120.8 118.7) scale(0.98)"/>
+<use href="#cd-bay" transform="translate(160.0 118.7) scale(0.98)"/>
+<use href="#cd-bay" transform="translate(199.2 118.7) scale(0.98)"/>
+<use href="#cd-bay" transform="translate(238.4 118.7) scale(0.98)"/>
+<use href="#cd-bay" transform="translate(277.6 118.7) scale(0.98)"/>
+<use href="#cd-bay" transform="translate(316.8 118.7) scale(0.98)"/>
+<rect width="320" height="200" fill="#2a1208" opacity=".14"/>
+<use href="#cd-bay" transform="translate(-5.6 124.7) scale(1.38)"/>
+<use href="#cd-bay" transform="translate(49.6 124.7) scale(1.38)"/>
+<use href="#cd-bay" transform="translate(104.8 124.7) scale(1.38)"/>
+<use href="#cd-bay" transform="translate(160.0 124.7) scale(1.38)"/>
+<use href="#cd-bay" transform="translate(215.2 124.7) scale(1.38)"/>
+<use href="#cd-bay" transform="translate(270.4 124.7) scale(1.38)"/>
+<use href="#cd-bay" transform="translate(325.6 124.7) scale(1.38)"/>
+<rect width="320" height="200" fill="#2a1208" opacity=".14"/>
+<use href="#cd-bay" transform="translate(4.0 133.2) scale(1.95)"/>
+<use href="#cd-bay" transform="translate(82.0 133.2) scale(1.95)"/>
+<use href="#cd-bay" transform="translate(160.0 133.2) scale(1.95)"/>
+<use href="#cd-bay" transform="translate(238.0 133.2) scale(1.95)"/>
+<use href="#cd-bay" transform="translate(316.0 133.2) scale(1.95)"/>
+<rect width="320" height="200" fill="#2a1208" opacity=".14"/>
+<use href="#cd-bay" transform="translate(-60.0 145.2) scale(2.75)"/>
+<use href="#cd-bay" transform="translate(50.0 145.2) scale(2.75)"/>
+<use href="#cd-bay" transform="translate(160.0 145.2) scale(2.75)"/>
+<use href="#cd-bay" transform="translate(270.0 145.2) scale(2.75)"/>
+<use href="#cd-bay" transform="translate(380.0 145.2) scale(2.75)"/>
+
+<rect width="320" height="200" fill="#2a1208" opacity=".14"/>
+<g>
+<use href="#cd-bay" transform="translate(4.0 162.5) scale(3.9)"/>
+<use href="#cd-bay" transform="translate(160.0 162.5) scale(3.9)"/>
+<use href="#cd-bay" transform="translate(316.0 162.5) scale(3.9)"/>
+<use href="#cd-bay" transform="translate(472.0 162.5) scale(3.9)"/>
+</g>
+<rect width="320" height="200" fill="url(#cd-light)" opacity=".18"/>
+<g fill="#d8a878" opacity=".12" filter="url(#cd-glow)"><rect x="80" y="164" width="12" height="30"/><rect x="236" y="164" width="12" height="30"/><rect x="103" y="146" width="7" height="18"/><rect x="214" y="146" width="7" height="18"/></g>
+<!-- light pools on the floor -->
+<g fill="#ffcf88" filter="url(#cd-soft)" opacity=".35"><ellipse cx="160" cy="150" rx="70" ry="12"/><ellipse cx="160" cy="120" rx="34" ry="4"/><ellipse cx="50" cy="160" rx="30" ry="6"/><ellipse cx="270" cy="160" rx="30" ry="6"/></g>
+<!-- hanging lamps -->
+<g id="cd-lamp"><path d="M0 -40V0" stroke="#2a140a" stroke-width=".35"/><circle r="5" fill="#ffc870" opacity=".55" filter="url(#cd-glow)"/><path d="M-1.6 0H1.6L1 2.2H-1Z" fill="#e9b860"/><circle cy="1" r=".9" fill="#fff4d6"/></g>
+<use href="#cd-lamp" transform="translate(160 62) scale(.5)"/>
+<use href="#cd-lamp" transform="translate(160 76) scale(.32)"/>
+<use href="#cd-lamp" transform="translate(108 58) scale(.6)"/><use href="#cd-lamp" transform="translate(212 58) scale(.6)"/>
+<!-- a tiny visitor for scale -->
+<g fill="#1a0a06"><circle cx="153" cy="114.2" r=".7"/><path d="M152.1 117.2V115Q153 114.6 153.9 115V117.2Z"/></g>
+<!-- vignette -->
+<radialGradient id="cd-vig" cx=".5" cy=".46" r=".72"><stop offset=".55" stop-color="#140804" stop-opacity="0"/><stop offset="1" stop-color="#140804" stop-opacity=".6"/></radialGradient>
+<rect width="320" height="200" fill="url(#cd-vig)"/>
+</svg>

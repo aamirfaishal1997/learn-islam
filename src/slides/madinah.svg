@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+<defs>
+<linearGradient id="md-sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#14174a"/><stop offset=".3" stop-color="#3a2d6a"/><stop offset=".52" stop-color="#8a4f78"/><stop offset=".66" stop-color="#e08a62"/><stop offset=".74" stop-color="#f6c27a"/>
+</linearGradient>
+<radialGradient id="md-sun" cx=".5" cy=".62" r=".5">
+<stop offset="0" stop-color="#ffe7a8" stop-opacity=".9"/><stop offset=".35" stop-color="#f7b06a" stop-opacity=".35"/><stop offset="1" stop-color="#f7b06a" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="md-dome" cx=".35" cy=".3" r=".8">
+<stop offset="0" stop-color="#9fe0a8"/><stop offset=".35" stop-color="#3fa35a"/><stop offset=".75" stop-color="#1d6b38"/><stop offset="1" stop-color="#0f4426"/>
+</radialGradient>
+<radialGradient id="md-dome2" cx=".35" cy=".3" r=".8">
+<stop offset="0" stop-color="#e9edf5"/><stop offset=".6" stop-color="#a7adc2"/><stop offset="1" stop-color="#6d6f88"/>
+</radialGradient>
+<linearGradient id="md-wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f3e3c4"/><stop offset="1" stop-color="#c7a98a"/>
+</linearGradient>
+<linearGradient id="md-min" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#b9a596"/><stop offset=".45" stop-color="#fff6e6"/><stop offset="1" stop-color="#c2ab98"/>
+</linearGradient>
+<linearGradient id="md-floor" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e9d6c0"/><stop offset=".5" stop-color="#f6ebdc"/><stop offset="1" stop-color="#c9b2a2"/>
+</linearGradient>
+<linearGradient id="md-umb" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8dccb"/>
+</linearGradient>
+<linearGradient id="md-under" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffe2a6"/><stop offset="1" stop-color="#d8a868"/>
+</linearGradient>
+<filter id="md-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2"/></filter>
+<filter id="md-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<pattern id="md-stars" width="70" height="40" patternUnits="userSpaceOnUse">
+<circle cx="6" cy="6" r=".45" fill="#fff"/><circle cx="31" cy="17" r=".3" fill="#ffe9c4"/><circle cx="52" cy="5" r=".5" fill="#fff"/><circle cx="62" cy="28" r=".3" fill="#fff"/><circle cx="18" cy="31" r=".35" fill="#fff"/><circle cx="43" cy="35" r=".25" fill="#fff"/>
+</pattern>
+<pattern id="md-arch" width="10" height="20" patternUnits="userSpaceOnUse" x="2" y="104">
+<path d="M1.6 20V9Q1.6 3.8 5 2.4Q8.4 3.8 8.4 9V20Z" fill="#a8784a"/><path d="M2.6 20V9.6Q2.6 5 5 3.8Q7.4 5 7.4 9.6V20Z" fill="#ffd994"/>
+</pattern>
+<pattern id="md-win" width="8" height="8" patternUnits="userSpaceOnUse" x="0" y="94">
+<path d="M2.6 7V4Q2.6 2.2 4 1.6Q5.4 2.2 5.4 4V7Z" fill="#ffd994"/>
+</pattern>
+<g id="md-minaret">
+<path d="M-3.6 80V24H3.6V80Z" fill="url(#md-min)"/>
+<rect x="-5.2" y="40" width="10.4" height="2.2" fill="#fff8ec"/><rect x="-4.6" y="42.2" width="9.2" height="1.4" fill="#9b8676"/>
+<rect x="-5" y="24" width="10" height="2" fill="#fff8ec"/><rect x="-4.4" y="26" width="8.8" height="1.2" fill="#9b8676"/>
+<path d="M-2.8 24V10H2.8V24Z" fill="url(#md-min)"/>
+<rect x="-4" y="9" width="8" height="1.6" fill="#fff8ec"/>
+<path d="M-2.4 9V2H2.4V9Z" fill="#f3e8d6"/>
+<rect x="-1.3" y="3" width="2.6" height="5" fill="#9ef0b4" opacity=".9"/>
+<circle cx="0" cy="5" r="5" fill="#b6ffc8" opacity=".55" filter="url(#md-glow)"/>
+<path d="M-2.4 2Q-2.4-6 0-9Q2.4-6 2.4 2Z" fill="#2f8a4b"/>
+<path d="M0-9V-13" stroke="#f2cf72" stroke-width=".7"/><circle cx="0" cy="-14" r="1.1" fill="#f6d77d"/>
+<rect x="-1.8" y="28" width="3.6" height="10" fill="#ffe0a0" opacity=".55"/>
+<rect x="-1.8" y="48" width="3.6" height="12" fill="#ffe0a0" opacity=".4"/>
+</g>
+<g id="md-open">
+<path d="M0 0V60" stroke="#e9dfd2" stroke-width="2"/><path d="M-1.6 58H1.6V60H-1.6Z" fill="#b9a596"/>
+<path d="M-38 6Q-20 -3 0-8Q20 -3 38 6Q19 3 0 4Q-19 3-38 6Z" fill="url(#md-umb)"/>
+<path d="M-38 6Q-19 3 0 4Q19 3 38 6Q19 9 0 11Q-19 9-38 6Z" fill="url(#md-under)"/>
+<path d="M-38 6Q-19 9 0 11Q19 9 38 6" fill="none" stroke="#fff" stroke-width=".5" opacity=".8"/>
+<path d="M0 11L-26 7M0 11L26 7M0 11L-12 5M0 11L12 5" stroke="#c9a16b" stroke-width=".5"/>
+<circle cx="0" cy="14" r="6" fill="#ffe3a0" opacity=".6" filter="url(#md-glow)"/>
+<circle cx="0" cy="13" r="1.2" fill="#fff6dc"/>
+</g>
+<g id="md-closed">
+<path d="M0 0V60" stroke="#e9dfd2" stroke-width="1.6"/>
+<path d="M-2.8 30Q-3.4 8 0-4Q3.4 8 2.8 30Z" fill="url(#md-umb)"/>
+<path d="M0-4V30" stroke="#cbbcaa" stroke-width=".4"/>
+</g>
+<g id="md-lamp"><path d="M0 0V18" stroke="#6d5a52" stroke-width=".8"/><circle r="5" fill="#ffcf7a" opacity=".6" filter="url(#md-glow)"/><path d="M-1.4-1.6H1.4L1-.0 1.4 1.6H-1.4L-1 0Z" fill="#fff0c4"/></g>
+</defs>
+
+<rect width="320" height="200" fill="url(#md-sky)"/>
+<rect width="320" height="70" fill="url(#md-stars)" opacity=".75"/>
+<rect width="320" height="200" fill="url(#md-sun)"/>
+<!-- thin crescent -->
+<path d="M190 20A6 6 0 1 0 190 32A7.2 7.2 0 0 1 190 20Z" fill="#fbe8bd"/>
+<circle cx="187" cy="26" r="8" fill="#fbe8bd" opacity=".2" filter="url(#md-glow)"/>
+<!-- soft clouds -->
+<g fill="#f7b88a" opacity=".35" filter="url(#md-glow)">
+<ellipse cx="70" cy="78" rx="40" ry="3"/><ellipse cx="250" cy="72" rx="46" ry="3.5"/><ellipse cx="200" cy="84" rx="30" ry="2"/>
+</g>
+
+<!-- far skyline -->
+<path d="M0 104V94H22V88H40V96H70V100H250V96H280V86H298V92H320V104Z" fill="#8a5d6e" opacity=".55"/>
+
+<!-- minarets (behind roof) -->
+<use href="#md-minaret" x="112" y="40"/>
+<use href="#md-minaret" x="208" y="40"/>
+<use href="#md-minaret" x="70" y="58" transform="translate(0 0)"/>
+<use href="#md-minaret" x="250" y="58"/>
+
+<!-- mosque body -->
+<rect x="0" y="92" width="320" height="34" fill="url(#md-wall)"/>
+<rect x="0" y="92" width="320" height="2" fill="#fff4dc"/>
+<g fill="#d9b98f"><path d="M0 92h320v-1.2l-3-1.8h-6l-3 1.8h-6l-3-1.8h-6l-3 1.8H0z" opacity=".0"/></g>
+<rect x="0" y="94" width="320" height="8" fill="url(#md-win)" opacity=".75"/>
+<rect x="0" y="102" width="320" height="1.4" fill="#fff1d6"/>
+<rect x="0" y="104" width="320" height="22" fill="url(#md-arch)"/>
+<!-- small roof domes -->
+<g fill="url(#md-dome2)">
+<path d="M28 92A7 6 0 0 1 42 92Z"/><path d="M50 92A7 6 0 0 1 64 92Z"/><path d="M256 92A7 6 0 0 1 270 92Z"/><path d="M278 92A7 6 0 0 1 292 92Z"/>
+</g>
+
+<!-- green dome cluster -->
+<ellipse cx="160" cy="76" rx="44" ry="30" fill="#ffe7b0" opacity=".35" filter="url(#md-soft)"/>
+<path d="M176 92V82H200V92Z" fill="#efe0c6"/>
+<path d="M178 82A10 9 0 0 1 198 82Z" fill="url(#md-dome2)"/>
+<rect x="136" y="78" width="48" height="14" fill="#f1e2c8"/>
+<rect x="136" y="78" width="48" height="1.6" fill="#fff6e4"/>
+<g fill="#ffd994"><path d="M141 90V85Q141 82.5 143 82Q145 82.5 145 85V90Z"/><path d="M150 90V85Q150 82.5 152 82Q154 82.5 154 85V90Z"/><path d="M166 90V85Q166 82.5 168 82Q170 82.5 170 85V90Z"/><path d="M175 90V85Q175 82.5 177 82Q179 82.5 179 85V90Z"/></g>
+<rect x="144" y="70" width="32" height="8" fill="#2c7a45"/>
+<rect x="144" y="70" width="32" height="1.4" fill="#5fbf7a"/>
+<g fill="#bff3c8" opacity=".9"><rect x="147" y="73" width="2" height="3"/><rect x="152" y="73" width="2" height="3"/><rect x="157" y="73" width="2" height="3"/><rect x="162" y="73" width="2" height="3"/><rect x="167" y="73" width="2" height="3"/><rect x="172" y="73" width="2" height="3"/></g>
+<path d="M145 70Q145 52 160 47Q175 52 175 70Z" fill="url(#md-dome)"/>
+<path d="M150 66Q151 54 160 50" fill="none" stroke="#c8f5cf" stroke-width="1" opacity=".55"/>
+<path d="M160 47V40" stroke="#e9c97c" stroke-width="1.1"/>
+<circle cx="160" cy="43.5" r="1.3" fill="#f6d77d"/>
+<path d="M161.5 36.8A2.6 2.6 0 1 0 161.5 41.6A3 3 0 0 1 161.5 36.8Z" fill="#f6d77d"/>
+<circle cx="160" cy="40" r="5" fill="#ffe7a0" opacity=".4" filter="url(#md-glow)"/>
+
+<!-- courtyard floor -->
+<rect x="0" y="126" width="320" height="74" fill="url(#md-floor)"/>
+<g stroke="#d7c1ab" stroke-width=".5" opacity=".7">
+<path d="M160 126L40 200M160 126L100 200M160 126L220 200M160 126L280 200M160 126L-60 200M160 126L380 200"/>
+<path d="M0 136H320M0 150H320M0 170H320"/>
+</g>
+<ellipse cx="160" cy="150" rx="150" ry="24" fill="#fff4dd" opacity=".4" filter="url(#md-soft)"/>
+
+<g fill="#ffd894" opacity=".35" filter="url(#md-glow)"><ellipse cx="92" cy="168" rx="12" ry="3"/><ellipse cx="228" cy="168" rx="12" ry="3"/><ellipse cx="140" cy="150" rx="8" ry="2"/><ellipse cx="180" cy="150" rx="8" ry="2"/><ellipse cx="160" cy="140" rx="30" ry="3"/></g>
+<g fill="#8a6a5c" opacity=".25"><ellipse cx="102.4" cy="128.6" rx="12.0" ry="1.6"/><ellipse cx="136.4" cy="128.6" rx="12.0" ry="1.6"/><ellipse cx="188.4" cy="128.6" rx="12.0" ry="1.6"/><ellipse cx="222.4" cy="128.6" rx="12.0" ry="1.6"/><ellipse cx="119.5" cy="129.0" rx="12.6" ry="1.7"/><ellipse cx="205.5" cy="129.0" rx="12.6" ry="1.7"/><ellipse cx="66.5" cy="136.1" rx="22.5" ry="3.0"/><ellipse cx="262.5" cy="136.1" rx="22.5" ry="3.0"/><ellipse cx="128.8" cy="137.2" rx="24.0" ry="3.2"/><ellipse cx="200.8" cy="137.2" rx="24.0" ry="3.2"/><ellipse cx="22.1" cy="149.0" rx="40.5" ry="5.4"/><ellipse cx="314.1" cy="149.0" rx="40.5" ry="5.4"/></g>
+<use href="#md-open" transform="translate(100 104.0) scale(0.4)"/><use href="#md-open" transform="translate(134 104.0) scale(0.4)"/><use href="#md-open" transform="translate(186 104.0) scale(0.4)"/><use href="#md-open" transform="translate(220 104.0) scale(0.4)"/><use href="#md-closed" transform="translate(117 103.2) scale(0.42)"/><use href="#md-closed" transform="translate(203 103.2) scale(0.42)"/>
+<g fill="#fff9ef">
+<g id="md-p"><circle cx="0" cy="-3.2" r=".75"/><path d="M-1 0V-2.4Q0-2.8 1-2.4V0Z"/></g>
+<use href="#md-p" x="112" y="131"/><use href="#md-p" x="116" y="132"/><use href="#md-p" x="176" y="133"/><use href="#md-p" x="200" y="130"/><use href="#md-p" x="146" y="137"/><use href="#md-p" x="226" y="134"/>
+<use href="#md-p" transform="translate(98 160) scale(1.5)"/><use href="#md-p" transform="translate(103 161) scale(1.5)"/><use href="#md-p" transform="translate(214 168) scale(1.6)"/><use href="#md-p" transform="translate(168 150) scale(1.3)"/><use href="#md-p" transform="translate(150 184) scale(2)"/><use href="#md-p" transform="translate(157 185) scale(2)"/>
+</g>
+<g fill="#4c3f4c"><use href="#md-p" x="134" y="134"/><use href="#md-p" x="186" y="139"/><use href="#md-p" transform="translate(222 170) scale(1.6)"/><use href="#md-p" transform="translate(76 175) scale(1.8)"/><use href="#md-p" transform="translate(240 188) scale(2.1)"/><use href="#md-p" transform="translate(130 158) scale(1.4)"/></g>
+<use href="#md-open" transform="translate(62 90.0) scale(0.75)"/><use href="#md-open" transform="translate(258 90.0) scale(0.75)"/><use href="#md-closed" transform="translate(124 88.0) scale(0.8)"/><use href="#md-closed" transform="translate(196 88.0) scale(0.8)"/>
+<use href="#md-lamp" x="92" y="150"/><use href="#md-lamp" x="228" y="150"/><use href="#md-lamp" x="140" y="132"/><use href="#md-lamp" x="180" y="132"/>
+<use href="#md-open" transform="translate(14 66.0) scale(1.35)"/><use href="#md-open" transform="translate(306 66.0) scale(1.35)"/>
+<!-- ground glow -->
+<ellipse cx="160" cy="196" rx="120" ry="12" fill="#f2c98a" opacity=".25" filter="url(#md-soft)"/>
+</svg>

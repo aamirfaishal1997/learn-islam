@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+<defs>
+<linearGradient id="bq-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2252"/><stop offset=".3" stop-color="#3e4580"/><stop offset=".5" stop-color="#8a7aa6"/><stop offset=".62" stop-color="#e0a8a8"/><stop offset=".7" stop-color="#ffd2a6"/></linearGradient>
+<radialGradient id="bq-dawn" cx="0.5" cy="0.62" r="0.55"><stop offset="0" stop-color="#fff0cc" stop-opacity=".85"/><stop offset=".35" stop-color="#ffcaa0" stop-opacity=".35"/><stop offset="1" stop-color="#e8a0a0" stop-opacity="0"/></radialGradient>
+<radialGradient id="bq-dome" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#9be0b0"/><stop offset=".35" stop-color="#3fae6e"/><stop offset=".75" stop-color="#1f7a48"/><stop offset="1" stop-color="#0f4a2c"/></radialGradient>
+<linearGradient id="bq-min" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9bfb4"/><stop offset=".45" stop-color="#fbf6ee"/><stop offset="1" stop-color="#b9ada2"/></linearGradient>
+<linearGradient id="bq-mosque" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e6d4"/><stop offset="1" stop-color="#c9b29a"/></linearGradient>
+<linearGradient id="bq-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf7f0"/><stop offset="1" stop-color="#d8cfc4"/></linearGradient>
+<linearGradient id="bq-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9bfa0"/><stop offset=".4" stop-color="#c8a888"/><stop offset="1" stop-color="#9a7c66"/></linearGradient>
+<linearGradient id="bq-mound" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ecd8bc"/><stop offset="1" stop-color="#b69676"/></linearGradient>
+<filter id="bq-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2"/></filter><filter id="bq-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter><filter id="bq-blur1"><feGaussianBlur stdDeviation=".6"/></filter>
+<pattern id="bq-stars" width="64" height="48" patternUnits="userSpaceOnUse"><circle cx="5" cy="7" r=".45" fill="#fff"/><circle cx="23" cy="19" r=".3" fill="#f3dfb0"/><circle cx="41" cy="4" r=".55" fill="#fff"/><circle cx="57" cy="29" r=".35" fill="#fff"/><circle cx="13" cy="36" r=".3" fill="#cfd6ff"/><circle cx="35" cy="41" r=".4" fill="#fff"/><circle cx="50" cy="14" r=".25" fill="#fff"/></pattern>
+<g id="bq-m"><ellipse cy=".6" rx="6" ry="1.6" fill="#7a5e50" opacity=".3"/><path d="M-5.6 .4Q-4.6-1.8 0-2Q4.6-1.8 5.6 .4Z" fill="url(#bq-mound)"/><path d="M-4-.8Q-1-1.8 2-1.7" stroke="#fff4e0" stroke-width=".4" fill="none" opacity=".6"/><circle cx="-5" cy="0" r=".45" fill="#9a8a80"/><circle cx="5" cy="0" r=".45" fill="#9a8a80"/></g>
+<use id="bq-m0" href="#bq-m" transform="scale(0.42)"/>
+<use id="bq-m1" href="#bq-m" transform="scale(0.6)"/>
+<use id="bq-m2" href="#bq-m" transform="scale(0.82)"/>
+<use id="bq-m3" href="#bq-m" transform="scale(1.08)"/>
+<use id="bq-m4" href="#bq-m" transform="scale(1.4)"/>
+<g id="bq-min1"><rect x="-2.4" y="0" width="4.8" height="50" fill="url(#bq-min)"/><rect x="-3.6" y="12" width="7.2" height="1.8" fill="#fffaf2"/><rect x="-3.4" y="13.8" width="6.8" height=".9" fill="#9a8e84"/><rect x="-3.4" y="28" width="6.8" height="1.8" fill="#fffaf2"/><rect x="-3.2" y="29.8" width="6.4" height=".9" fill="#9a8e84"/><rect x="-1.8" y="2" width="3.6" height="8" fill="#ffe8b8" opacity=".5"/><path d="M-2.4 0L0-9L2.4 0Z" fill="#3a9a62"/><path d="M0-9V-13" stroke="#f2cf72" stroke-width=".7"/><circle cy="-13.4" r="1" fill="#f6d77d"/></g>
+</defs>
+<rect width="320" height="200" fill="url(#bq-sky)"/>
+<rect x="40" width="240" height="70" fill="url(#bq-stars)" opacity=".55"/>
+<g fill="#fff"><circle cx="230" cy="30" r=".8"/></g><circle cx="230" cy="30" r="2" fill="#fff6e0" opacity=".6" filter="url(#bq-glow)"/>
+<path d="M95 30A6 6 0 1 0 95 42A7 7 0 0 1 95 30Z" fill="#f8e6c0" opacity=".75" transform="rotate(-18 93 36)"/>
+<rect width="320" height="200" fill="url(#bq-dawn)"/>
+<g fill="#ffc8b0" opacity=".5" filter="url(#bq-glow)"><ellipse cx="66" cy="78" rx="50" ry="2.6"/><ellipse cx="258" cy="72" rx="48" ry="2.4"/><ellipse cx="190" cy="62" rx="30" ry="1.6"/></g>
+<g fill="#fff0e0" opacity=".55"><ellipse cx="70" cy="77.4" rx="28" ry=".6"/><ellipse cx="254" cy="71.4" rx="26" ry=".6"/></g>
+<!-- distant city haze -->
+<path d="M0 108H34V100H50V104H70V96H86V108H234V98H252V102H270V94H290V104H320V120H0Z" fill="#b68e9e" opacity=".55"/>
+<!-- Masjid an-Nabawi -->
+<ellipse cx="160" cy="96" rx="90" ry="26" fill="#ffe4b8" opacity=".35" filter="url(#bq-soft)"/>
+<rect x="70" y="98" width="180" height="16" fill="url(#bq-mosque)"/>
+<rect x="70" y="97" width="180" height="1.6" fill="#fffaf0"/>
+<g fill="#ffd994" opacity=".85"><rect x="76" y="103" width="2" height="5" rx="1"/><rect x="84" y="103" width="2" height="5" rx="1"/><rect x="92" y="103" width="2" height="5" rx="1"/><rect x="100" y="103" width="2" height="5" rx="1"/><rect x="108" y="103" width="2" height="5" rx="1"/><rect x="116" y="103" width="2" height="5" rx="1"/><rect x="124" y="103" width="2" height="5" rx="1"/><rect x="194" y="103" width="2" height="5" rx="1"/><rect x="202" y="103" width="2" height="5" rx="1"/><rect x="210" y="103" width="2" height="5" rx="1"/><rect x="218" y="103" width="2" height="5" rx="1"/><rect x="226" y="103" width="2" height="5" rx="1"/><rect x="234" y="103" width="2" height="5" rx="1"/><rect x="242" y="103" width="2" height="5" rx="1"/></g>
+<g fill="#c9ccd4"><path d="M100 97.4Q100 93 105 92Q110 93 110 97.4Z"/><path d="M118 97.4Q118 93 123 92Q128 93 128 97.4Z"/><path d="M192 97.4Q192 93 197 92Q202 93 202 97.4Z"/><path d="M210 97.4Q210 93 215 92Q220 93 220 97.4Z"/></g>
+<use href="#bq-min1" transform="translate(84 56) scale(.85)"/>
+<use href="#bq-min1" transform="translate(236 56) scale(.85)"/>
+<use href="#bq-min1" transform="translate(126 48)"/>
+<use href="#bq-min1" transform="translate(194 48)"/>
+<!-- green dome -->
+<rect x="142" y="88" width="36" height="10" fill="#f6ecdc"/><rect x="141" y="87" width="38" height="1.4" fill="#fffaf2"/>
+<rect x="144" y="84.6" width="32" height="2.6" fill="#2f8a56"/>
+<g fill="#ffd994"><rect x="147" y="90.4" width="2" height="5" rx="1"/><rect x="153" y="90.4" width="2" height="5" rx="1"/><rect x="165" y="90.4" width="2" height="5" rx="1"/><rect x="171" y="90.4" width="2" height="5" rx="1"/></g>
+<path d="M145 85Q144 70 160 64Q176 70 175 85Z" fill="url(#bq-dome)"/>
+<path d="M149 81Q149 72 156 67.6" fill="none" stroke="#d8ffe4" stroke-width=".9" opacity=".55"/>
+<path d="M160 64V58" stroke="#e9c97c" stroke-width=".8"/><circle cx="160" cy="59.6" r="1" fill="#f6d77d"/>
+<path d="M161.2 52.4A2.4 2.4 0 1 0 161.2 56.8A2.8 2.8 0 0 1 161.2 52.4Z" fill="#f6d77d"/>
+<circle cx="160" cy="72" r="16" fill="#bfffd4" opacity=".14" filter="url(#bq-glow)"/>
+<!-- palms -->
+<g fill="#4a3a52" opacity=".75"><path d="M40 114Q41 102 44 92H45Q43 102 42 114Z"/><path d="M44.5 92Q36 90 30 96Q37 91 44.5 93ZM44.5 92Q53 88 58 95Q51 90 44.5 93ZM44.5 92Q41 84 34 85Q41 87 44.5 93ZM44.5 92Q50 84 56 86Q50 87 44.5 93Z"/>
+<path d="M280 114Q279 104 276 95H275Q277 104 278 114Z"/><path d="M275.5 95Q284 93 290 99Q283 94 275.5 96ZM275.5 95Q267 91 262 98Q269 93 275.5 96ZM275.5 95Q279 87 286 88Q279 90 275.5 96ZM275.5 95Q270 87 264 89Q270 90 275.5 96Z"/></g>
+<!-- Baqi wall -->
+<rect x="0" y="112" width="320" height="13" fill="url(#bq-wall)"/>
+<rect x="0" y="111" width="320" height="1.6" fill="#ffffff"/>
+<path d="M0 125H320" stroke="#b8aa9c" stroke-width=".8"/>
+<g fill="#e6ddd2"><rect x="38" y="109" width="5" height="16"/><rect x="98" y="109" width="5" height="16"/><rect x="217" y="109" width="5" height="16"/><rect x="277" y="109" width="5" height="16"/></g>
+<g fill="#ffffff"><rect x="37.4" y="108.4" width="6.2" height="1.4"/><rect x="97.4" y="108.4" width="6.2" height="1.4"/><rect x="216.4" y="108.4" width="6.2" height="1.4"/><rect x="276.4" y="108.4" width="6.2" height="1.4"/></g>
+<rect x="0" y="113" width="320" height="10" fill="#ffd8b0" opacity=".18"/>
+<!-- gate -->
+<rect x="145" y="104" width="30" height="21" fill="#fbf7f0"/>
+<rect x="144" y="103" width="32" height="1.6" fill="#ffffff"/>
+<path d="M144 103L160 98.6L176 103Z" fill="#f2ebe2"/>
+<path d="M151 125V113Q151 107.4 160 106.4Q169 107.4 169 113V125Z" fill="#3e5a4e"/>
+<path d="M151 113Q151 107.4 160 106.4Q169 107.4 169 113" fill="none" stroke="#c9a85a" stroke-width=".7"/>
+<path d="M160 107V125" stroke="#2a4038" stroke-width=".5"/>
+<g stroke="#5c7a6c" stroke-width=".3"><path d="M152 116H168M152 119H168M152 122H168"/></g>
+<rect x="142.6" y="102" width="2.4" height="23" fill="#ece4d8"/><rect x="175" y="102" width="2.4" height="23" fill="#ece4d8"/>
+<!-- ground -->
+<rect x="0" y="125" width="320" height="75" fill="url(#bq-ground)"/>
+<ellipse cx="160" cy="132" rx="170" ry="8" fill="#ffe0bc" opacity=".45" filter="url(#bq-soft)"/>
+<path d="M146 200L154 125H166L174 200Z" fill="#e8d6bc" opacity=".5"/>
+<path d="M154 125L146 200M166 125L174 200" stroke="#c4aa8c" stroke-width=".5" opacity=".7"/>
+<use href="#bq-m0" x="3" y="131"/><use href="#bq-m0" x="14" y="130"/><use href="#bq-m0" x="22" y="130"/><use href="#bq-m0" x="35" y="130"/><use href="#bq-m0" x="45" y="130"/><use href="#bq-m0" x="53" y="131"/><use href="#bq-m0" x="65" y="129"/><use href="#bq-m0" x="72" y="129"/><use href="#bq-m0" x="79" y="129"/><use href="#bq-m0" x="91" y="131"/><use href="#bq-m0" x="104" y="130"/><use href="#bq-m0" x="116" y="130"/><use href="#bq-m0" x="134" y="131"/><use href="#bq-m0" x="183" y="130"/><use href="#bq-m0" x="196" y="131"/><use href="#bq-m0" x="209" y="129"/><use href="#bq-m0" x="226" y="131"/><use href="#bq-m0" x="235" y="130"/><use href="#bq-m0" x="250" y="129"/><use href="#bq-m0" x="262" y="131"/><use href="#bq-m0" x="268" y="129"/><use href="#bq-m0" x="277" y="129"/><use href="#bq-m0" x="288" y="129"/><use href="#bq-m0" x="300" y="130"/><use href="#bq-m0" x="310" y="129"/><use href="#bq-m0" x="321" y="131"/><use href="#bq-m0" x="10" y="131"/><use href="#bq-m0" x="32" y="131"/><use href="#bq-m0" x="51" y="131"/><use href="#bq-m0" x="71" y="131"/><use href="#bq-m0" x="80" y="132"/><use href="#bq-m0" x="94" y="131"/><use href="#bq-m0" x="111" y="132"/><use href="#bq-m0" x="127" y="131"/><use href="#bq-m0" x="138" y="133"/><use href="#bq-m0" x="199" y="133"/><use href="#bq-m0" x="220" y="131"/><use href="#bq-m0" x="229" y="133"/><use href="#bq-m0" x="244" y="131"/><use href="#bq-m0" x="263" y="131"/><use href="#bq-m0" x="275" y="131"/><use href="#bq-m0" x="286" y="133"/><use href="#bq-m0" x="302" y="133"/><use href="#bq-m0" x="313" y="131"/><use href="#bq-m0" x="-4" y="134"/><use href="#bq-m0" x="16" y="134"/><use href="#bq-m0" x="45" y="135"/><use href="#bq-m0" x="66" y="134"/><use href="#bq-m0" x="76" y="136"/><use href="#bq-m0" x="102" y="133"/><use href="#bq-m0" x="122" y="136"/><use href="#bq-m0" x="200" y="136"/><use href="#bq-m0" x="223" y="136"/><use href="#bq-m0" x="247" y="135"/><use href="#bq-m0" x="275" y="135"/><use href="#bq-m0" x="298" y="135"/><use href="#bq-m0" x="318" y="135"/><use href="#bq-m1" x="-1" y="141"/><use href="#bq-m1" x="29" y="138"/><use href="#bq-m1" x="56" y="139"/><use href="#bq-m1" x="84" y="140"/><use href="#bq-m1" x="101" y="139"/><use href="#bq-m1" x="120" y="139"/><use href="#bq-m1" x="193" y="138"/><use href="#bq-m1" x="220" y="137"/><use href="#bq-m1" x="253" y="139"/><use href="#bq-m1" x="282" y="140"/><use href="#bq-m1" x="300" y="140"/><use href="#bq-m1" x="20" y="144"/><use href="#bq-m1" x="42" y="144"/><use href="#bq-m1" x="80" y="145"/><use href="#bq-m1" x="115" y="142"/><use href="#bq-m1" x="185" y="144"/><use href="#bq-m1" x="212" y="145"/><use href="#bq-m1" x="251" y="142"/><use href="#bq-m1" x="270" y="141"/><use href="#bq-m1" x="300" y="143"/><use href="#bq-m2" x="-5" y="149"/><use href="#bq-m2" x="18" y="148"/><use href="#bq-m2" x="37" y="150"/><use href="#bq-m2" x="69" y="150"/><use href="#bq-m2" x="110" y="150"/><use href="#bq-m2" x="132" y="147"/><use href="#bq-m2" x="217" y="148"/><use href="#bq-m2" x="247" y="149"/><use href="#bq-m2" x="281" y="148"/><use href="#bq-m2" x="320" y="147"/><use href="#bq-m2" x="20" y="155"/><use href="#bq-m2" x="62" y="154"/><use href="#bq-m2" x="99" y="157"/><use href="#bq-m2" x="217" y="156"/><use href="#bq-m2" x="263" y="156"/><use href="#bq-m2" x="292" y="158"/><use href="#bq-m3" x="18" y="160"/><use href="#bq-m3" x="70" y="160"/><use href="#bq-m3" x="95" y="162"/><use href="#bq-m3" x="207" y="158"/><use href="#bq-m3" x="253" y="160"/><use href="#bq-m3" x="301" y="159"/><use href="#bq-m3" x="27" y="170"/><use href="#bq-m3" x="84" y="172"/><use href="#bq-m3" x="113" y="169"/><use href="#bq-m3" x="202" y="169"/><use href="#bq-m3" x="256" y="167"/><use href="#bq-m3" x="297" y="172"/><use href="#bq-m4" x="36" y="176"/><use href="#bq-m4" x="83" y="176"/><use href="#bq-m4" x="215" y="176"/><use href="#bq-m4" x="257" y="176"/><use href="#bq-m4" x="304" y="172"/><use href="#bq-m4" x="18" y="188"/><use href="#bq-m4" x="58" y="180"/><use href="#bq-m4" x="108" y="187"/><use href="#bq-m4" x="200" y="185"/><use href="#bq-m4" x="268" y="186"/><use href="#bq-m4" x="300" y="181"/><use href="#bq-m4" x="12" y="193"/><use href="#bq-m4" x="52" y="188"/><use href="#bq-m4" x="106" y="189"/><use href="#bq-m4" x="215" y="191"/><use href="#bq-m4" x="271" y="189"/>
+<ellipse cx="160" cy="214" rx="200" ry="24" fill="#4a3440" opacity=".35" filter="url(#bq-soft)"/>
+</svg>

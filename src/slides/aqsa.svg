@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+<defs>
+<linearGradient id="aq-sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1b1a4c"/><stop offset=".28" stop-color="#4b2e66"/><stop offset=".48" stop-color="#b4546a"/><stop offset=".62" stop-color="#f08a55"/><stop offset=".72" stop-color="#ffc46e"/>
+</linearGradient>
+<radialGradient id="aq-sun" cx=".5" cy=".6" r=".5">
+<stop offset="0" stop-color="#fff0b8" stop-opacity=".95"/><stop offset=".3" stop-color="#ffb86a" stop-opacity=".45"/><stop offset="1" stop-color="#ff9a5a" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="aq-gold" cx=".38" cy=".32" r=".75">
+<stop offset="0" stop-color="#fff6c9"/><stop offset=".25" stop-color="#f4d06a"/><stop offset=".6" stop-color="#d09a2c"/><stop offset="1" stop-color="#7d5214"/>
+</radialGradient>
+<linearGradient id="aq-tileF" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3f6fb0"/><stop offset="1" stop-color="#22457e"/>
+</linearGradient>
+<linearGradient id="aq-tileL" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#1b335c"/><stop offset="1" stop-color="#2c548f"/>
+</linearGradient>
+<linearGradient id="aq-tileR" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#2f5d9c"/><stop offset="1" stop-color="#4a7fbf"/>
+</linearGradient>
+<linearGradient id="aq-stone" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f1d3a2"/><stop offset=".5" stop-color="#d8b07c"/><stop offset="1" stop-color="#9c7650"/>
+</linearGradient>
+<linearGradient id="aq-plaza" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e9c08a"/><stop offset="1" stop-color="#8f6a4e"/>
+</linearGradient>
+<linearGradient id="aq-wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#d79a6a"/><stop offset="1" stop-color="#9a6650"/>
+</linearGradient>
+<linearGradient id="aq-cyp" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#0f2a22"/><stop offset=".6" stop-color="#2b4a32"/><stop offset="1" stop-color="#1a3328"/>
+</linearGradient>
+<radialGradient id="aq-olive" cx=".4" cy=".3" r=".8">
+<stop offset="0" stop-color="#9aa86a"/><stop offset=".6" stop-color="#56683e"/><stop offset="1" stop-color="#2c3a26"/>
+</radialGradient>
+<filter id="aq-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.4"/></filter>
+<filter id="aq-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+<pattern id="aq-tiles" width="5" height="5" patternUnits="userSpaceOnUse">
+<path d="M2.5 0.4L4.6 2.5L2.5 4.6L0.4 2.5Z" fill="none" stroke="#a9d2f2" stroke-width=".35" opacity=".6"/><circle cx="2.5" cy="2.5" r=".55" fill="#f3e2a6" opacity=".7"/>
+</pattern>
+<pattern id="aq-band" width="4" height="3" patternUnits="userSpaceOnUse">
+<rect width="4" height="3" fill="#f3e6c8"/><circle cx="2" cy="1.5" r=".8" fill="#2c5a9a"/>
+</pattern>
+<pattern id="aq-paving" width="14" height="6" patternUnits="userSpaceOnUse">
+<path d="M0 .3H14M7 .3V6" stroke="#b08a62" stroke-width=".4" opacity=".55"/>
+</pattern>
+<g id="aq-win"><path d="M-2.2 8V2.4Q-2.2-.8 0-1.6Q2.2-.8 2.2 2.4V8Z" fill="#f4e3b8"/><path d="M-1.4 8V2.8Q-1.4.4 0-.4Q1.4.4 1.4 2.8V8Z" fill="#203a68"/><path d="M0-.4V8M-1.4 3.6H1.4" stroke="#e7c97c" stroke-width=".3"/></g>
+<g id="aq-cypress"><path d="M0-46Q4-30 5-12Q5.4 0 0 2Q-5.4 0-5-12Q-4-30 0-46Z" fill="url(#aq-cyp)"/><path d="M1-40Q3.5-26 3.6-10" fill="none" stroke="#5b7a4a" stroke-width=".6" opacity=".6"/><rect x="-.6" y="1" width="1.2" height="4" fill="#3a2a1e"/></g>
+<g id="aq-olivetree"><path d="M-1 0Q-2-6 0-10L1-10Q1.6-6 1.4 0Z" fill="#4a3624"/><ellipse cx="0" cy="-14" rx="12" ry="8" fill="url(#aq-olive)"/><ellipse cx="-6" cy="-11" rx="7" ry="5" fill="url(#aq-olive)"/><ellipse cx="6" cy="-12" rx="7" ry="5.5" fill="url(#aq-olive)"/><g fill="#c7cfa0" opacity=".45"><circle cx="-4" cy="-17" r="1"/><circle cx="2" cy="-19" r=".8"/><circle cx="7" cy="-15" r=".9"/><circle cx="-8" cy="-12" r=".7"/></g></g>
+</defs>
+
+<rect width="320" height="200" fill="url(#aq-sky)"/>
+<g fill="#fff" opacity=".7"><circle cx="110" cy="14" r=".5"/><circle cx="200" cy="10" r=".6"/><circle cx="150" cy="22" r=".35"/><circle cx="232" cy="28" r=".4"/><circle cx="86" cy="32" r=".4"/><circle cx="176" cy="6" r=".4"/></g>
+<rect width="320" height="200" fill="url(#aq-sun)"/>
+<circle cx="236" cy="104" r="11" fill="#fff4c8" filter="url(#aq-glow)"/>
+<circle cx="236" cy="104" r="26" fill="#ffd27a" opacity=".45" filter="url(#aq-soft)"/>
+<g fill="#ffb27a" opacity=".55" filter="url(#aq-glow)"><ellipse cx="60" cy="62" rx="44" ry="3.2"/><ellipse cx="262" cy="70" rx="50" ry="3"/><ellipse cx="210" cy="50" rx="30" ry="2"/><ellipse cx="96" cy="80" rx="30" ry="2.2"/></g>
+
+<!-- distant hills and city -->
+<path d="M0 108Q40 96 90 102T190 98T320 104V120H0Z" fill="#8c5a72" opacity=".6"/>
+<g fill="#9b6070" opacity=".75"><rect x="20" y="100" width="10" height="12"/><rect x="34" y="104" width="8" height="8"/><path d="M48 112V102A5 5 0 0 1 58 102V112Z"/><rect x="262" y="100" width="12" height="12"/><rect x="280" y="104" width="9" height="8"/><path d="M296 112V98H299V93H301V98H304V112Z"/></g>
+<!-- city walls with crenellations -->
+<path d="M0 120V112H320V120Z" fill="url(#aq-wall)"/>
+<path d="M0 112V110H3V112H6V110H9V112H12V110H15V112H18V110H21V112H24V110H27V112H30V110H33V112H36V110H39V112H42V110H45V112H48V110H51V112H54V110H57V112H60V110H63V112H66V110H69V112H72V110H75V112H78V110H81V112H84V110H87V112H90V110H93V112H96V110H99V112Z" fill="#c78a62"/>
+<path d="M221 112V110H224V112H227V110H230V112H233V110H236V112H239V110H242V112H245V110H248V112H251V110H254V112H257V110H260V112H263V110H266V112H269V110H272V112H275V110H278V112H281V110H284V112H287V110H290V112H293V110H296V112H299V110H302V112H305V110H308V112H311V110H314V112H317V110H320V112Z" fill="#c78a62"/>
+<rect x="74" y="104" width="12" height="16" fill="#b97c5c"/><path d="M74 104V102H77V104H80V102H83V104H86V102" fill="none" stroke="#b97c5c" stroke-width="1"/>
+<rect x="236" y="104" width="12" height="16" fill="#b97c5c"/>
+<path d="M0 116H320" stroke="#8a5a46" stroke-width=".4" opacity=".5"/>
+
+<!-- platform -->
+<path d="M30 148L50 126H270L290 148Z" fill="url(#aq-stone)"/>
+<path d="M50 126H270" stroke="#fbe2b6" stroke-width="1"/>
+
+<!-- glow behind dome -->
+<ellipse cx="160" cy="80" rx="64" ry="50" fill="#ffe2a0" opacity=".35" filter="url(#aq-soft)"/>
+
+<!-- Dome of the Rock: octagon faces -->
+<path d="M108 102L128 98V140L108 136Z" fill="url(#aq-tileL)"/>
+<path d="M192 98L212 102V136L192 140Z" fill="url(#aq-tileR)"/>
+<path d="M128 98H192V140H128Z" fill="url(#aq-tileF)"/>
+<path d="M108 102L128 98V140L108 136ZM128 98H192V140H128ZM192 98L212 102V136L192 140Z" fill="url(#aq-tiles)"/>
+<!-- lower marble dado -->
+<path d="M108 126L128 128V140L108 136Z" fill="#c9b89a"/>
+<path d="M128 128H192V140H128Z" fill="#eee2c8"/>
+<path d="M192 128L212 126V136L192 140Z" fill="#f6ead0"/>
+<g stroke="#b9a582" stroke-width=".35"><path d="M136 128V140M144 128V140M152 128V140M160 128V140M168 128V140M176 128V140M184 128V140"/></g>
+<!-- windows front -->
+<use href="#aq-win" x="135" y="108"/><use href="#aq-win" x="145" y="108"/><use href="#aq-win" x="155" y="108"/><use href="#aq-win" x="165" y="108"/><use href="#aq-win" x="175" y="108"/><use href="#aq-win" x="185" y="108"/>
+<!-- door portal front -->
+<rect x="153" y="118" width="14" height="22" fill="#e9dcc0"/><path d="M155 140V125Q155 120 160 119Q165 120 165 125V140Z" fill="#4a3424"/><path d="M155 125Q155 120 160 119Q165 120 165 125" fill="none" stroke="#e9c97c" stroke-width=".6"/>
+<rect x="152" y="117" width="16" height="1.4" fill="#c9a227"/>
+<!-- side windows, foreshortened -->
+<use href="#aq-win" transform="translate(113 109) scale(.55 1)"/><use href="#aq-win" transform="translate(122 108) scale(.55 1)"/>
+<use href="#aq-win" transform="translate(198 108) scale(.55 1)"/><use href="#aq-win" transform="translate(207 109) scale(.55 1)"/>
+<!-- inscription band (abstract pattern, no text) -->
+<path d="M108 102L128 98H192L212 102V97L192 93H128L108 97Z" fill="url(#aq-band)"/>
+<path d="M108 97L128 93H192L212 97" fill="none" stroke="#e9c97c" stroke-width=".8"/>
+<!-- parapet -->
+<path d="M110 97L128 92H192L210 97L192 90H128Z" fill="#d8c7a0"/>
+<!-- drum -->
+<path d="M134 92V74H186V92Z" fill="url(#aq-tileF)"/>
+<path d="M134 74H186V92H134Z" fill="url(#aq-tiles)"/>
+<path d="M134 74V92H142V74Z" fill="#16294d" opacity=".5"/><path d="M178 74V92H186V74Z" fill="#7aa6d8" opacity=".25"/>
+<g><use href="#aq-win" transform="translate(146 79) scale(.8 .75)"/><use href="#aq-win" transform="translate(154 79) scale(.8 .75)"/><use href="#aq-win" transform="translate(162 79) scale(.8 .75)"/><use href="#aq-win" transform="translate(170 79) scale(.8 .75)"/><use href="#aq-win" transform="translate(139 79) scale(.5 .75)"/><use href="#aq-win" transform="translate(180 79) scale(.5 .75)"/></g>
+<rect x="133" y="72" width="54" height="2.4" fill="url(#aq-band)"/>
+<rect x="132" y="71.5" width="56" height="1" fill="#e9c97c"/>
+<!-- golden dome -->
+<path d="M132 72Q131 48 148 39Q157 34 160 30Q163 34 172 39Q189 48 188 72Z" fill="url(#aq-gold)"/>
+<path d="M138 68Q137 50 152 41" fill="none" stroke="#fff6d0" stroke-width="1.2" opacity=".55"/>
+<g stroke="#a8741e" stroke-width=".35" opacity=".5" fill="none"><path d="M160 30Q150 46 146 72M160 30Q170 46 174 72M160 30V72M160 30Q140 44 136 72M160 30Q180 44 184 72"/></g>
+<ellipse cx="160" cy="50" rx="34" ry="26" fill="#fff0a8" opacity=".18" filter="url(#aq-glow)"/>
+<path d="M160 30V22" stroke="#e8c870" stroke-width="1"/><circle cx="160" cy="25" r="1.3" fill="#f6d77d"/>
+<path d="M161.8 15.6A3 3 0 1 0 161.8 21.2A3.6 3.6 0 0 1 161.8 15.6Z" fill="#f6d77d"/>
+
+<!-- qanatir arcade at the steps -->
+<path d="M100.2 148V139A6 6 0 0 1 112.2 139V148M112.2 139A6 6 0 0 1 124.2 139V148" fill="none" stroke="#efdcb6" stroke-width="2.2"/><rect x="98.5" y="130.4" width="27.4" height="2.6" fill="#efdcb6"/><path d="M100.2 133V139M112.2 133V139M124.2 133V139" stroke="#efdcb6" stroke-width="2.2"/><g fill="#efdcb6"><path d="M100.2 133H112.2V136.4A6 6 0 0 0 100.2 136.4Z" opacity=".0"/></g><path d="M194.2 148V139A6 6 0 0 1 206.2 139V148M206.2 139A6 6 0 0 1 218.2 139V148" fill="none" stroke="#efdcb6" stroke-width="2.2"/><rect x="192.5" y="130.4" width="27.4" height="2.6" fill="#efdcb6"/><path d="M194.2 133V139M206.2 133V139M218.2 133V139" stroke="#efdcb6" stroke-width="2.2"/><g fill="#efdcb6"><path d="M194.2 133H206.2V136.4A6 6 0 0 0 194.2 136.4Z" opacity=".0"/></g>
+<!-- steps -->
+<path d="M30 148H290L298 154H22Z" fill="#c9a274"/><path d="M22 154H298L306 160H14Z" fill="#b48e64"/>
+<path d="M30 148H290M22 154H298" stroke="#f6dcb0" stroke-width=".6"/>
+
+<!-- plaza -->
+<path d="M0 160H320V200H0Z" fill="url(#aq-plaza)"/>
+<path d="M0 160H320V200H0Z" fill="url(#aq-paving)"/>
+<ellipse cx="200" cy="170" rx="120" ry="14" fill="#ffd08a" opacity=".3" filter="url(#aq-soft)"/>
+
+<!-- trees -->
+<use href="#aq-cypress" transform="translate(84 126) scale(.8)"/>
+<use href="#aq-cypress" transform="translate(94 128) scale(.65)"/>
+<use href="#aq-cypress" transform="translate(226 126) scale(.8)"/>
+<use href="#aq-cypress" transform="translate(236 128) scale(.62)"/>
+<use href="#aq-cypress" transform="translate(64 128) scale(.55)"/>
+<use href="#aq-cypress" transform="translate(256 128) scale(.55)"/>
+<use href="#aq-olivetree" transform="translate(46 166) scale(1.25)"/>
+<use href="#aq-olivetree" transform="translate(274 168) scale(1.35)"/>
+<use href="#aq-olivetree" transform="translate(20 178) scale(1.6)"/>
+<use href="#aq-olivetree" transform="translate(302 182) scale(1.7)"/>
+<use href="#aq-olivetree" transform="translate(110 164) scale(.75)"/>
+<use href="#aq-olivetree" transform="translate(212 164) scale(.7)"/>
+<!-- tiny visitors -->
+<g fill="#3d2a2e"><g id="aq-p"><circle cy="-3.4" r=".8"/><path d="M-1.1 0V-2.6Q0-3 1.1-2.6V0Z"/></g><use href="#aq-p" x="146" y="168"/><use href="#aq-p" x="178" y="172"/><use href="#aq-p" x="181" y="172.4"/><use href="#aq-p" transform="translate(132 184) scale(1.4)"/><use href="#aq-p" transform="translate(196 188) scale(1.5)"/></g>
+<g fill="#fff3e0"><use href="#aq-p" x="150" y="168.6"/><use href="#aq-p" transform="translate(200 188.4) scale(1.5)"/></g>
+</svg>
