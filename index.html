@@ -86,7 +86,7 @@ h2.pt{font-size:22px;color:var(--main);margin:6px 0 10px;line-height:1.2}
 </style>
 <header><div class="hrow">
   <div id="langsw" role="group" aria-label="Language"><button id="backbtn" type="button" hidden>&#8249; Back</button><button id="homebtn" type="button" data-go="home" aria-label="Home"><svg viewBox="10 10 80 72" aria-hidden="true"><g fill="currentColor"><path d="M50 14 a5.2 5.2 0 1 0 4.2 8.2 a4.2 4.2 0 1 1 -4.2 -8.2z"/><rect x="49" y="24" width="2" height="6"/><path d="M30 58 Q30 32 50 30 Q70 32 70 58 Z"/><rect x="27" y="58" width="46" height="16" rx="1"/><rect x="17" y="40" width="6" height="34" rx="1"/><path d="M16 40 L20 30 L24 40 Z"/><rect x="77" y="40" width="6" height="34" rx="1"/><path d="M76 40 L80 30 L84 40 Z"/><rect x="14" y="74" width="72" height="4" rx="1"/></g><path d="M45 74 V65 a5 5 0 0 1 10 0 V74 Z" fill="#0a0d2a"/></svg></button><button id="refbtn" type="button" aria-label="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M20 3.5v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="sp"></span><span class="lsl">Language<br>زبان · اللغة</span><button data-lang="en">English</button><button data-lang="ur">اردو</button><button data-lang="ar">العربية</button></div>
-  <div class="toprow"><h1>Learn Islam <small>Quran · Hadith · in simple English</small></h1><span id="readers" hidden></span></div>
+  <div class="toprow"><h1>Learn Islam <small>Quran · Hadith · in simple English</small></h1><span class="topr"><button id="instbtn" type="button" data-install="1" hidden>📲 Install</button><span id="readers" hidden></span></span></div>
   <form id="sform" role="search"><input id="q" type="search" placeholder="Looking for something? Start typing..." autocomplete="off" enterkeyhint="search" aria-label="Search everything"><button type="submit">Search</button></form>
   <nav id="tabs"><button data-t="quran">Quran</button><button data-t="hadith">Hadith</button><button data-t="stories">Stories</button><button data-t="duas">Duas</button><button data-t="umrah">Umrah</button><button data-t="places">Places</button><button data-t="timeline">Timeline</button><button data-t="words">Words</button><button data-t="about">About</button></nav>
   <div id="pbar" hidden><button id="pnext" type="button"></button><div id="ppanel" hidden></div></div>
@@ -327,6 +327,7 @@ input,textarea{-webkit-user-select:text;user-select:text;-webkit-touch-callout:d
 .instmodal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;z-index:9999;padding:16px}
 .instbox{background:#101634;border:1px solid rgba(212,175,55,.5);border-radius:14px;padding:18px 18px 14px;max-width:380px;width:100%;color:#f2ecdc}
 .instbox h3{margin:0 0 10px;color:#e2bd5a}.instbox ol{margin:0 0 14px;padding-inline-start:22px;line-height:1.7}.instok{display:block;margin-inline-start:auto;background:#e2bd5a;color:#1a1305;border:0;border-radius:10px;padding:8px 22px;font-weight:700;cursor:pointer}
+.topr{display:flex;gap:6px;align-items:center;flex:none}#instbtn{font-size:12px;font-weight:700;border:0;border-radius:999px;padding:4px 10px;background:#e2bd5a;color:#1a1305;cursor:pointer;white-space:nowrap}
 #readers{flex:none;font-size:12px;color:var(--gold,#d4af37);border:1px solid rgba(212,175,55,.45);border-radius:999px;padding:3px 9px;white-space:nowrap;background:rgba(212,175,55,.08)}
 #langsw{display:flex;gap:6px;align-items:center;justify-content:flex-end;font-size:12px;color:var(--muted);margin:0 0 4px}
 #langsw span{font-family:Amiri,serif;font-size:13px}
@@ -829,7 +830,7 @@ function showReaders(){ const el = document.getElementById("readers"); if (!el |
     if (!counted) { try { localStorage.setItem("li_counted", "1"); } catch(e) {} }
     READERS = v; showReaders(); }).catch(() => {}); })();
 function applyLang(){
-  showReaders();
+  showReaders(); showInstBtn();
   swapST();
   const d = HDR[lang];
   document.documentElement.lang = lang; document.documentElement.dir = UR() ? "rtl" : "ltr";
@@ -1541,8 +1542,10 @@ const IS_STANDALONE = () => matchMedia("(display-mode: standalone)").matches || 
 const IS_IOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 let installEvt = null;
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; });
-addEventListener("appinstalled", () => { installEvt = null; const c = document.querySelector(".instcard"); if (c) c.remove(); });
+addEventListener("appinstalled", () => { installEvt = null; const c = document.querySelector(".instcard"); if (c) c.remove(); showInstBtn(); });
 if (CAN_INSTALL_HERE && "serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+function showInstBtn(){ const b = document.getElementById("instbtn"); if (!b) return;
+  b.hidden = !CAN_INSTALL_HERE || IS_STANDALONE(); b.textContent = "📲 " + L3("Install", "انسٹال", "تثبيت"); }
 function installCard(){
   if (!CAN_INSTALL_HERE || IS_STANDALONE()) return "";
   return `<button class="cont instcard" type="button" data-install="1"><span>📲</span><div><b>${L3("Install the app","ایپ انسٹال کریں","ثبّت التطبيق")}</b><small>${L3("Free. Opens like a normal app and works offline. Android and iPhone.","مفت۔ عام ایپ کی طرح کھلتی ہے اور انٹرنیٹ کے بغیر بھی چلتی ہے۔ اینڈرائیڈ اور آئی فون۔","مجاني. يفتح كتطبيق عادي ويعمل دون إنترنت. أندرويد وآيفون.")}</small></div></button>`;
@@ -1572,6 +1575,7 @@ function renderHome(){
     <div class="dots">${SLIDES.map((_, i) => `<span class="${i?"":"on"}"></span>`).join("")}</div></div>
     <div class="bism">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
     <p class="hsub">${T("Learn Islam from the Quran, the Sunnah and true history, in simple words.","قرآن، سنت اور سچی تاریخ سے اسلام سیکھیں، آسان الفاظ میں۔")}</p>`;
+  h += installCard();
   const cont = [];
   if (q){ const su = Q.surahs[q.n-1]; cont.push(`<a class="cont" href="#" data-go="quran-${q.n}" data-verse="${q.v}"><span>📖</span><div><b>${T("Continue the Quran","قرآن جاری رکھیں")}</b><small>${UR() ? `سورۃ ${su.ar} · آیت ${q.v}` : `${esc(su.name)} · verse ${q.v}`}</small></div></a>`); }
   if (s) cont.push(`<a class="cont" href="#" data-resume="${esc(s.h)}" data-y="${s.y}"><span>📜</span><div><b>${T("Continue the story","کہانی جاری رکھیں")}</b><small>${esc(T(s.l, s.lu))}</small></div></a>`);
@@ -1581,7 +1585,6 @@ function renderHome(){
   h += list.length ? `<div class="bmlist">${list.slice(0, 30).map(b => `<div class="bmi"><a href="#" data-go="${esc(b.h)}" ${b.v?`data-verse="${b.v}"`:""}>${esc(T(b.l, b.lu))}</a><button data-bmh="${esc(b.h)}" data-bmv="${b.v||0}" data-bml="${esc(b.l)}" data-bmlu="${esc(b.lu)}" class="x" aria-label="Remove">✕</button></div>`).join("")}</div>`
     : `<p class="muted">${T("Tap 🔖 Save on any Quran passage, hadith or story to keep it here.","کسی بھی آیت، حدیث یا کہانی پر 🔖 محفوظ کریں دبائیں، وہ یہاں آ جائے گی۔")}</p>`;
   const tiles = [["quran-"+store.get("surah",1),"📖",T("Quran","قرآن")],["hadith","📚",T("Hadith","حدیث")],["stories","📜",T("Stories","کہانیاں")],["duas","🤲",T("Duas","دعائیں")],["umrah","🕋",T("Umrah","عمرہ")],["places","🗺️",T("Places","مقامات")]];
-  h += installCard();
   h += `<h3 class="hh3">${T("Explore","دیکھیں")}</h3><div class="tiles">${tiles.map(([g,i,l]) => `<button data-go="${g}"><span>${i}</span>${l}</button>`).join("")}</div>
     <p class="muted" style="text-align:center;margin-top:14px">${T("Pictures are illustrations of the holy places.","تصاویر مقدس مقامات کی مصوری ہیں۔")}</p>`;
   view.innerHTML = h; scrollTo(0, 0);
