@@ -29,7 +29,7 @@ async def main():
     ctx = await b.new_context(viewport={'width':390,'height':844}, is_mobile=True, user_agent='Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1')
     pg = await ctx.new_page(); await pg.goto(U); await pg.wait_for_timeout(2500)
     for lg in ('en','ur','ar'):
-      await pg.click(f'#langsw [data-lang="{lg}"]'); await pg.wait_for_timeout(300); await pg.goto(U); await pg.wait_for_timeout(800)
+      await pg.click('#menubtn'); await pg.click(f'#langsw [data-lang="{lg}"]'); await pg.wait_for_timeout(300); await pg.goto(U); await pg.wait_for_timeout(800)
       await pg.click('.instcard'); await pg.wait_for_timeout(300)
       print('iphone', lg, (await pg.inner_text('.instbox'))[:140].replace('\n',' | '))
       await pg.screenshot(path=f'/tmp/inst_{lg}.png'); await pg.click('.instok')
