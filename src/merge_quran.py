@@ -10,6 +10,14 @@ for n in sorted(set(x[0] for x in m.SEC)):
     sur['secs'] = [{"a": a, "b": b, "h": h, "en": p, "notes": [[k, m.NOTES[f"{n}:{k}"]] for k in range(a, b+1) if f"{n}:{k}" in m.NOTES]} for (_, a, b, h, p) in secs]
     sur['simple'] = True
     if n in m.INTRO: sur['t'], sur['about'] = m.INTRO[n]
+# re-apply verified fixes (Dec 2026 verse-by-verse check) so they are never overwritten
+try:
+    FX = json.load(open('/home/claude/app/quran_fixes.json'))
+    for s in q['surahs']:
+        for sec in s['secs']:
+            k = f"{s['n']}-{sec['a']}"
+            if k in FX: sec['en'] = FX[k]
+except FileNotFoundError: pass
 json.dump(q, open('/home/claude/app/data/quran.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 ss = [s for s in q['surahs'] if s['simple']]
 print('merged', sys.argv[1], '-> simple surahs:', len(ss), 'remaining:', [s['n'] for s in q['surahs'] if not s['simple']])
