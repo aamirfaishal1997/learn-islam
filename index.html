@@ -1695,7 +1695,7 @@ let slideT = null;
 /* ---------- install as an app (GitHub version only) ---------- */
 const L3 = (e, u, a) => AR() ? a : UR() ? u : e;
 const CAN_INSTALL_HERE = /github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
-const IS_STANDALONE = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const IS_STANDALONE = () => CAN_INSTALL_HERE && (matchMedia("(display-mode: standalone)").matches || navigator.standalone === true);
 const IS_IOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 let installEvt = null;
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; });
