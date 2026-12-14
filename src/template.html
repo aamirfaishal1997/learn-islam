@@ -561,6 +561,7 @@ header #langsw .mrow #refbtn{color:#e9c97c;border:1px solid #c9a227}
 #view .dstep,#view .card,#view .hc,#view .part,#view .src,#view .aod,#view .wc,#view .cont,#view .hjviz{background-color:rgba(10,15,34,.86)}
 #view button,#view .lab,#view .g,.instbox,.shbox,#toast{text-shadow:none}
 header h1,header h1 *{text-shadow:none}
+.instlang{display:flex;gap:6px;justify-content:center;margin:0 0 12px}.instlang button{flex:1;padding:7px 4px;border-radius:16px;border:1px solid rgba(226,189,90,.5);background:none;color:#f2ecdc;font:inherit;font-size:14px;cursor:pointer}.instlang button.on{background:#e2bd5a;color:#1a1305;font-weight:700}
 </style>
 <script>
 const TOPICS_AND_WORDS = true;
@@ -1467,8 +1468,10 @@ function installHelp(){
   const away = !CAN_INSTALL_HERE, goUrl = "https://aamirfaishal1997.github.io/learn-islam/?lang=" + lang + location.hash;
   if (away) steps.unshift(L3("This page opens inside Claude, which cannot install apps. First tap the gold button below to open the app's own page, then:", "یہ صفحہ Claude کے اندر کھلا ہے، جو ایپ انسٹال نہیں کر سکتا۔ پہلے نیچے سنہری بٹن دبا کر ایپ کا اپنا صفحہ کھولیں، پھر:", "هذه الصفحة مفتوحة داخل Claude ولا يمكن تثبيت التطبيق منها. اضغط أولًا الزر الذهبي بالأسفل لفتح صفحة التطبيق، ثم:"));
   const d = document.createElement("div"); d.className = "instmodal"; d.setAttribute("role", "dialog");
-  d.innerHTML = `<div class="instbox" dir="${UR() ? "rtl" : "ltr"}"><h3>📲 ${L3("Install Learn Islam","Learn Islam انسٹال کریں","ثبّت تطبيق تعلّم الإسلام")}</h3><ol>${steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>${away ? `<a class="instgo" href="${goUrl}" target="_blank" rel="noopener">${L3("Open the app page","ایپ کا صفحہ کھولیں","افتح صفحة التطبيق")} ↗</a>` : ""}<button type="button" class="instok">${L3("OK","ٹھیک ہے","حسنًا")}</button></div>`;
-  d.addEventListener("click", e => { if (e.target === d || e.target.closest(".instok")) d.remove(); });
+  d.innerHTML = `<div class="instbox" dir="${UR() ? "rtl" : "ltr"}"><div class="instlang">${[["en","English"],["ur","اردو"],["ar","العربية"]].map(([k,t]) => `<button type="button" data-il="${k}" class="${lang===k?"on":""}">${t}</button>`).join("")}</div><h3>📲 ${L3("Install Learn Islam","Learn Islam انسٹال کریں","ثبّت تطبيق تعلّم الإسلام")}</h3><ol>${steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>${away ? `<a class="instgo" href="${goUrl}" target="_blank" rel="noopener">${L3("Open the app page","ایپ کا صفحہ کھولیں","افتح صفحة التطبيق")} ↗</a>` : ""}<button type="button" class="instok">${L3("OK","ٹھیک ہے","حسنًا")}</button></div>`;
+  d.addEventListener("click", e => { const il = e.target.closest("[data-il]");
+    if (il){ lang = il.dataset.il; store.set("lang", lang); applyLang(); updBack(); if (typeof updPrayer === "function") updPrayer(); setHH(); if (Q) route(); d.remove(); installHelp(); return; }
+    if (e.target === d || e.target.closest(".instok")) d.remove(); });
   document.body.appendChild(d);
 }
 document.addEventListener("click", e => { if (!e.target.closest("[data-install]")) return;
