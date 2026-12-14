@@ -38,6 +38,7 @@ Stories: edit English in the story source files, Urdu in urdu_*.py, Arabic in ar
 - Add a dated line to src/PROGRESS.md.
 
 ## Hard rules (never break)
+- QURAN MEANING (Aamir, 14 Dec 2026): never add or change any Quran translation/meaning without checking it verse by verse against the Arabic, Tafsir al-Muyassar and a trusted translation. Every verse a..b must be present, in order, nothing added. Arabic, Urdu (Junagarhi) and tafsir text must stay letter-identical to the published editions. No archaic English (Lo, thee, thou, ye, hath) anywhere users read.
 - Quran and hadith only from Ahl al-Sunnah wal-Jama'ah sources already in the app. Never invent or paraphrase a verse or hadith as if exact. Arabic quotes: Quran in ﴿ ﴾ must match data/quran.json; hadith in « » must match data/h/*-ar.json.
 - Any new religious content (story, dua, fact) needs a source (Quran ref, hadith book+number with grade, or named history book). If unsure, do not add it.
 - Urdu mode shows no English; Arabic mode shows no English or Urdu. Every new UI text needs all three languages.
