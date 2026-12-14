@@ -520,6 +520,7 @@ header #langsw .mrow #refbtn{color:#e9c97c;border:1px solid #c9a227}
 .aod p{margin:8px 0 0;line-height:1.6}.aod p.ur{font-family:Amiri,serif;direction:rtl;text-align:right;font-size:19px}.aod .ref{font-size:13px;color:var(--accent);margin-top:6px;text-align:center}
 .wrow{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px;max-width:100%;-webkit-overflow-scrolling:touch}
 .wc{flex:0 0 72%;max-width:260px;scroll-snap-align:start;text-align:start;border:1px solid var(--line);border-radius:14px;padding:14px;background:rgba(255,255,255,.04);color:inherit;font:inherit;cursor:pointer;min-height:118px}
+.newb{display:inline-block;vertical-align:2px;background:var(--accent);color:#1b1404;font-size:12px;font-weight:800;line-height:1.5;letter-spacing:.03em;border-radius:8px;padding:0 7px;margin-inline-end:6px}
 .wc b{display:block;font-size:16px;line-height:1.4}.wc small{display:block;margin-top:8px;color:var(--accent);font-size:12px}.wc.rd{opacity:.7}
 .shapp{display:block;margin:16px auto 0;max-width:640px;width:100%;padding:12px;border-radius:12px;border:1px dashed var(--accent);background:none;color:var(--accent);font:inherit;font-weight:700;cursor:pointer}
 .endsh{margin-top:16px}
@@ -1120,11 +1121,11 @@ function renderCat(cat){
   if (UR()){
     const list = ST.items.filter(x=>x.cat===cat && x.ur);
     view.innerHTML = `<div class="crumb"><a data-go="stories">کہانیاں</a> › ${esc(catName(c))}</div><h2 class="pt">${esc(catName(c))}</h2>` +
-      (list.length ? `<div class="cards">${list.map(x => `<button class="card" data-go="s-${x.id}"><b>${esc(x.ur.title)}</b><small>${esc(x.ur.tag)}</small></button>`).join("")}</div>` : SOON_X);
+      (list.length ? `<div class="cards">${list.map(x => `<button class="card" data-go="s-${x.id}"><b>${newB(x)}${esc(x.ur.title)}</b><small>${esc(x.ur.tag)}</small></button>`).join("")}</div>` : SOON_X);
     scrollTo(0,0); return;
   }
   let h = `<div class="crumb"><a data-go="stories">Stories</a> › ${esc(c[1])}</div><h2 class="pt">${esc(c[1])}</h2><div class="cards">`;
-  ST.items.filter(x=>x.cat===cat).forEach(x => h += `<button class="card" data-go="s-${x.id}"><b>${esc(x.title)}</b><small>${esc(x.tag)}${x.era&&x.era!==x.tag?" · "+esc(x.era):""}</small></button>`);
+  ST.items.filter(x=>x.cat===cat).forEach(x => h += `<button class="card" data-go="s-${x.id}"><b>${newB(x)}${esc(x.title)}</b><small>${esc(x.tag)}${x.era&&x.era!==x.tag?" · "+esc(x.era):""}</small></button>`);
   view.innerHTML = h + `</div>`; scrollTo(0,0);
 }
 function hname(b){ const x = BOOKS.find(y=>y.id===b); return x ? x.name.replace(/^Sahih al /,"Bukhari ").replace("Bukhari Bukhari","Bukhari") : b; }
@@ -1174,7 +1175,7 @@ function renderPlaces(){
   if (UR()){
     const list = ST.items.filter(x=>x.cat==="places" && x.ur);
     view.innerHTML = `<div class="crumb">مقامات</div><h2 class="pt">اسلامی تاریخ کے مقامات</h2>` +
-      (list.length ? `<div class="cards">${list.map(x => `<button class="card" data-go="s-${x.id}"><b>${esc(x.ur.title)}</b><small>${esc(x.ur.tag)}</small></button>`).join("")}</div>` : SOON_X);
+      (list.length ? `<div class="cards">${list.map(x => `<button class="card" data-go="s-${x.id}"><b>${newB(x)}${esc(x.ur.title)}</b><small>${esc(x.ur.tag)}</small></button>`).join("")}</div>` : SOON_X);
     scrollTo(0,0); return;
   }
   let h = `<div class="crumb">Places</div><h2 class="pt">Places in Islamic history</h2>
@@ -1786,6 +1787,8 @@ const modEn = t => String(t||"").replace(/\bLo!\s*/g,"").replace(/\bthou art\b/g
 const verseEn = (n, v) => AOD_EN[n + ":" + v] || modEn(Q.surahs[n-1].p[v-1]);
 const wonders = () => ST ? ST.items.filter(x => x.cat === "wonders" && (!UR() || x.ur)) : [];
 const hook = e => UR() ? e.ur.tag : e.tag, ttl = e => UR() ? e.ur.title : e.title;
+const isNew = e => { if (!e || !e.added) return false; const t = Date.parse(e.added + "T00:00:00"); return t > 0 && Date.now() - t < 3 * 864e5; };
+const newB = e => isNew(e) ? `<span class="newb">${L3("NEW", "نئی", "جديد")}</span>` : "";
 const readSet = () => new Set(store.get("li_read", []));
 let DYK_I = null;
 function dayKey(d){ d = d || new Date(); return d.getFullYear() + "-" + (d.getMonth()+1) + "-" + d.getDate(); }
@@ -1800,9 +1803,14 @@ function hookHome(){
   h += `<div class="streak">🔥 ${L3(`Day ${n} in a row`, `مسلسل ${n} دن`, `${n} يوم متتالٍ`)}<small>${L3("Open the app every day to keep it going", "روز ایپ کھولیں تاکہ سلسلہ جاری رہے", "افتح التطبيق كل يوم ليستمر")}</small></div>`;
   const W = wonders();
   if (W.length){
-    if (DYK_I == null){ DYK_I = (store.get("li_dyk", -1) + 1) % W.length; store.set("li_dyk", DYK_I); }
+    if (DYK_I == null){
+      const today = dayKey(), rd0 = readSet(), firstToday = store.get("li_dyk_day", "") !== today;
+      const fresh = firstToday ? W.filter(x => isNew(x) && !rd0.has(x.id)).sort((a, b) => a.added < b.added ? 1 : a.added > b.added ? -1 : 0)[0] : null;
+      store.set("li_dyk_day", today);
+      if (fresh) DYK_I = W.indexOf(fresh); else { DYK_I = (store.get("li_dyk", -1) + 1) % W.length; store.set("li_dyk", DYK_I); }
+    }
     const e = W[DYK_I % W.length];
-    h += `<button class="dyk" data-go="s-${e.id}"><span class="dl">💡 ${L3("Did you know?", "کیا آپ جانتے ہیں؟", "هل تعلم؟")}</span><b>${esc(hook(e))}</b><span class="dr">${esc(ttl(e))} · ${L3("Read the true story", "سچی کہانی پڑھیں", "اقرأ القصة الحقيقية")} ›</span></button>`;
+    h += `<button class="dyk" data-go="s-${e.id}"><span class="dl">💡 ${L3("Did you know?", "کیا آپ جانتے ہیں؟", "هل تعلم؟")}</span><b>${newB(e)}${esc(hook(e))}</b><span class="dr">${esc(ttl(e))} · ${L3("Read the true story", "سچی کہانی پڑھیں", "اقرأ القصة الحقيقية")} ›</span></button>`;
   }
   const d = new Date(), idx = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5) % AOD.length;
   const [sn, vn] = AOD[idx].split(":").map(Number), s = Q.surahs[sn-1];
@@ -1813,7 +1821,7 @@ function hookHome(){
   if (W.length){
     const rd = readSet();
     h += `<h3 class="hh3">😮 ${L3("Stories you won't believe are true", "ایسی سچی کہانیاں جن پر یقین نہ آئے", "قصص حقيقية لن تصدّقها")}</h3>
-      <div class="wrow">${W.map(e => `<button class="wc${rd.has(e.id) ? " rd" : ""}" data-go="s-${e.id}"><b>${esc(hook(e))}</b><small>${esc(ttl(e))}${rd.has(e.id) ? " ✓" : ""}</small></button>`).join("")}</div>`;
+      <div class="wrow">${[...W.filter(isNew), ...W.filter(x => !isNew(x))].map(e => `<button class="wc${rd.has(e.id) ? " rd" : ""}" data-go="s-${e.id}"><b>${newB(e)}${esc(hook(e))}</b><small>${esc(ttl(e))}${rd.has(e.id) ? " ✓" : ""}</small></button>`).join("")}</div>`;
   }
   h += `<button class="shapp" data-sh="app">📤 ${L3("Share this free app with family and friends", "یہ مفت ایپ گھر والوں اور دوستوں کو بھیجیں", "شارك هذا التطبيق المجاني مع أهلك وأصدقائك")}</button>`;
   return h;

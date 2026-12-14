@@ -131,4 +131,16 @@ add("hurairamother","wonders","Abu Hurayrah's mother","أم أبي هريرة","
  ("H","One more prayer","He asked the Prophet ﷺ to pray that the believers love him and his mother. The Prophet ﷺ prayed for it. Abu Hurayrah said: no believer hears of me or sees me except that he loves me."),
 ], h=[("muslim","6396")])
 
-WONDER_ORDER = ["killer100","kingboy","cave3","jurayj","wooddebt","trunk","moonsplit","dogwater","cat","ashesman","threetest","lamp","thumamah","kab","umsulaym","hurairamother"]
+add("cloudgarden","wonders","The cloud that knew his name","سقي حديقة فلان","A voice in a cloud called out one man's name.","Told by the Prophet ﷺ",[
+ ("H","A voice in the sky","A man was walking alone in open desert land. From inside a cloud above him he heard a voice say: \"Water the garden of so-and-so.\" The voice named a man."),
+ ("H","Follow the water","The cloud moved off to one side and emptied all its water onto a patch of rocky black ground. One of the small water channels there took in all of that water, and the man followed it to see where it went."),
+ ("H","The man with the spade","At the end of the channel he found a man standing in his garden, turning the water toward his plants with a spade. He asked him: \"Servant of Allah, what is your name?\" The man gave his name. It was the very name he had heard from the cloud."),
+ ("H","Why do you ask?","The gardener said: \"Servant of Allah, why do you ask my name?\" He said: \"I heard a voice in the cloud that this water came from, saying: water the garden of so-and-so, and it said your name. What do you do with this garden?\""),
+ ("H","The twist","The gardener said: \"Since you ask: I look at everything this garden gives. I give one third of it in charity, I and my family eat one third, and I put one third back into the garden.\" (Muslim 7473)"),
+ ("H","What we learn","He was not famous and not a king, yet the rain was sent to his garden by name. His secret was simple and fair: a share for the poor, a share for his family, and a share to keep the garden alive. When we share what Allah gives us, Allah takes care of it."),
+], h=[("muslim","7473")])
+
+WONDER_ORDER = ["killer100","kingboy","cave3","jurayj","wooddebt","trunk","moonsplit","dogwater","cat","ashesman","threetest","lamp","thumamah","kab","umsulaym","hurairamother","cloudgarden"]
+
+# Date each story was added (shows a NEW badge for 3 days; "Did you know?" prefers the newest on the first visit of the day).
+ADDED = {"cloudgarden": "2026-12-14"}

@@ -42,7 +42,9 @@ for e in P:
 assert not bad
 CATS = json.load(open('/home/claude/app/data/stories.json'))['cats']
 if CATS[0][0] != 'wonders': CATS.insert(0, ['wonders', "Stories you won't believe are true", 'True stories from sahih hadith, with a twist'])
-from stories_wonders import WONDER_ORDER
+from stories_wonders import WONDER_ORDER, ADDED
+for e in P:
+    if e['id'] in ADDED: e['added'] = ADDED[e['id']]
 P.sort(key=lambda e: (WONDER_ORDER.index(e['id']) if e['id'] in WONDER_ORDER else 999))
 REMOVED = {'delhi'}  # removed on request (Dec 6)
 P = [e for e in P if e['id'] not in REMOVED]
