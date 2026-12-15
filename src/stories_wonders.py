@@ -140,7 +140,17 @@ add("cloudgarden","wonders","The cloud that knew his name","سقي حديقة ف
  ("H","What we learn","He was not famous and not a king, yet the rain was sent to his garden by name. His secret was simple and fair: a share for the poor, a share for his family, and a share to keep the garden alive. When we share what Allah gives us, Allah takes care of it."),
 ], h=[("muslim","7473")])
 
-WONDER_ORDER = ["killer100","kingboy","cave3","jurayj","wooddebt","trunk","moonsplit","dogwater","cat","ashesman","threetest","lamp","thumamah","kab","umsulaym","hurairamother","cloudgarden"]
+add("halfdate","wonders","Half a date","شقّ التمرة","A hungry mother had one date left for herself. What she did with it won her Paradise.","In the house of Aisha, may Allah be pleased with her",[
+ ("H","A poor mother at the door","A poor woman came to the house of Aisha, the wife of the Prophet ﷺ. She was carrying her two little daughters. Aisha gave her three dates."),
+ ("H","One each","The mother gave one date to each of her daughters. Then she lifted the third date to her own mouth to eat it."),
+ ("H","Two little hands","Before she could eat it, her two daughters asked her for that date too."),
+ ("H","The choice","She split the date she was about to eat into two halves and gave one half to each girl. The date she wanted for herself went to them. Aisha was amazed by what she did, and she told the Prophet ﷺ about it."),
+ ("H","The twist","The Prophet ﷺ said: \"Allah has made Paradise certain for her because of it,\" or he said: \"He has freed her from the Fire because of it.\" (Muslim 6694)"),
+ ("H","It happened again","Aisha also told of another poor woman who came with her two daughters when she had only one date in the house. The mother shared that one date between her daughters and ate none of it. The Prophet ﷺ said: \"Whoever is tested with daughters and treats them well, they will be a shield for that person from the Fire.\" (Muslim 6693)"),
+ ("H","What we learn","Half a date looks like nothing. But a mother who gave her children what she wanted for herself was promised Paradise. Never think a small kindness is too small, and treat daughters well: they are a way to Paradise, not a burden."),
+], h=[("muslim","6694"),("muslim","6693")])
+
+WONDER_ORDER = ["killer100","kingboy","cave3","jurayj","wooddebt","trunk","moonsplit","dogwater","cat","ashesman","threetest","lamp","thumamah","kab","umsulaym","hurairamother","cloudgarden","halfdate"]
 
 # Date each story was added (shows a NEW badge for 3 days; "Did you know?" prefers the newest on the first visit of the day).
-ADDED = {"cloudgarden": "2026-12-14"}
+ADDED = {"cloudgarden": "2026-12-14", "halfdate": "2026-12-15"}
