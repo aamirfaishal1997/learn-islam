@@ -150,7 +150,16 @@ add("halfdate","wonders","Half a date","شقّ التمرة","A hungry mother ha
  ("H","What we learn","Half a date looks like nothing. But a mother who gave her children what she wanted for herself was promised Paradise. Never think a small kindness is too small, and treat daughters well: they are a way to Paradise, not a burden."),
 ], h=[("muslim","6694"),("muslim","6693")])
 
-WONDER_ORDER = ["killer100","kingboy","cave3","jurayj","wooddebt","trunk","moonsplit","dogwater","cat","ashesman","threetest","lamp","thumamah","kab","umsulaym","hurairamother","cloudgarden","halfdate"]
+add("angelroad","wonders","The angel on the road","ملك على الطريق","A stranger stopped him on the road and asked one question. Then he said who had sent him.","Told by the Prophet ﷺ",[
+ ("H","A visit to a brother","A man set out to visit a brother of his who lived in another town."),
+ ("H","Someone waiting on the road","Allah placed an angel on his road to wait for him. When the man reached him, the angel asked: \"Where are you going?\" He said: \"I am going to a brother of mine in this town.\""),
+ ("H","One question","The angel asked: \"Have you done him some favour, and you are going to him to look after it?\" The man said: \"No. It is only that I love him for the sake of Allah, the Mighty and Majestic.\""),
+ ("H","The twist","The angel said: \"Then I am a messenger from Allah to you, to tell you that Allah loves you just as you have loved him for His sake.\" (Muslim 6549)"),
+ ("H","Shade on that Day","The Prophet ﷺ also said that on the Day of Resurrection Allah will say: \"Where are those who loved one another for My glory? Today I will shade them in My shade, on a day when there is no shade but Mine.\" (Muslim 6548)"),
+ ("H","What we learn","He was not going for money, for a deal, or to collect a favour. He went only because he loved his brother for Allah. That simple visit was so dear to Allah that He sent an angel to tell him: Allah loves you. Visit people for Allah's sake, with no other reason, and keep your love for them pure."),
+], h=[("muslim","6549"),("muslim","6548")])
+
+WONDER_ORDER = ["killer100","kingboy","cave3","jurayj","wooddebt","trunk","moonsplit","dogwater","cat","ashesman","threetest","lamp","thumamah","kab","umsulaym","hurairamother","cloudgarden","halfdate","angelroad"]
 
 # Date each story was added (shows a NEW badge for 3 days; "Did you know?" prefers the newest on the first visit of the day).
-ADDED = {"cloudgarden": "2026-12-14", "halfdate": "2026-12-15"}
+ADDED = {"cloudgarden": "2026-12-14", "halfdate": "2026-12-15", "angelroad": "2026-12-16"}
