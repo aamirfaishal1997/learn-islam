@@ -159,7 +159,15 @@ add("angelroad","wonders","The angel on the road","ملك على الطريق","
  ("H","What we learn","He was not going for money, for a deal, or to collect a favour. He went only because he loved his brother for Allah. That simple visit was so dear to Allah that He sent an angel to tell him: Allah loves you. Visit people for Allah's sake, with no other reason, and keep your love for them pure."),
 ], h=[("muslim","6549"),("muslim","6548")])
 
-WONDER_ORDER = ["killer100","kingboy","cave3","jurayj","wooddebt","trunk","moonsplit","dogwater","cat","ashesman","threetest","lamp","thumamah","kab","umsulaym","hurairamother","cloudgarden","halfdate","angelroad"]
+add("thornbranch","wonders","The thorny branch","غصن الشوك","He did not give a fortune or pray all night. He moved one branch off a road, and it took him to Paradise.","Told by the Prophet ﷺ",[
+ ("H","A branch on the road","A man was walking along a road. Lying on the road was a branch of a tree, full of thorns."),
+ ("H","One promise","He said: \"By Allah, I will move this away from the Muslims, so that it does not hurt them.\" (Muslim 6670)"),
+ ("H","The twist","He moved it out of the way. The Prophet ﷺ said: \"Allah thanked him for it and forgave him.\" (Bukhari 2472, Muslim 6669) In another narration he said: \"And he was admitted to Paradise.\" (Muslim 6670)"),
+ ("H","Seen in Paradise","The Prophet ﷺ also said: \"I saw a man moving about in Paradise because of a tree he cut down from the middle of the road, which used to hurt people.\" (Muslim 6671)"),
+ ("H","What we learn","It took him a moment and cost him nothing. But he did it to save people from harm, and Allah thanked him, forgave him and entered him into Paradise. When you see a stone, a nail, broken glass or a branch in people's way, move it. No good deed is too small for Allah."),
+], h=[("bukhari","2472"),("muslim","6669"),("muslim","6670"),("muslim","6671")])
+
+WONDER_ORDER = ["killer100","kingboy","cave3","jurayj","wooddebt","trunk","moonsplit","dogwater","cat","ashesman","threetest","lamp","thumamah","kab","umsulaym","hurairamother","cloudgarden","halfdate","angelroad","thornbranch"]
 
 # Date each story was added (shows a NEW badge for 3 days; "Did you know?" prefers the newest on the first visit of the day).
-ADDED = {"cloudgarden": "2026-12-14", "halfdate": "2026-12-15", "angelroad": "2026-12-16"}
+ADDED = {"cloudgarden": "2026-12-14", "halfdate": "2026-12-15", "angelroad": "2026-12-16", "thornbranch": "2026-12-17"}
