@@ -22,6 +22,7 @@ async def main():
         b = await p.chromium.launch()
         for lang in ["en","ur","ar"]:
             ctx = await b.new_context(viewport={"width":390,"height":844}, is_mobile=True, timezone_id="Asia/Riyadh")
+            await ctx.route("**/countapi.mileshilliard.com/**", lambda r: r.fulfill(status=200, body='{"value":"5"}', headers={"content-type":"application/json","access-control-allow-origin":"*"}))  # counter is blocked in the test sandbox
             pg = await ctx.new_page(); errs = []
             pg.on("pageerror", lambda e: errs.append(str(e))); pg.on("console", lambda m: m.type=="error" and errs.append("console: "+m.text))
             await pg.goto("http://localhost:8765/index.html#home"); await pg.wait_for_timeout(2500)

@@ -977,16 +977,33 @@ function swapST(){ if (!ST) return; ST.items.forEach(e => { if (!("_ur" in e)) e
 /* readers counter: each browser counted once, on GitHub Pages and anywhere the service is reachable; hidden if it fails */
 let READERS = null;
 function showReaders(){ const el = document.getElementById("readers"); if (!el || READERS == null) return;
-  const n = READERS.toLocaleString(AR() ? "ar-EG" : "en-US");
-  el.textContent = AR() ? "👁 " + n + " قارئ" : UR() ? "👁 " + READERS.toLocaleString("en-US") + " قارئین" : "👁 " + n + " readers";
-  el.title = AR() ? "عدد القرّاء" : UR() ? "پڑھنے والوں کی تعداد" : "People who have opened this app"; el.hidden = false; }
-(function(){ const KEY = "aamirfaishal-learn-islam-readers", base = "https://countapi.mileshilliard.com/api/v1/";
-  let counted = false; try { counted = localStorage.getItem("li_counted") === "1"; } catch(e) {}
-  const ctl = new AbortController(); setTimeout(() => ctl.abort(), 6000);
-  fetch(base + (counted ? "get/" : "hit/") + KEY, {signal: ctl.signal}).then(r => r.ok ? r.json() : null).then(j => {
-    const v = j && parseInt(j.value, 10); if (!v || v < 1) return;
-    if (!counted) { try { localStorage.setItem("li_counted", "1"); } catch(e) {} }
-    READERS = v; showReaders(); }).catch(() => {}); })();
+  const f = x => x.toLocaleString(AR() ? "ar-EG" : "en-US"), on = LIVE == null ? null : Math.max(1, LIVE);
+  el.textContent = "👁 " + f(READERS) + (on == null ? "" : " · 🟢 " + f(on));
+  el.title = L3(`${READERS} views (every time the app is opened)` + (on == null ? "" : ` · ${on} reading now`),
+    `${READERS} بار کھولا گیا` + (on == null ? "" : ` · ابھی ${on} پڑھ رہے ہیں`),
+    `فُتح ${READERS} مرة` + (on == null ? "" : ` · ${on} يقرؤون الآن`));
+  el.setAttribute("aria-label", el.title); el.hidden = false; }
+let LIVE = null;
+(function(){ const base = "https://countapi.mileshilliard.com/api/v1/", VIEWS = "aamirfaishal-learn-islam-readers", LP = "aamirfaishal-li-live-";
+  const get = (u, ms) => { const c = new AbortController(); setTimeout(() => c.abort(), ms || 6000); return fetch(u, {signal: c.signal, cache: "no-store"}).then(r => r.ok ? r.json() : (r.status === 404 ? {value: 0} : null)).catch(() => null); };
+  const num = j => j ? (parseInt(j.value, 10) || 0) : null;
+  /* every opening of the app counts as one view */
+  get(base + "hit/" + VIEWS).then(j => { const v = num(j); if (v) { READERS = v; showReaders(); } });
+  /* live readers: each open, visible app checks in once per minute; "now" = people seen in the last full minute or this one */
+  let lastBeat = -1; try { lastBeat = +sessionStorage.getItem("li_beat") || -1; } catch(e){}
+  const minute = () => Math.floor(Date.now() / 60000);
+  async function beat(){
+    if (document.hidden) return;
+    const m = minute();
+    if (m !== lastBeat){ lastBeat = m; try { sessionStorage.setItem("li_beat", m); } catch(e){} await get(base + "hit/" + LP + m); }
+    const [a, b, vw] = await Promise.all([get(base + "get/" + LP + m), get(base + "get/" + LP + (m - 1)), READERS == null ? null : get(base + "get/" + VIEWS)]);
+    const nv = num(vw); if (nv && nv > (READERS || 0)) READERS = nv;
+    if (a == null && b == null) return;
+    LIVE = Math.max(num(a) || 0, num(b) || 0); showReaders();
+  }
+  beat(); setInterval(beat, 30000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) beat(); });
+})();
 function applyLang(){
   showReaders(); showInstBtn();
   swapST();
