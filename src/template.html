@@ -27,7 +27,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Learn Islam">
-<style>@font-face{font-family:Amiri;font-style:normal;font-weight:400 700;font-display:block;src:url(data:font/woff2;base64,__FONT__) format("woff2")}</style>
+<style>@font-face{font-family:QHafs;font-display:swap;src:url(fonts/kfgqpc-hafs.woff2) format("woff2")}@font-face{font-family:ArSch;font-weight:400;font-display:swap;src:url(fonts/scheherazade-new.woff2) format("woff2")}@font-face{font-family:ArSch;font-weight:700;font-display:swap;src:url(fonts/scheherazade-new-700.woff2) format("woff2")}@font-face{font-family:Amiri;font-style:normal;font-weight:400 700;font-display:block;src:url(data:font/woff2;base64,__FONT__) format("woff2")}</style>
 <style>
 :root{color-scheme:light;--ink:#1f2a2a;--muted:#5d6b6a;--main:#2F4F4F;--soft:#E8EFEE;--line:#d3dcdb;--paper:#fbfaf6;
   --card:#fff;--accent:#8a6d3b;--ar-size:30px}
@@ -38,7 +38,7 @@ button,select,input{font:inherit;color:var(--ink)}
 button{border:1px solid #9A9A9A;background:#fff;border-radius:6px;padding:8px 11px;cursor:pointer;min-height:38px}
 button.on{background:var(--main);color:#fff;border-color:var(--main)}
 button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.ar,.arx{font-family:Amiri,serif;direction:rtl}
+.ar,.arx{font-family:ArSch,Amiri,serif;direction:rtl}
 </style>
 <style>
 /* Tawaf and Sa'i counter */
@@ -60,7 +60,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .tc-dir{text-align:center;margin:16px 0 4px;min-height:66px}
 .tc-big{font-size:23px;font-weight:700;line-height:1.2;color:#f3dfb0}
 .tc-big.tc-ok{color:#9be3b4}
-.tc-ar{font-family:Amiri,serif;color:var(--main);font-size:21px;line-height:1.4}
+.tc-ar{font-family:ArSch,Amiri,serif;color:var(--main);font-size:21px;line-height:1.4}
 .tc-hint{font-size:15px;color:var(--muted);line-height:1.4;margin-top:2px}
 .tc-cue{display:inline-block;margin-top:8px;padding:4px 12px;border-radius:99px;border:1px solid #c9a227;background:rgba(58,44,16,.6);color:#f3dfb0;font-size:14px}
 .tc-track{position:relative;margin:12px 6px 0;height:54px}
@@ -242,7 +242,7 @@ dl.gl dt{font-weight:700;margin-top:12px;color:var(--main)}dl.gl dd{margin:2px 0
 .card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px;cursor:pointer;text-align:left;min-height:auto;display:block;width:100%}
 .card b{display:block;color:var(--main);font-size:17px}.card small{display:block;color:var(--muted);font-size:13.5px;margin-top:3px;line-height:1.4}
 .card .n{float:right;font-size:12px;color:var(--muted)}
-.ent .arn{font-family:Amiri,serif;font-size:30px;color:var(--main);line-height:1.3}
+.ent .arn{font-family:ArSch,Amiri,serif;font-size:30px;color:var(--main);line-height:1.3}
 .ent .tag{font-size:15px;color:var(--muted);margin:0 0 4px}
 .part{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:10px 0}
 .part h4{margin:0 0 4px;font-size:16px;color:var(--ink)}
@@ -389,8 +389,8 @@ input,textarea{-webkit-user-select:text;user-select:text;-webkit-touch-callout:d
 @media (max-width:600px){.ur{padding:2px 12px 8px;line-height:1.85}.lis{padding:0 12px 10px}}
 </style>
 <style>
-.armode .part .par{margin-top:6px;font-family:Amiri,serif;direction:rtl;text-align:right}.armode .par h4{font-family:Amiri,serif;font-size:18px;margin:0 0 4px}.armode .par p{font-size:19px;line-height:1.9;color:#f2ecdc}
-.armode .arp{font-family:Amiri,serif;font-size:19px;line-height:1.9;text-align:right}
+.armode .part .par{margin-top:6px;font-family:ArSch,Amiri,serif;direction:rtl;text-align:right}.armode .par h4{font-family:ArSch,Amiri,serif;font-size:18px;margin:0 0 4px}.armode .par p{font-size:19px;line-height:1.9;color:#f2ecdc}
+.armode .arp{font-family:ArSch,Amiri,serif;font-size:19px;line-height:1.9;text-align:right}
 .pur{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-family:Amiri,serif;direction:rtl;text-align:right}
 .pur h4{font-family:Amiri,serif;font-size:18px;margin:0 0 4px}
 .pur p{font-size:19px;line-height:1.9;color:#f2ecdc}
@@ -427,7 +427,7 @@ input,textarea{-webkit-user-select:text;user-select:text;-webkit-touch-callout:d
 <style>
 .dstep{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px;margin:12px 0}
 .dstep h3{margin:0 0 8px;font-size:17px;color:var(--main)}
-.duar{font-family:Amiri,serif;direction:rtl;text-align:right;font-size:var(--ar-size,26px);line-height:1.9;margin:6px 0 10px;color:#fff8e6}
+.duar{font-family:ArSch,Amiri,serif;direction:rtl;text-align:right;font-size:var(--ar-size,26px);line-height:1.9;margin:6px 0 10px;color:#fff8e6}
 .dmean{margin:6px 0;font-size:15.5px}
 .dur{font-family:Amiri,serif;direction:rtl;text-align:right;font-size:18px;line-height:1.9;color:#f2ecdc;margin:6px 0}
 .dwhen{margin:6px 0 4px}
@@ -488,7 +488,7 @@ html[dir=rtl] #backbtn{margin-right:0;margin-left:auto}
 .gate .dots{display:none}
 .sarr{position:absolute;top:44%;z-index:3;width:34px;height:34px;min-height:34px;padding:0;border-radius:50%;background:rgba(10,12,35,.55);border:1px solid rgba(233,201,124,.6);color:#f3dfb0;font-size:22px;line-height:30px}
 .sarr.prev{left:8px}.sarr.next{right:8px}.dots span.on{background:#e9c97c}
-.bism{font-family:Amiri,serif;text-align:center;font-size:26px;color:#f3dfb0;margin:12px 0 2px}
+.bism{font-family:ArSch,Amiri,serif;text-align:center;font-size:26px;color:#f3dfb0;margin:12px 0 2px}
 .hsub{text-align:center;color:var(--muted);margin:0 0 6px}
 .hh3{margin:18px 0 8px;font-size:17px;color:var(--main)}
 .conts{display:grid;gap:8px}.cont{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);text-decoration:none;color:inherit}
@@ -522,7 +522,7 @@ html[dir=rtl] #backbtn{margin-right:0;margin-left:auto}
 </style>
 <style>
 .tfb{margin-top:6px}
-.tf{font-family:Amiri,serif;direction:rtl;text-align:right;font-size:19px;line-height:2;color:#efe3c4;padding:8px 10px;border-radius:8px;background:rgba(233,201,124,.06);border-right:3px solid rgba(233,201,124,.5)}
+.tf{font-family:ArSch,Amiri,serif;direction:rtl;text-align:right;font-size:19px;line-height:2;color:#efe3c4;padding:8px 10px;border-radius:8px;background:rgba(233,201,124,.06);border-right:3px solid rgba(233,201,124,.5)}
 .tf .num{color:#e9c97c;font-size:.85em}
 .notf .tfb{display:none}
 @media(max-width:600px){.tf{font-size:17.5px;line-height:1.95}}
@@ -562,8 +562,8 @@ html[dir=rtl] #fback{left:auto;right:14px}
 .armode .ur,.armode .urlbl,.armode .hur,.armode .pur,.armode .urhead,.armode .dur,.armode .dwhen,.armode [data-say="ur"],.armode [data-say="story-ur"],.armode .tg [data-tg="tf"],.armode .qr .t.ur{display:none!important}
 .armode .tfb{display:block!important}
 .armode .tfl{font-size:13px}
-.armode,.armode main,.armode header h1,.armode #tabs button,.armode #sform,.armode #saybar{font-family:Amiri,serif}
-#langsw button[data-lang="ar"]{font-family:Amiri,serif;font-size:14px;padding:2px 9px}
+.armode,.armode main,.armode header h1,.armode #tabs button,.armode #sform,.armode #saybar{font-family:ArSch,Amiri,serif}
+#langsw button[data-lang="ar"]{font-family:ArSch,Amiri,serif;font-size:14px;padding:2px 9px}
 
 /* ---- clean top bar (2026-12-14) ---- */
 header .hbar{display:flex;align-items:center;gap:8px;margin:0 0 8px}
@@ -615,7 +615,7 @@ header #langsw .mrow #refbtn{color:#e9c97c;border:1px solid #c9a227}
 .hjviz{border:1px solid var(--line);border-radius:14px;padding:10px;background:rgba(255,255,255,.03)}
 .hjmap{width:100%;height:auto;display:block;border-radius:12px}
 .hjlab{font:600 10.5px system-ui,sans-serif;fill:#f6efe0;paint-order:stroke;stroke:#141632;stroke-width:3px}
-.armode .hjlab,.urmode .hjlab{font:13px Amiri,serif}
+.urmode .hjlab{font:13px Amiri,serif}.armode .hjlab{font:14px ArSch,Amiri,serif}
 .hjroad{fill:none;stroke:#d8c9a6;stroke-width:2;stroke-dasharray:2 5;opacity:.55}
 .hjroute{fill:none;stroke:#ffd77a;stroke-width:3.5;stroke-linecap:round;filter:drop-shadow(0 0 4px rgba(255,215,122,.8))}
 .hjdot{fill:#fff;stroke:#c9a227;stroke-width:3}
@@ -642,6 +642,11 @@ header #langsw .mrow #refbtn{color:#e9c97c;border:1px solid #c9a227}
 #view button,#view .lab,#view .g,.instbox,.shbox,#toast{text-shadow:none}
 header h1,header h1 *{text-shadow:none}
 .instlang{display:flex;gap:6px;justify-content:center;margin:0 0 12px}.instlang button{flex:1;padding:7px 4px;border-radius:16px;border:1px solid rgba(226,189,90,.5);background:none;color:#f2ecdc;font:inherit;font-size:14px;cursor:pointer}.instlang button.on{background:#e2bd5a;color:#1a1305;font-weight:700}
+
+/* Quran text: official Madinah Mushaf font (KFGQPC Uthmanic Hafs); other Arabic: Scheherazade New */
+.sec .ar,.aod .ar,.qr .arx,.qtx,.sec .num{font-family:QHafs,ArSch,serif}
+.sec .ar{line-height:2.3}
+.har{font-family:ArSch,Amiri,serif;line-height:2.05}
 </style>
 <script>
 const TOPICS_AND_WORDS = true;
@@ -1370,7 +1375,7 @@ async function renderHajj(){
   ${sec("women", U.women)}<div class="dstep hj-t mw wom">${hjList(LL(HJ.women.text))}${hjSrc(HJ.women.refs)}</div>
   ${sec("mistakes", U.mistakes)}<div class="dstep hj-t">${hjList(LL(HJ.mistakes.text))}${hjSrc(HJ.mistakes.refs)}</div>
   ${sec("duas", U.duas)}${HJ.duas.map(d => `<div class="dstep hj-t"><h3>${esc(LL(d.t))}</h3><div class="duar">${esc(d.ar)}</div>${AR() ? "" : `<p>${esc(LL(d.m))}</p>`}${hjSrc([d.src])}</div>`).join("")}
-  ${sec("ayat", U.ayat)}${HJ.ayat.map(a => `<div class="dstep hj-t"><div class="duar">${a.ar}</div>${AR() ? "" : `<p>${esc(UR() ? a.ur : a.en)}</p>`}<div class="dsrc"><a data-go="quran-${a.s}" data-verse="${a.a}">${L3(`Quran · ${esc(a.name)} ${a.s}:${a.a}`, `قرآن · سورۃ ${a.nar} ${a.s}:${a.a}`, `القرآن · سورة ${a.nar} ${a.s}:${a.a}`)}</a></div></div>`).join("")}
+  ${sec("ayat", U.ayat)}${HJ.ayat.map(a => `<div class="dstep hj-t"><div class="duar qtx">${a.ar}</div>${AR() ? "" : `<p>${esc(UR() ? a.ur : a.en)}</p>`}<div class="dsrc"><a data-go="quran-${a.s}" data-verse="${a.a}">${L3(`Quran · ${esc(a.name)} ${a.s}:${a.a}`, `قرآن · سورۃ ${a.nar} ${a.s}:${a.a}`, `القرآن · سورة ${a.nar} ${a.s}:${a.a}`)}</a></div></div>`).join("")}
   <p class="muted">${L3("For rulings, ask a qualified scholar.", "مسائل کے لیے کسی مستند عالم سے رجوع کریں۔", "للفتوى في المسائل اسأل أهل العلم.")}</p>`;
   view.innerHTML = h; applyView(); scrollTo(0, 0); hjShow(0, true);
 }
@@ -1862,7 +1867,7 @@ function wrapLines(ctx, text, maxW){
     if (line) out.push(line); }); return out;
 }
 async function makeCard(o){
-  try { await document.fonts.load("60px Amiri"); } catch(e){}
+  try { await Promise.all(["60px Amiri","60px QHafs","60px ArSch"].map(f => document.fonts.load(f))); } catch(e){}
   const W = 1080, H = 1920, c = document.createElement("canvas"); c.width = W; c.height = H; const x = c.getContext("2d");
   const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, "#0b1230"); g.addColorStop(.55, "#17183a"); g.addColorStop(1, "#2a1f0e"); x.fillStyle = g; x.fillRect(0, 0, W, H);
   const rg = x.createRadialGradient(W/2, 640, 50, W/2, 640, 900); rg.addColorStop(0, "rgba(233,201,124,.16)"); rg.addColorStop(1, "rgba(233,201,124,0)"); x.fillStyle = rg; x.fillRect(0, 0, W, H);
@@ -1871,9 +1876,9 @@ async function makeCard(o){
   x.textAlign = "center"; x.fillStyle = "#e9c97c"; x.font = "600 40px system-ui, sans-serif"; x.fillText(o.top || "Learn Islam", W/2, 170);
   x.beginPath(); x.arc(W/2, 222, 16, 0, Math.PI*2); x.fill(); x.fillStyle = "#11163a"; x.beginPath(); x.arc(W/2 + 8, 216, 14, 0, Math.PI*2); x.fill();
   const maxW = W - 220, blocks = [];
-  if (o.ar) blocks.push({t: o.ar, f: "Amiri, serif", s: 66, c: "#fff6dc", rtl: true, lh: 1.75});
-  if (o.title) blocks.push({t: o.title, f: o.rtl ? "Amiri, serif" : "700 * system-ui, sans-serif", s: 58, c: "#e9c97c", rtl: o.rtl, lh: 1.4});
-  if (o.tr) blocks.push({t: o.tr, f: o.rtl ? "Amiri, serif" : "* Georgia, serif", s: o.rtl ? 50 : 46, c: "#f2ecdc", rtl: o.rtl, lh: o.rtl ? 1.8 : 1.45});
+  if (o.ar) blocks.push({t: o.ar, f: o.q ? "QHafs, ArSch, serif" : "ArSch, Amiri, serif", s: 66, c: "#fff6dc", rtl: true, lh: 1.75});
+  if (o.title) blocks.push({t: o.title, f: o.rtl ? (AR() ? "ArSch, serif" : "Amiri, serif") : "700 * system-ui, sans-serif", s: 58, c: "#e9c97c", rtl: o.rtl, lh: 1.4});
+  if (o.tr) blocks.push({t: o.tr, f: o.rtl ? (AR() ? "ArSch, serif" : "Amiri, serif") : "* Georgia, serif", s: o.rtl ? 50 : 46, c: "#f2ecdc", rtl: o.rtl, lh: o.rtl ? 1.8 : 1.45});
   const fnt = (b, s) => b.f.includes("*") ? b.f.replace("*", s + "px") : s + "px " + b.f;
   let k = 1, lay;
   for (k = o.title ? 1.7 : 1.35; k > .38; k -= .04){
@@ -1886,7 +1891,7 @@ async function makeCard(o){
     l.lines.forEach(t => { y += l.s * l.b.lh; x.fillText(t, W/2, y - l.s * (l.b.lh - 1) / 2); });
     if (i < lay.length - 1){ x.fillStyle = "#e9c97c"; x.globalAlpha = .6; x.fillRect(W/2 - 60, y + 22, 120, 3); x.globalAlpha = 1; y += 60; } });
   x.direction = o.rtl ? "rtl" : "ltr";
-  if (o.ref){ x.font = (o.rtl ? "44px Amiri, serif" : "600 36px system-ui, sans-serif"); x.fillStyle = "#e9c97c"; x.fillText(o.ref, W/2, 1610); }
+  if (o.ref){ x.font = (o.rtl ? (AR() ? "44px ArSch, serif" : "44px Amiri, serif") : "600 36px system-ui, sans-serif"); x.fillStyle = "#e9c97c"; x.fillText(o.ref, W/2, 1610); }
   x.direction = "ltr"; x.fillStyle = "rgba(255,255,255,.75)"; x.font = "30px system-ui, sans-serif"; x.fillText(o.foot || "Free app: Quran · Hadith · True stories", W/2, 1715);
   x.fillStyle = "#e9c97c"; x.font = "600 32px system-ui, sans-serif"; x.fillText(APP_URL.replace("https://", "").replace(/\/$/, ""), W/2, 1765);
   return new Promise(r => c.toBlob(r, "image/png"));
@@ -1896,7 +1901,7 @@ function shareData(el){
   const top = L3("Learn Islam", "اسلام سیکھیں · Learn Islam", "تعلّم الإسلام · Learn Islam");
   if (t === "a"){ const n = +el.dataset.n, v = +el.dataset.v, s = Q.surahs[n-1];
     const tr = AR() ? "" : UR() ? s.u[v-1] : verseEn(n, v), ref = L3(`Quran · ${s.name} ${n}:${v}`, `قرآن · سورۃ ${s.ar} ${n}:${v}`, `القرآن · سورة ${s.ar} ${n}:${v}`);
-    return {card: {top, foot, ar: s.v[v-1], tr: cut(tr, 420), rtl: UR(), ref}, name: `ayah-${n}-${v}`, url: APP_URL + "#quran-" + n,
+    return {card: {top, foot, ar: s.v[v-1], q: true, tr: cut(tr, 420), rtl: UR(), ref}, name: `ayah-${n}-${v}`, url: APP_URL + "#quran-" + n,
       text: `${s.v[v-1]}\n\n${tr ? tr + "\n\n" : ""}${ref}` }; }
   if (t === "h"){ const d = SHARE_H[el.dataset.k] || {}, num = el.dataset.k.split("-")[1];
     const ar = d.ar && d.ar.length < 380 ? d.ar : "", tr = AR() ? (ar ? "" : cut(d.ar, 600)) : UR() ? (d.ur || "") : (d.en || "");
