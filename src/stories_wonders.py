@@ -178,7 +178,16 @@ add("loudvoice","wonders","The voice that was too loud","الصوت المرتف
  ("H","What we learn","Thabit was not blamed for the voice he was born with. He was so afraid of losing his deeds over one verse that he hid away in sorrow, and that fear for Allah is what the Prophet ﷺ answered with Paradise. Take Allah's words seriously, speak to people with respect and a lowered voice, and when a friend suddenly goes quiet, do what the Prophet ﷺ did: ask about him."),
 ], q=["49:2"], h=[("bukhari","3613"),("bukhari","4846"),("muslim","314"),("muslim","315"),("bukhari","2845")])
 
-WONDER_ORDER = ["killer100","kingboy","cave3","jurayj","wooddebt","trunk","moonsplit","dogwater","cat","ashesman","threetest","lamp","thumamah","kab","umsulaym","hurairamother","cloudgarden","halfdate","angelroad","thornbranch","loudvoice"]
+add("jewishboy","wonders","The boy who looked at his father","الغلام اليهودي","The Prophet ﷺ asked a sick boy one thing. The boy turned to his Jewish father, and the father's answer changed everything.","Madinah, time of the Prophet ﷺ",[
+ ("H","A boy who served","A young Jewish boy used to serve the Prophet ﷺ. (Bukhari 1356)"),
+ ("H","He fell ill","Then the boy became sick. The Prophet ﷺ went to visit him, and sat down near his head."),
+ ("H","One word","He said to him: \"Embrace Islam.\" (Bukhari 1356, 5657)"),
+ ("H","Every eye on the father","The boy looked at his father, who was sitting there with him. It was now up to the father, a Jewish man, to say what his son should do."),
+ ("H","The twist","His father said to him: \"Obey Abul-Qasim ﷺ.\" (Abul-Qasim, \"father of Qasim\", was a name of the Prophet ﷺ.) So the boy embraced Islam. The Prophet ﷺ came out saying: \"Praise be to Allah, Who saved him from the Fire.\" (Bukhari 1356)"),
+ ("H","What we learn","The boy was a servant and not a Muslim, yet the Prophet ﷺ went to his home when he was ill and sat by his head. That care is what the father saw, and he told his own son to obey him. Visit the sick, treat the people who work for you with kindness, and invite others to good gently. One visit can save a person from the Fire."),
+], h=[("bukhari","1356"),("bukhari","5657")])
+
+WONDER_ORDER = ["killer100","kingboy","cave3","jurayj","wooddebt","trunk","moonsplit","dogwater","cat","ashesman","threetest","lamp","thumamah","kab","umsulaym","hurairamother","cloudgarden","halfdate","angelroad","thornbranch","loudvoice","jewishboy"]
 
 # Date each story was added (shows a NEW badge for 3 days; "Did you know?" prefers the newest on the first visit of the day).
-ADDED = {"cloudgarden": "2026-12-14", "halfdate": "2026-12-15", "angelroad": "2026-12-16", "thornbranch": "2026-12-17", "loudvoice": "2026-12-18"}
+ADDED = {"cloudgarden": "2026-12-14", "halfdate": "2026-12-15", "angelroad": "2026-12-16", "thornbranch": "2026-12-17", "loudvoice": "2026-12-18", "jewishboy": "2026-12-19"}
